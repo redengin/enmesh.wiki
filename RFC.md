@@ -10,5 +10,5 @@ Rather than over-stress the IETF, we handle proposals here - organically readyin
 
 * Active (current RFCs accepted as standards)
     * [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) - Low-Power Wide Area Network (LPWAN) Overview
-* Proposals [format](https://www.rfc-editor.org/pubprocess/)
+* Proposals [howto](https://www.rfc-editor.org/pubprocess/)
     * None
