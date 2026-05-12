@@ -20,7 +20,13 @@ Rather than over-stress the IETF, we handle proposals here - organically readyin
 To coordinate proposals toward gaining IESG role, this wiki is used to curate proposals.
 
 * Active (current RFCs accepted as standards)
-    * [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) - Low-Power Wide Area Network (LPWAN) Overview
+    * [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) [Informational] - Low-Power Wide Area Network (LPWAN) Overview
+    * [RFC-8724](https://www.rfc-editor.org/info/rfc8724) [Proposed] - SCHC: Generic Framework for Static Context Header Compression and Fragmentation
+    * [RFC-8824](https://www.rfc-editor.org/info/rfc8824) [Proposed] - Static Context Header Compression (SCHC) for the Constrained Application Protocol (CoAP)
+    * [RFC-9011](https://www.rfc-editor.org/info/rfc9011) [Proposed] - Static Context Header Compression and Fragmentation (SCHC) over LoRaWAN
+    * [RFC-9441](https://www.rfc-editor.org/info/rfc9441) [Proposed] - Static Context Header Compression (SCHC) Compound Acknowledgement (ACK)
+    * [RFC-9442](https://www.rfc-editor.org/info/rfc9442) [Proposed] - Static Context Header Compression (SCHC) over Sigfox Low-Power Wide Area Network (LPWAN)
+
 * Drafts (locally curated proposals)
     * None
 * Proposed (sent to IETF upon community consensus) 
