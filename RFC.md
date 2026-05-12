@@ -8,7 +8,20 @@ To mature LoRa, we should engage with the IETF to leverage their knowledge.
 # Proposing a new RFC
 Rather than over-stress the IETF, we handle proposals here - organically readying them for IETF review.
 
+### [RFC Submission Process](https://www.rfc-editor.org/pubprocess/#submission)
+* [Internet Engineering Steering Group (IESG)](https://www.ietf.org/about/groups/iesg/)
+    * a more direct line to IETF review accrued by well-managed proposals
+* Independent Submissions
+[create an independent RFC](https://www.rfc-editor.org/about/independent/)
+    * submitted to the 'Independent Submissions Editor(s) (ISE)'
+    * review is delegated by the ISE, and then promoted by ISE for adoption
+
+### LoRa RFCs
+To coordinate proposals toward gaining IESG role, this wiki is used to curate proposals.
+
 * Active (current RFCs accepted as standards)
     * [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) - Low-Power Wide Area Network (LPWAN) Overview
-* Proposals [howto](https://www.rfc-editor.org/pubprocess/)
+* Drafts (locally curated proposals)
+    * None
+* Proposed (sent to IETF upon community consensus) 
     * None
