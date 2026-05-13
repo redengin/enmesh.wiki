@@ -21,6 +21,8 @@ To coordinate proposals toward gaining IESG role, this wiki is used to curate pr
 
 * Active (current RFCs accepted as standards)
     * [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) [Informational] - Low-Power Wide Area Network (LPWAN) Overview
+        * [Routing over low power and lossy networks](https://datatracker.ietf.org/group/roll/) - IETF working group
+        * [LoRa Alliance](https://resources.lora-alliance.org/technical-specifications) - designs for LoRa Devices
     * [RFC-8724](https://www.rfc-editor.org/info/rfc8724) [Proposed] - SCHC: Generic Framework for Static Context Header Compression and Fragmentation
     * [RFC-8824](https://www.rfc-editor.org/info/rfc8824) [Proposed] - Static Context Header Compression (SCHC) for the Constrained Application Protocol (CoAP)
     * [RFC-9011](https://www.rfc-editor.org/info/rfc9011) [Proposed] - Static Context Header Compression and Fragmentation (SCHC) over LoRaWAN
