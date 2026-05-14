@@ -29,6 +29,9 @@ is inexpensive and easily purchased.
   * Meshcore
 
 3. Gap Analysis
+  Mesh LoRa allows multiple transmitters to operate simultaneously by
+    * use of spread factors (SF)
+    * use of a different center frequency 
 
 4. Security Considerations
 5. IANA Considerations
