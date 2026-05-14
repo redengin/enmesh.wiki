@@ -20,15 +20,17 @@ This document is not an Internet Standards Track specification; it is
 
 Memo
 -----------------------------------------------------------------
-1. Introduction
-The number of `Mesh LoRa` nodes is rapidly increasing, as hardware
-is inexpensive and easily purchased.
 
-2. Mesh LoRa Implementations
+1. Introduction <br/>
+  The number of `Mesh LoRa` nodes is rapidly increasing, as hardware
+  is inexpensive and easily purchased.
+
+2. Mesh LoRa Implementations <br/>
+
   * Meshtastic
   * Meshcore
 
-3. Gap Analysis
+3. Gap Analysis <br/>
   Mesh LoRa allows multiple transmitters to operate simultaneously by
     * use of spread factors (SF)
     * use of a different center frequency 
