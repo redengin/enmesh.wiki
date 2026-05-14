@@ -21,8 +21,15 @@ This document is not an Internet Standards Track specification; it is
 Memo
 -----------------------------------------------------------------
 1. Introduction
-2. Mesh Lora Implementations
+The number of `Mesh LoRa` nodes is rapidly increasing, as hardware
+is inexpensive and easily purchased.
+
+2. Mesh LoRa Implementations
+  * Meshtastic
+  * Meshcore
+
 3. Gap Analysis
+
 4. Security Considerations
 5. IANA Considerations
 6. Informative References
