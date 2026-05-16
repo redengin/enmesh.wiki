@@ -1,4 +1,4 @@
-Mesh LoRa Overview
+Mesh LoRa Overview [Informational]
 =================================================================
 # Abstract
 The use of LoRa has expanded as [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) predicted.
