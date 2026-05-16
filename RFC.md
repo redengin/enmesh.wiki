@@ -30,6 +30,6 @@ To coordinate proposals toward gaining IESG role, this wiki is used to curate pr
     * [RFC-9442](https://www.rfc-editor.org/info/rfc9442) [Proposed] - Static Context Header Compression (SCHC) over Sigfox Low-Power Wide Area Network (LPWAN)
 
 * Drafts (locally curated proposals)
-    * [Mesh LoRa](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa)
+    * [Mesh LoRa](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa) [Informational]
 * Proposed (sent to IETF upon community consensus) 
     * None
