@@ -19,15 +19,24 @@ Memo
 -----------------------------------------------------------------
 
 1. Introduction <br/>
-  The number of `Mesh LoRa` nodes is rapidly increasing, as hardware
-  is inexpensive and easily purchased.
+  The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
+  but the qualities of communication haven't been defined.
 
-2. Mesh LoRa Implementations <br/>
+  This memo provides definitive qualities of a `Mesh LoRa` implementation that have
+  led to the rapid adoption.
 
-  * Meshtastic
-  * Meshcore
+  For `Mesh LoRa` implementations to progress, these fundamental qualities must be
+  adhered to. For example, most users expect encryption - but general users aren't
+  able to understand the threat level of the `Mesh LoRa` implementation's chosen
+  encryption algorithm and key-exchange.
 
-3. Gap Analysis <br/>
+  `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
+  
+2. Mesh LoRa Implementations
+  * [Meshtastic](https://meshtastic.org/)
+  * [MeshCore](https://meshcore.co.uk/) and [MeshCore](https://meshcore.io/)
+
+3. Gap Analysis
   Mesh LoRa allows multiple transmitters to operate simultaneously by
     * use of spread factors (SF)
     * use of a different center frequency 
