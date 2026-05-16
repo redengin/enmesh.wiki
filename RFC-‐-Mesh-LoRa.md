@@ -8,17 +8,18 @@ Mesh LoRa implementations are now struggling with managing transmit availability
 Status of this memo
 -----------------------------------------------------------------
 This document is not an Internet Standards Track specification; it is
-   published for informational purposes.
+published for informational purposes.
 
-   This document is a product of the Enmesh crowd.
+This document is a product of the Enmesh crowd.
  
-   The current status, any errata, and feedback can be
-   obtained at https://github.com/redengin/enmesh/wiki/RFC
+The current status, any errata, and feedback can be
+obtained at https://github.com/redengin/enmesh/wiki/RFC
 
 Memo
------------------------------------------------------------------
+=================================================================
 
 1. Introduction
+<pre>
   The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
   but the qualities of communication haven't been defined.
 
@@ -31,7 +32,7 @@ Memo
   encryption algorithm and key-exchange.
 
   `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
-  
+</pre>
 2. Mesh LoRa Implementations
   * [Meshtastic](https://meshtastic.org/)
   * [MeshCore](https://meshcore.co.uk/) and [MeshCore](https://meshcore.io/)
