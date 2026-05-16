@@ -12,11 +12,8 @@ This document is not an Internet Standards Track specification; it is
 
    This document is a product of the Enmesh crowd.
  
-<!--
-   Information about the current status of this document, any errata,
-   and how to provide feedback on it may be obtained at
-   https://www.rfc-editor.org/info/rfc8376.
--->
+   The current status, any errata, and feedback can be
+   obtained at https://github.com/redengin/enmesh/wiki/RFC
 
 Memo
 -----------------------------------------------------------------
