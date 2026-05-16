@@ -18,7 +18,7 @@ This document is not an Internet Standards Track specification; it is
 Memo
 -----------------------------------------------------------------
 
-1. Introduction <br/>
+1. Introduction
   The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
   but the qualities of communication haven't been defined.
 
@@ -37,7 +37,7 @@ Memo
   * [MeshCore](https://meshcore.co.uk/) and [MeshCore](https://meshcore.io/)
 
 3. Gap Analysis
-  Mesh LoRa allows multiple transmitters to operate simultaneously by
+  * Mesh LoRa allows multiple transmitters to operate simultaneously by
     * use of spread factors (SF)
     * use of a different center frequency 
 
