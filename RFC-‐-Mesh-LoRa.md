@@ -30,9 +30,16 @@ led to the rapid adoption.
 
 2. Mesh LoRa Implementations
 * [Meshtastic](https://meshtastic.org/)
-* [MeshCore](https://meshcore.co.uk/) and [MeshCore](https://meshcore.io/)
+* [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
 
-3. Gap Analysis
+3. Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
+As most LoRa users have access to the internet, there are additional qualities of `Mesh LoRa` that users are seeking. 
+* Anonymity
+  * 'Mesh LoRa' users want to communicate without exposing their location
+    * the use of RF provides better obfuscation than use of an ISP.
+
+
+4. Gap Analysis
 <!--
   * Mesh LoRa allows multiple transmitters to operate simultaneously by
     * use of spread factors (SF)
