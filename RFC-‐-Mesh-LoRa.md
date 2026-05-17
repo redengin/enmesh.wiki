@@ -19,7 +19,6 @@ Memo
 =================================================================
 
 1. Introduction
-<pre>
   The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
   but the qualities of communication haven't been defined.
 
@@ -32,7 +31,6 @@ Memo
   encryption algorithm and key-exchange.
 
   `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
-</pre>
 2. Mesh LoRa Implementations
   * [Meshtastic](https://meshtastic.org/)
   * [MeshCore](https://meshcore.co.uk/) and [MeshCore](https://meshcore.io/)
