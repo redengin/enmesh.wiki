@@ -37,7 +37,8 @@ led to the rapid adoption.
   * Mesh LoRa provides local communication when internet access is unavailable.  
       * [EmergencyHam Network (EHN)](https://emergencyham.net/) needs a local RF based mesh to manage emergencies.
 * Anonymity
-  * LoRa broadcasts to large areas - obfuscating the location of the sender.
+  * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
+      * By increasing the anonymity, users can more openly communicate (as communications are unlikely to be traced back)
 
 4. Gap Analysis
 <!--
