@@ -33,11 +33,11 @@ led to the rapid adoption.
 * [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
 
 3. Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
-As most LoRa users have access to the internet, there are additional qualities of `Mesh LoRa` that users are seeking. 
+* Availability
+  * Mesh LoRa provides local communication when internet access is unavailable.  
+      * [EmergencyHam Network (EHN)](https://emergencyham.net/) needs a local RF based mesh to manage emergencies.
 * Anonymity
-  * 'Mesh LoRa' users want to communicate without exposing their location
-    * the use of RF provides better obfuscation than use of an ISP.
-
+  * LoRa broadcasts to large areas - obfuscating the location of the sender.
 
 4. Gap Analysis
 <!--
