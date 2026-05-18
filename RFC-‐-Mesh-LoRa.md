@@ -28,11 +28,7 @@ led to the rapid adoption.
 
 `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
 
-2. Mesh LoRa Implementations
-* [Meshtastic](https://meshtastic.org/)
-* [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
-
-3. Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
+2. Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
 * Availability
   * Mesh LoRa provides local communication when internet access is unavailable.  
       * [EmergencyHam Network (EHN)](https://emergencyham.net/) needs a local RF based mesh to manage emergencies.
@@ -40,7 +36,14 @@ led to the rapid adoption.
   * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
       * By increasing the anonymity, users can more openly communicate (as communications are unlikely to be traced back)
 
-4. Gap Analysis
+3. Gap Analysis
+
+3.1. Mesh LoRa Implementations
+
+* [Meshtastic](https://meshtastic.org/)
+* [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
+
+
 <!--
   * Mesh LoRa allows multiple transmitters to operate simultaneously by
     * use of spread factors (SF)
