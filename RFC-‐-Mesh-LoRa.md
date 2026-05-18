@@ -32,6 +32,8 @@ led to the rapid adoption.
 * Availability
   * Mesh LoRa provides local communication when internet access is unavailable.  
       * [EmergencyHam Network (EHN)](https://emergencyham.net/) needs a local RF based mesh to manage emergencies.
+* Privacy
+  * Mesh LoRa uses asymmetric cryptography
 * Anonymity <!-- TODO RFC on Anonymous Communication (why it's useful, and how it can be managed) -->
   * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
       * By increasing the anonymity, users can more openly communicate (as communications are unlikely to be traced back)
@@ -41,6 +43,33 @@ led to the rapid adoption.
 Current Mesh LoRa Implementations
 * [Meshtastic](https://meshtastic.org/)
 * [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
+
+3.1. Availability
+LoRa nodes broadcast communications over RF. Current Mesh LoRa implementions
+are struggling to provide availability as density of participating LoRa nodes increases.
+
+[roll](https://datatracker.ietf.org/group/roll/) may provide a solution.
+
+3.2. Privacy
+Current Mesh LoRa implementations advertise a public-key - supporting
+encrypted communications between users that have the current public-keys.
+
+To attack the communication between users, attackers need the private-key.
+Mesh LoRa implementations that store the private-key on the LoRa Node
+risk the possibility of an attacker obtaining the private-key(s).
+
+Once an attacker has the private-key - they can pose the user of that private-key.   
+
+
+[Off-the-Record Messaging](https://en.wikipedia.org/wiki/Off-the-Record_Messaging_protocol)
+should be used
+
+3.3. Anonymity
+Current Mesh LoRa implementations aren't designed toward anonymity.
+
+Current Mesh LoRa implementations leverage encryption to provide privacy.
+
+
 
 
 <!--
