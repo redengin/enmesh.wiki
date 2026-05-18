@@ -35,6 +35,7 @@ led to the rapid adoption.
 * Anonymity
   * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
       * By increasing the anonymity, users can more openly communicate (as communications are unlikely to be traced back)
+      <!-- TODO RFC on Anonymous Communication (why it's useful, and how it can be managed) -->
 
 3. Gap Analysis
 
