@@ -38,9 +38,9 @@ led to the rapid adoption.
 
 3. Gap Analysis
 
-* Mesh LoRa Implementations
-  * [Meshtastic](https://meshtastic.org/)
-  * [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
+Current Mesh LoRa Implementations
+* [Meshtastic](https://meshtastic.org/)
+* [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
 
 
 <!--
