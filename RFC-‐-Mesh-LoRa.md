@@ -19,8 +19,9 @@ Memo
 =================================================================
 
 1. Introduction
+
 The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
-but the qualities of communication haven't been defined.
+but the qualities of communication haven't been well-defined.
 
 This memo provides definitive qualities of a `Mesh LoRa` implementation that have
 led to the rapid adoption. 
