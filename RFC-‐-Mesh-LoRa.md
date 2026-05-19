@@ -10,7 +10,7 @@ Status of this memo
 This document is not an Internet Standards Track specification; it is
 published for informational purposes.
 
-This document is a product of the Enmesh crowd.
+This document is a product of the enmesh crowd.
  
 The current status, any errata, and feedback can be
 obtained at https://github.com/redengin/enmesh/wiki/RFC
