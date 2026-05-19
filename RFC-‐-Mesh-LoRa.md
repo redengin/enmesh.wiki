@@ -18,8 +18,8 @@ obtained at https://github.com/redengin/enmesh/wiki/RFC
 Memo
 =================================================================
 
-1. Introduction
-<p>
+Introduction
+-----------------------------------------------------------------
   The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
   but the qualities of communication haven't been well-defined.
 
@@ -27,9 +27,9 @@ Memo
   led to the rapid adoption. 
 
   `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
-</p>
 
-2. Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
+Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
+-----------------------------------------------------------------
 * Availability
   * Mesh LoRa provides local communication when internet access is unavailable.  
       * [EmergencyHam Network (EHN)](https://emergencyham.net/) needs a local RF based mesh to manage emergencies.
@@ -39,19 +39,19 @@ Memo
   * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
       * By increasing the anonymity, users can more openly communicate (as communications are unlikely to be traced back)
 
-3. Gap Analysis
-
+Gap Analysis
+-----------------------------------------------------------------
 Current Mesh LoRa Implementations
 * [Meshtastic](https://meshtastic.org/)
 * [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
 
-3.1. Availability
+### Availability
 LoRa nodes broadcast communications over RF. Current Mesh LoRa implementions
 are struggling to provide availability as density of participating LoRa nodes increases.
 
 [roll](https://datatracker.ietf.org/group/roll/) may provide a solution.
 
-3.2. Privacy
+### Privacy
 Current Mesh LoRa implementations advertise a public-key - supporting
 encrypted communications between users that have the current public-keys.
 
@@ -78,9 +78,17 @@ Current Mesh LoRa implementations leverage encryption to provide privacy.
     * use of spread factors (SF)
     * use of a different center frequency 
 -->
-4. Security Considerations
-5. IANA Considerations
-6. Informative References
+Security Considerations
+-----------------------------------------------------------------
+<!-- TODO -->
+
+IANA Considerations
+-----------------------------------------------------------------
+<!-- TODO -->
+
+Informative References
+-----------------------------------------------------------------
+<!-- TODO -->
 
 ### Acknowledgements
 ### Contributors
