@@ -19,14 +19,13 @@ Memo
 =================================================================
 
 1. Introduction
+  The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
+  but the qualities of communication haven't been well-defined.
 
-The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
-but the qualities of communication haven't been well-defined.
+  This memo provides definitive qualities of a `Mesh LoRa` implementation that have
+  led to the rapid adoption. 
 
-This memo provides definitive qualities of a `Mesh LoRa` implementation that have
-led to the rapid adoption. 
-
-`Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
+  `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
 
 2. Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
 * Availability
