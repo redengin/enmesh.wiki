@@ -19,6 +19,7 @@ Memo
 =================================================================
 
 1. Introduction
+
   The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
   but the qualities of communication haven't been well-defined.
 
