@@ -18,7 +18,8 @@ obtained at https://github.com/redengin/enmesh/wiki/RFC
 Memo
 =================================================================
 
-1. Introduction  
+1. Introduction
+<p>
   The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
   but the qualities of communication haven't been well-defined.
 
@@ -26,6 +27,7 @@ Memo
   led to the rapid adoption. 
 
   `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
+</p>
 
 2. Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
 * Availability
