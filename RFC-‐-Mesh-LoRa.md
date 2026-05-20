@@ -52,25 +52,24 @@ are struggling to provide availability as density of participating LoRa nodes in
 [roll](https://datatracker.ietf.org/group/roll/) may provide a solution.
 
 ### Privacy
-Current Mesh LoRa implementations advertise a public-key - supporting
+Current Mesh LoRa implementations advertise public-keys - supporting
 encrypted communications between users that have the current public-keys.
 
 To attack the communication between users, attackers need the private-key.
-Mesh LoRa implementations that store the private-key on the LoRa Node
-risk the possibility of an attacker obtaining the private-key(s).
-
-Once an attacker has the private-key - they can pose the user of that private-key.   
-
-
-[Off-the-Record Messaging](https://en.wikipedia.org/wiki/Off-the-Record_Messaging_protocol)
-should be used
+Mesh LoRa implementations that store private-keys on the LoRa Node
+risk the possibility that an attacker could obtain the private-keys - allowing
+the attacker to both decrypt communications toward the user and
+create messages as the user.
 
 3.3. Anonymity
 Current Mesh LoRa implementations aren't designed toward anonymity.
 
-Current Mesh LoRa implementations leverage encryption to provide privacy.
-
-
+Under current implementations, the user's location can be traced back to
+a physical location.
+* Coarse Location
+  - the recorded hops in the packet can be used to locate the origin of the transmission
+* Fine Location - requires hardware to monitor RF
+  - user's location can be triangulated
 
 
 <!--
