@@ -30,12 +30,14 @@ Introduction
 
 Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
 -----------------------------------------------------------------
-* Availability
-  * Mesh LoRa provides local communication when internet access is unavailable.  
+* Availability (Access to both transmit and receive)
+  * Mesh LoRa provides communication when internet access is unavailable.  
       * [EmergencyHam Network (EHN)](https://emergencyham.net/) needs a local RF based mesh to manage emergencies.
-* Privacy
-  * Mesh LoRa uses cryptography
-* Anonymity <!-- TODO RFC on Anonymous Communication (why it's useful, and how it can be managed) -->
+
+* Privacy (communications can only understood by the sender or receiver)
+  * users expect Mesh LoRa to meet or exceed the privacy provided by internet protocols
+
+* Anonymity <!-- TODO RFC on Anonymous Communication (why it's useful, and how it can be managed) -->  
   * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
       * By increasing the anonymity, users can more openly communicate (trusting that communications can't be tracked back to them)
 
