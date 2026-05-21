@@ -37,7 +37,7 @@ Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
   * Mesh LoRa uses cryptography
 * Anonymity <!-- TODO RFC on Anonymous Communication (why it's useful, and how it can be managed) -->
   * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
-      * By increasing the anonymity, users can more openly communicate (as communications are unlikely to be traced back)
+      * By increasing the anonymity, users can more openly communicate (trusting that communications can't be tracked back to them)
 
 Gap Analysis
 -----------------------------------------------------------------
