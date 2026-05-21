@@ -37,9 +37,11 @@ Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
 * Privacy (communications can only understood by the sender or receiver)
   * users expect Mesh LoRa to meet or exceed the privacy provided by internet protocols
 
-* Anonymity <!-- TODO RFC on Anonymous Communication (why it's useful, and how it can be managed) -->  
-  * Access via the internet can be easily geo-located. LoRa broadcasts to large areas - obfuscating the location of the sender.
-      * By increasing the anonymity, users can more openly communicate (trusting that communications can't be tracked back to them)
+* Anonymity (usage does not expose the location of the sender)
+ * [RFC-6973 Anonymity](https://datatracker.ietf.org/doc/html/rfc6973#section-6.1.1)
+   * 'anonymity' is not considered as a primary trait of communication. Instead, RFC-6973
+       defines the characteristics of a design that can provide anonymity.
+ 
 
 Gap Analysis
 -----------------------------------------------------------------
