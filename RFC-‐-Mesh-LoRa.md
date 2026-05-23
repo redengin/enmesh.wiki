@@ -72,16 +72,16 @@ risk the possibility that an attacker could obtain the private-keys - allowing
 the attacker to both decrypt communications toward the user and
 create messages as the user.
 
-3.3. Anonymity
+### Anonymity
 Current Mesh LoRa implementations aren't designed toward anonymity.
 
 Under current implementations, the user's location can be traced back to
 a physical location.
 * Coarse Location
   - the recorded hops in the packet can be used to locate the origin of the transmission
-* Fine Location - requires hardware to monitor RF
+* Fine Location - requires hardware to monitor 
   - user's location can be triangulated
-
+    - the constant sending of data under the current implementations expose the user's location
 
 <!--
   * Mesh LoRa allows multiple transmitters to operate simultaneously by
