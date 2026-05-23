@@ -41,6 +41,10 @@ Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
   * [RFC-6973 Anonymity](https://datatracker.ietf.org/doc/html/rfc6973#section-6.1.1)  
         'anonymity' is not considered as a primary trait of communication. Instead, RFC-6973
          defines the characteristics of a design that can provide anonymity.
+    * Mesh LoRa designs should embrace RFC designs for anonymity
+      * As users are expecting anonymity, there should be an RFC specifically about the traits of anonymity
+         * This will drive designs to evolve as their designs fail to provide anonymity
+
  
 
 Gap Analysis
