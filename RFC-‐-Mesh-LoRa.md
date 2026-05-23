@@ -43,9 +43,7 @@ Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
          defines the characteristics of a design that can provide anonymity.
     * Mesh LoRa designs should embrace RFC designs for anonymity
       * As users are expecting anonymity, there should be an RFC specifically about the traits of anonymity
-         * This will drive designs to evolve as their designs fail to provide anonymity
-
- 
+         * This will drive designs to evolve as their designs fail to provide anonymity 
 
 Gap Analysis
 -----------------------------------------------------------------
@@ -53,11 +51,16 @@ Current Mesh LoRa Implementations
 * [Meshtastic](https://meshtastic.org/)
 * [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
 
-### Availability
+### Availability (Access to both transmit and receive)
 LoRa nodes broadcast communications over RF. Current Mesh LoRa implementions
 are struggling to provide availability as density of participating LoRa nodes increases.
 
-[roll](https://datatracker.ietf.org/group/roll/) may provide a solution.
+Current Mesh LoRa implementations use a single LoRa channel. This only allows one
+transmitter at a time. As the density of users increases, the access to transmit
+is inhibited.
+
+A malicious node could create a denial of service attack by constantly transmitting
+on the channel. 
 
 ### Privacy
 Current Mesh LoRa implementations advertise public-keys - supporting
