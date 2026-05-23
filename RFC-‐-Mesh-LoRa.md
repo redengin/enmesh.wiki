@@ -90,11 +90,11 @@ a physical location.
 -->
 Security Considerations
 -----------------------------------------------------------------
-<!-- TODO -->
+* Current implementations don't provide anonymity
 
 IANA Considerations
 -----------------------------------------------------------------
-<!-- TODO -->
+None
 
 Informative References
 -----------------------------------------------------------------
