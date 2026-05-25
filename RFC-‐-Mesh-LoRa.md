@@ -60,7 +60,7 @@ transmitter at a time. As the density of users increases, the access to transmit
 is inhibited.
 
 A malicious node could create a denial of service attack by constantly transmitting
-on the channel. 
+on the common LoRa channel. 
 
 ### Privacy
 Current Mesh LoRa implementations are using public-key cryptography.
@@ -86,7 +86,7 @@ Under current implementations, the user's location can be traced back to
 a physical location by the routing protocols.
 * Coarse Location
   - the recorded hops in the packet can be used to locate the origin of the transmission
-* Fine Location - requires hardware to monitor 
+* Fine Location - requires RF hardware to monitor 
   - user's location can be triangulated by RF monitors near the user's location
     - the constant sending of data under the current implementations expose the user's location
 
@@ -97,7 +97,11 @@ Security Considerations
 
 IANA Considerations
 -----------------------------------------------------------------
-None
+* There should be an RFC on the traits of anonymity to inform
+   designs of how the location of the user could be exposed.
+  - most designers as well as users aren't aware of how
+      usage of an implementation exposes the location of the
+      user.
 
 Informative References
 -----------------------------------------------------------------
