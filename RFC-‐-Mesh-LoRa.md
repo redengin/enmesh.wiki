@@ -43,7 +43,7 @@ Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
          defines the characteristics of a design that can provide anonymity.
     * Mesh LoRa designs should embrace RFC designs for anonymity
       * As users are expecting anonymity, there should be an RFC specifically about the traits of anonymity
-         * This will drive designs to evolve as their designs fail to provide anonymity 
+        * the traits of anonymity should be universal, not focused on the usage of LoRa
 
 Gap Analysis
 -----------------------------------------------------------------
@@ -52,7 +52,7 @@ Current Mesh LoRa Implementations
 * [MeshCore](https://meshcore.co.uk/) / [MeshCore](https://meshcore.io/)
 
 ### Availability (Access to both transmit and receive)
-LoRa nodes broadcast communications over RF. Current Mesh LoRa implementions
+LoRa nodes broadcast communications over RF. Current Mesh LoRa implementations
 are struggling to provide availability as density of participating LoRa nodes increases.
 
 Current Mesh LoRa implementations use a single LoRa channel. This only allows one
@@ -63,33 +63,36 @@ A malicious node could create a denial of service attack by constantly transmitt
 on the channel. 
 
 ### Privacy
-Current Mesh LoRa implementations advertise public-keys - supporting
-encrypted communications between users that have the current public-keys.
+Current Mesh LoRa implementations are using public-key cryptography.
 
-To attack the communication between users, attackers need the private-key.
-Mesh LoRa implementations that store private-keys on the LoRa Node
-risk the possibility that an attacker could obtain the private-keys - allowing
-the attacker to both decrypt communications toward the user and
-create messages as the user.
+User to user communication is supported by advertising the public key over
+LoRa. The private key management is left to the user.
+
+The growth of Mesh LoRa is largely due to providing forums for users to 
+communicate with others openly (no privacy of communications).
+Mesh LoRa implementations provide forums, by sharing both the public and
+private key of the forum.
+
+Mesh LoRa forums are quickly evolving (similar to the internet)
+1. peer-to-peer - communicate directly
+2. peer-to-others - communicate on a forum
+  * this is essentially a restart of the internet
+     * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system) -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
 
 ### Anonymity
 Current Mesh LoRa implementations aren't designed toward anonymity.
 
 Under current implementations, the user's location can be traced back to
-a physical location.
+a physical location by the routing protocols.
 * Coarse Location
   - the recorded hops in the packet can be used to locate the origin of the transmission
 * Fine Location - requires hardware to monitor 
-  - user's location can be triangulated
+  - user's location can be triangulated by RF monitors near the user's location
     - the constant sending of data under the current implementations expose the user's location
 
-<!--
-  * Mesh LoRa allows multiple transmitters to operate simultaneously by
-    * use of spread factors (SF)
-    * use of a different center frequency 
--->
 Security Considerations
 -----------------------------------------------------------------
+* Current implementations 
 * Current implementations don't provide anonymity
 
 IANA Considerations
