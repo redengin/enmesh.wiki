@@ -92,8 +92,7 @@ a physical location by the routing protocols.
 
 Security Considerations
 -----------------------------------------------------------------
-* Current implementations 
-* Current implementations don't provide anonymity
+* TODO
 
 IANA Considerations
 -----------------------------------------------------------------
