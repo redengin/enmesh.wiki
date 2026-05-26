@@ -1,4 +1,5 @@
 <!-- name of this document -->
+<RFC NAME>
 ==================================================================
 # Abstract
 <!-- what need is addressed? -->
@@ -16,7 +17,7 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 ## Issues with current designs
 <!-- why aren't current designs able to meet the need? -->
 
-# NAME
+# <RFC-NAME>
 <!-- describe the design -->
 
 1. Introduction
