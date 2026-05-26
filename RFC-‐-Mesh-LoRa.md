@@ -88,7 +88,7 @@ a physical location by the routing protocols.
   - the recorded hops in the packet can be used to locate the origin of the transmission
 * Fine Location - requires RF hardware to monitor 
   - user's location can be triangulated by RF monitors near the user's location
-    - the constant sending of data under the current implementations expose the user's location
+    - the constant sending of data under the current implementations exposes the user's location
 
 Security Considerations
 -----------------------------------------------------------------
