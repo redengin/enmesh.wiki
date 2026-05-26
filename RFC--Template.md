@@ -4,7 +4,7 @@
 <!-- what need is addressed? -->
 
 # Status of This Memo
-<!-- is this a memo or a proposal? -->0a
+<!-- is this a memo or a proposal? -->
 
 # Copyright Notice
 Copyright (c) 2021 IETF Trust and the persons identified as the document authors. All rights reserved.
