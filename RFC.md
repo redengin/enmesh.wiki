@@ -31,5 +31,6 @@ To coordinate proposals toward gaining IESG role, this wiki is used to curate pr
 
 * Drafts (locally curated proposals)
     * [Mesh LoRa](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa) [Informational]
+    * [Mesh LoRa design](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-RF-Protocol) [Proposal]
 * Proposed (sent to IETF upon community consensus) 
     * None
