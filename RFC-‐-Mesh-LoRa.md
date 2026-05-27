@@ -103,12 +103,12 @@ IANA Considerations
       usage of an implementation exposes the location of the
       user.
 
-<!--
 Informative References
 -----------------------------------------------------------------
--->
 
+<!--
 ### Acknowledgements
+-->
 
 ### Contributors
 * Stephen Holstein (sneakernet.app@gmail.com)
