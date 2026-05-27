@@ -76,7 +76,7 @@ private key of the forum.
 Mesh LoRa forums are quickly evolving (similar to the internet)
 1. peer-to-peer - communicate directly
 2. peer-to-others - communicate on a forum
-  * this is essentially a restart of the internet
+* this is essentially a re-implementation of the internet
      * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system) -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
 
 ### Anonymity
@@ -86,13 +86,14 @@ Under current implementations, the user's location can be traced back to
 a physical location by the routing protocols.
 * Coarse Location
   - the recorded hops in the packet can be used to locate the origin of the transmission
-* Fine Location - requires RF hardware to monitor 
+* Fine Location - leverage multiple nodes reporting the received power (dB)
   - user's location can be triangulated by RF monitors near the user's location
     - the constant sending of data under the current implementations exposes the user's location
 
+<!--
 Security Considerations
 -----------------------------------------------------------------
-* TODO
+-->
 
 IANA Considerations
 -----------------------------------------------------------------
@@ -102,11 +103,14 @@ IANA Considerations
       usage of an implementation exposes the location of the
       user.
 
+<!--
 Informative References
 -----------------------------------------------------------------
-<!-- TODO -->
+-->
 
 ### Acknowledgements
+
 ### Contributors
+* Stephen Holstein (sneakernet.app@gmail.com)
 
 
