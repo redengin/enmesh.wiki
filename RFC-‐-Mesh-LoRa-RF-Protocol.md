@@ -15,12 +15,9 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
-LoRa design provides communication channels that only allow one node to transmit at a time.
+LoRa design provides communication channels that only allow **one node** to transmit at a time.
 
-A malicious LoRa node that constantly transmits on that channel, would deny
-service to to LoRa users in the area.
-
-To ensure access to LoRa, there needs to be a way to mitigate malicious nodes.
+LoRa Mesh needs to be robust to bad-actors that deny access to transmit.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
