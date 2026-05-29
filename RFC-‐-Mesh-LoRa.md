@@ -60,8 +60,8 @@ Current Mesh LoRa implementations use a single LoRa channel. This only allows on
 transmitter at a time. As the density of users increases, the access to transmit
 is inhibited.
 
-A malicious node could create a denial of service attack by constantly transmitting
-on the common LoRa channel. 
+A malicious node could constantly transmit on that LoRa channel
+to deny Mesh LoRa service to local area (inability to transmit).
 
 ### Privacy
 Current Mesh LoRa implementations are using public-key cryptography.
@@ -76,9 +76,11 @@ private key of the forum.
 
 Mesh LoRa forums are quickly evolving (similar to the internet)
 1. peer-to-peer - communicate directly
-2. peer-to-others - communicate on a forum
-* this is essentially a re-implementation of the internet
-     * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system) -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+2. peer-to-others - communicate on a forum  
+this is essentially a re-implementation of the internet
+     * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system)
+       -> [Usenet](https://en.wikipedia.org/wiki/Usenet) 
+       -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
 
 ### Anonymity
 Current Mesh LoRa implementations aren't designed toward anonymity.
