@@ -105,6 +105,8 @@ IANA Considerations
 
 Informative References
 -----------------------------------------------------------------
+* Automatic Packet Reporting System(APRS)
+  * [HAM radio support of digital packets](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)
 
 <!--
 ### Acknowledgements
