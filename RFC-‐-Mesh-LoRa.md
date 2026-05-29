@@ -35,7 +35,7 @@ Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
       * [EmergencyHam Network (EHN)](https://emergencyham.net/) needs a local RF based mesh to manage emergencies.
   * Mesh LoRa should be robust to jamming (e.g. a malicious node constantly transmitting - attempting to deny transmit access to others)
 
-* Privacy (communications can only understood by the sender or receiver)
+* Privacy
   * users expect Mesh LoRa to meet or exceed the privacy provided by internet protocols
 
 * Anonymity (usage does not expose the location of the sender nor receiver)
