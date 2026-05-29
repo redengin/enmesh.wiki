@@ -70,9 +70,14 @@ User to user communication is supported by advertising the public key over
 LoRa. The private key management is left to the user.
 
 The growth of Mesh LoRa is largely due to providing forums for users to 
-communicate with others openly (no privacy of communications).
-Mesh LoRa implementations provide forums, by sharing both the public and
+communicate with others.
+Current Mesh LoRa implementations provide forums by sharing both the public and
 private key of the forum.
+
+To increase privacy, Mesh Lora forums should leverage [Deniable Encryption](https://en.wikipedia.org/wiki/Deniable_encryption).:w
+
+
+
 
 Mesh LoRa forums are quickly evolving (similar to the internet)
 1. peer-to-peer - communicate directly
