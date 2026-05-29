@@ -77,10 +77,12 @@ private key of the forum.
 Mesh LoRa forums are quickly evolving (similar to the internet)
 1. peer-to-peer - communicate directly
 2. peer-to-others - communicate on a forum  
-this is essentially a re-implementation of the internet
-     * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system)
-       -> [Usenet](https://en.wikipedia.org/wiki/Usenet) 
-       -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+     this is essentially a re-implementation of the internet
+   * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system)
+         -> [Usenet](https://en.wikipedia.org/wiki/Usenet) 
+         -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+   * as 
+     
 
 ### Anonymity
 Current Mesh LoRa implementations aren't designed toward anonymity.
@@ -108,8 +110,11 @@ IANA Considerations
 
 Informative References
 -----------------------------------------------------------------
+* [Anonymity Design](https://www.freehaven.net/anonbib/cache/systems-anon-communication.pdf)
+  * identifies the traits of anonymity to influence system design
 * Automatic Packet Reporting System(APRS)
   * [HAM radio support of digital packets](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)
+
 
 <!--
 ### Acknowledgements
