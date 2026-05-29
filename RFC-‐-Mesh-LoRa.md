@@ -74,7 +74,7 @@ communicate with others.
 Current Mesh LoRa implementations provide forums by sharing both the public and
 private key of the forum.
 
-To increase privacy, Mesh Lora forums should leverage [Deniable Encryption](https://en.wikipedia.org/wiki/Deniable_encryption).:w
+To increase privacy, Mesh Lora forums should leverage [Deniable Encryption](https://en.wikipedia.org/wiki/Deniable_encryption).
 
 
 
@@ -86,7 +86,6 @@ Mesh LoRa forums are quickly evolving (similar to the internet)
    * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system)
          -> [Usenet](https://en.wikipedia.org/wiki/Usenet) 
          -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
-   * as 
      
 
 ### Anonymity
