@@ -22,6 +22,7 @@ LoRa Mesh needs to be robust to bad-actors that deny access to transmit.
 RFC-XXXX
 ------------------------------------------------------------------------------
 1. Introduction
+<!-- what is driving the exponential growth of LoRa? -->
 2. Terminology
 3. Overview
 4. Architecture
