@@ -5,7 +5,30 @@
 <!-- what need is addressed? -->
 
 # Status of This Memo
-<!-- is this a memo or a proposal? -->
+<!-- is this informational or a proposal? -->
+
+<!-- INFORMATIONAL
+This document is not an Internet Standards Track specification; it is
+   published for informational purposes.
+
+   This document is a product of the Internet Engineering Task Force
+   (IETF).  It represents the consensus of the IETF community.  It has
+   received public review and has been approved for publication by the
+   Internet Engineering Steering Group (IESG).  Not all documents
+   approved by the IESG are candidates for any level of Internet
+   Standard; see [Section 2 of RFC 7841](https://datatracker.ietf.org/doc/html/rfc7841#section-2).
+
+   Information about the current status of this document, any errata,
+   and how to provide feedback on it may be obtained at
+   https://www.rfc-editor.org/info/rfcXXXX.
+-->
+<!-- PROPOSAL
+This is an Internet Standards Track document.
+
+This document is a product of the Internet Engineering Task Force (IETF). It represents the consensus of the IETF community. It has received public review and has been approved for publication by the Internet Engineering Steering Group (IESG). Further information on Internet Standards is available in Section 2 of RFC 7841.
+
+Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfcXXXX.
+-->
 
 # Copyright Notice
 Copyright (c) 2021 IETF Trust and the persons identified as the document authors. All rights reserved.
