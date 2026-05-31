@@ -1,11 +1,20 @@
 RFC - Mesh LoRa Anonymity
 ==================================================================
 # Abstract
+Users desire anonymous communication
+ * whistleblowers - expose practices that negatively impact the world
+ * censorship - allow exchange of censored information
 
-<!-- what need is addressed? -->
+Mesh LoRa presents an opportunity to design for anonymity - exceeding
+the anonymity provided by use of other communications (phone, internet, etc.).
 
 # Status of This Memo
-<!-- is this a memo or a proposal? -->
+This is an Internet Standards Track document.
+<!--
+This document is a product of the Internet Engineering Task Force (IETF). It represents the consensus of the IETF community. It has received public review and has been approved for publication by the Internet Engineering Steering Group (IESG). Further information on Internet Standards is available in Section 2 of RFC 7841.
+
+Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfcXXX.
+-->
 
 # Copyright Notice
 Copyright (c) 2021 IETF Trust and the persons identified as the document authors. All rights reserved.
