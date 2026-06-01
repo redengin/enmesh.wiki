@@ -31,10 +31,10 @@ LoRa Anonymity is quantified by
  * Irreducible Anonymity - exposure of user's location simply by use
    - Transmitting on LoRa uses [RF](https://en.wikipedia.org/wiki/Radio_frequency).
      Monitors of RF transmissions are able to triangulate the location of the
-     sender.
+     user.
  * Reducible Anonymity - exposure of the user's location by Mesh LoRa protocol
    - Mesh LoRa protocols **must not allow tracing** of communications that would
-     expose the location of the sender.
+     expose the location of the user.
 
 Anonymity over LoRa
 <!-- describe the design -->
