@@ -27,7 +27,6 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 <!-- why aren't current designs able to meet the need? -->
 
 # Mesh LoRa Anonymity
-===============================================================================
 LoRa Anonymity is quantified by
  * Irreducible Anonymity - exposure of user's location simply by use
    - Transmitting on LoRa uses [RF](https://en.wikipedia.org/wiki/Radio_frequency).
