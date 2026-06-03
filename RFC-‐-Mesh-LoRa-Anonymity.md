@@ -27,18 +27,8 @@ Users seek anonymous communication to avoid being censored by governments or spa
 Users simply want to be able to communicate with each other without interference by governments or marketers.
 
 # Mesh LoRa Anonymity
-There needs to be an RFC on the design for anonymity as a trait of communication. (see [IANA gap](#iana-anomymity-gap))
-
-
-
-LoRa Anonymity is quantified by
- * Irreducible Anonymity - exposure of user's location simply by use
-   - Transmitting on LoRa uses [RF](https://en.wikipedia.org/wiki/Radio_frequency).
-     Monitors of RF transmissions are able to triangulate the location of the
-     user.
- * Reducible Anonymity - exposure of the user's location by Mesh LoRa protocol
-   - Mesh LoRa protocols **must not allow tracing** of communications that would
-     expose the location of the user.
+There needs to be an RFC on the design for anonymity as a trait of communication.
+<!-- FIXME (see [IANA gap](#iana-anomymity-gap))  -->
 
 Anonymity over LoRa
 <!-- describe the design -->
@@ -61,6 +51,13 @@ Anonymity over LoRa
 # IANA Considerations
 <!-- identify impacts to to IANA -->
 * <a id="iana-anonymity-gap"> RFC on Anonymity</a>
+  * Motivation
+    * Anonymity is a recent concern. Users have embraced the internet as means to communicate across the world.
+    * Users didn't anticipate a surveillance economy that creates
+      * censorship - ability of some other authority to dictate what can and can not be discussed
+      * monetization of their communications
+        * a third party that de-anonymizes their communications to allow marketers to focus directly upon users
+
 
 # References
 <!-- identify the references -->
