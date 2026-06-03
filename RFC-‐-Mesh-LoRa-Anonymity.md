@@ -60,7 +60,7 @@ Anonymity over LoRa
 
 # IANA Considerations
 <!-- identify impacts to to IANA -->
-* <a name="iana-anonymity-gap"> RFC on Anonymity</a>
+* <a id="iana-anonymity-gap"> RFC on Anonymity</a>
 
 # References
 <!-- identify the references -->
