@@ -27,7 +27,7 @@ Users seek anonymous communication to avoid being censored by governments or spa
 Users simply want to be able to communicate with each other without interference by governments or marketers.
 
 # Mesh LoRa Anonymity
-There needs to be an RFC on the design for anonymity as a trait of communication. (see 
+There needs to be an RFC on the design for anonymity as a trait of communication. (see [IANA gap](#iana-anomymity-gap))
 
 
 
@@ -60,7 +60,7 @@ Anonymity over LoRa
 
 # IANA Considerations
 <!-- identify impacts to to IANA -->
-* RFC on Anonymity
+* <a name="iana-anonymity-gap"> RFC on Anonymity</a>
 
 # References
 <!-- identify the references -->
