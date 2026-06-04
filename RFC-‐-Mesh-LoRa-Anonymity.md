@@ -15,7 +15,8 @@ ensuring that Mesh LoRa communications don't allow communications to be
 traced back to the transmission location.
 
 By combining Mesh LoRa with the internet, anonymity can leverage the
- obfuscation provided by anonymous tunneling.
+ obfuscation provided by anonymous tunneling
+ (encapsulation of the communication for routing over channels).
 
 # Status of This Memo
 This is an Internet Standards Track document.
