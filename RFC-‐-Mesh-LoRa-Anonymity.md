@@ -3,10 +3,21 @@ RFC - Mesh LoRa Anonymity
 # Abstract
 Users desire anonymous communication
  * whistleblowers - expose practices that negatively impact the world
- * censorship - allow exchange of censored information
+ * overcome censorship - allow free exchange information
 
 Mesh LoRa presents an opportunity to design for anonymity - exceeding
-the anonymity provided by use of other communications (phone, internet, etc.).
+the anonymity provided by use of other communication channels
+(phone, internet, etc.).
+
+As LoRa is an RF protocol. Identifying the location of the transmission
+**should** require RF triangulation - This document provides guidance on
+ensuring that Mesh LoRa communications don't allow communications to be
+traced back to the transmission location.
+
+LoRa supports increased anonymity as the location of the user **should**
+be only possible by RF triangulation. By combining Mesh LoRa with both
+LoRa and the internet, anonymity can leverage the obfuscation provided
+by anonymous tunneling.
 
 # Status of This Memo
 This is an Internet Standards Track document.
