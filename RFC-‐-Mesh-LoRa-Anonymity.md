@@ -45,15 +45,15 @@ Copyright (c) 2021 IETF Trust and the persons identified as the document authors
 This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents (https://trustee.ietf.org/license-info) in effect on the date of publication of this document. Please review these documents carefully, as they describe your rights and restrictions with respect to this document. Code Components extracted from this document must include Simplified BSD License text as described in Section 4.e of the Trust Legal Provisions and are provided without warranty as described in the Simplified BSD License.
 
 # Motivation
-We live in a surveillance economy - making it economically valuable to de-anonymize users (by both governments and marketers).
+We live in a [surveillance economy](https://en.wikipedia.org/wiki/Surveillance_capitalism) - making it economically valuable to de-anonymize users (by both governments and marketers).
 Users seek to communicate without interference. To mitigate the interference of the surveillance economy, users
 must be able to communicate anonymously. 
 
 # Mesh LoRa Anonymity
 
-
 1. Introduction
-<!-- what concepts are you introducing to current designs -->
+Mesh LoRa implementations will evolve toward the needs of the users. Mesh LoRa implementations that use this
+guidance are able to provide a higher level of anonymity. Under the surveilance economy 
 
 2. Terminology
 <!-- what terminology are you introducing -->
