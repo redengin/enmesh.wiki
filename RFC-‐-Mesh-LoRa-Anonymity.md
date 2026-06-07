@@ -57,10 +57,17 @@ guidance are able to provide a higher level of anonymity. As users become more a
 they will seek out anonymous connectivity.
 
 2. Terminology
-<!-- what terminology are you introducing -->
+* Mesh LoRa Anonymity Strength - difficulty of deducing the user's physical location by usage of a Mesh LoRa
+    implementation.
 
 3. Overview
-<!-- how does one understand this design at a high-level -->
+This guidance is provided to strengthen `Mesh LoRa Anonymity Strength` by identifying the properties of
+LoRa communication that if published by the Mesh LoRa implementation would reduce anonymity.
+
+Additional anonymity can also be provided by tunneling within Mesh LoRa - by providing a mechanism
+for users to create tunnels within Mesh LoRa to further obfuscate their location. The design for
+internal Mesh LoRa tunnels isn't a concern of this document, but as new threats to Mesh LoRa anonymity
+are found new RFCs will be created.  
 
 4. Architecture
 <!-- guidance toward designers/implementers -->
