@@ -53,7 +53,8 @@ must be able to communicate anonymously.
 
 1. Introduction
 Mesh LoRa implementations will evolve toward the needs of the users. Mesh LoRa implementations that use this
-guidance are able to provide a higher level of anonymity. Under the surveilance economy 
+guidance are able to provide a higher level of anonymity. As users become more aware of the surveillance economy,
+they will seek out anonymous connectivity.
 
 2. Terminology
 <!-- what terminology are you introducing -->
