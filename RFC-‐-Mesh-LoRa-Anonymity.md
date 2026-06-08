@@ -19,16 +19,15 @@ Tunneling only increases anonymity if there is lots of traffic on the tunnel end
 only one transmitting on a tunnel endpoint, correlating traffic back to your location is simply deduced.
 
 By combining Mesh LoRa with the internet, tunneling algorithms can take advantage of the 
-increased anonymity of LoRa transmissions (as locating a LoRa transmitter
-requires RF triangulation). This allows anonymous protocols
+increased anonymity of Mesh LoRa anonymity. This allows anonymous protocols
 ([Onion](https://en.wikipedia.org/wiki/Onion_routing),
-[Garlic](https://en.wikipedia.org/wiki/Garlic_routing)) to gather routing information via
-an anonymous Mesh LoRa - minimizing the time to establish anonymous routes by being able to
-access routes anonymously (rather than the time-intensive algorithms used to make internet
-exchange anonymous/obfuscated.
+[Garlic](https://en.wikipedia.org/wiki/Garlic_routing)) to gather anonymous routing information
+via an anonymous Mesh LoRa - increasing the timeliness of acquiring anonymous routes by
+eliminating the need to anonymize the exchange.  
 
 Mesh LoRa requires repeating LoRa transmissions - enhancing the anonymity of the communication
-as the repeated transmissions **should** obfuscate the original location.
+as the repeated transmissions **should** obfuscate the original location. This guidance identifies
+specific LoRa transmission data that if published on a Mesh LoRa would threaten anonymity.
 
 
 # Status of This Memo
