@@ -51,16 +51,17 @@ must be able to communicate anonymously.
 # Mesh LoRa Anonymity
 
 1. Introduction
+
 Mesh LoRa implementations will evolve toward the needs of the users. Mesh LoRa implementations that use this
 guidance are able to provide a higher level of anonymity. As users become more aware of the surveillance economy,
-they will seek out anonymous connectivity.
+they will seek out anonymous connectivity. Mesh LoRa implementations can provide higher anonymity by leveraging
+distributed communication over RF.
 
 2. Terminology
-* Mesh LoRa Anonymity Strength - difficulty of deducing the user's physical location by usage of a Mesh LoRa
-    implementation.
+* Anonymity Strength - difficulty of deducing the user's physical location by usage of a protocol.
 
 3. Overview
-This guidance is provided to strengthen `Mesh LoRa Anonymity Strength` by identifying the properties of
+This guidance is provided to strengthen `Anonymity Strength` by identifying the properties of
 LoRa communication that if published by the Mesh LoRa implementation would reduce anonymity.
 
 Additional anonymity can also be provided by tunneling within Mesh LoRa - by providing a mechanism
