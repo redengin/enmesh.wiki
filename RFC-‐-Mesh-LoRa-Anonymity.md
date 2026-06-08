@@ -60,7 +60,7 @@ distributed communication over RF.
 2. Terminology 
 * Anonymity Strength - difficulty of deducing the user's physical location by usage of a protocol.
 
-3. Overview 
+3. Overview  
 This guidance is provided to strengthen `Anonymity Strength` by identifying the properties of
 LoRa communication that if published by the Mesh LoRa implementation would reduce anonymity.
 
