@@ -70,6 +70,14 @@ internal Mesh LoRa tunnels isn't a concern of this document, but as new threats 
 are found new RFCs will be created.  
 
 4. Architecture
+4.1. LoRa communication properties that diminish anonymity
+Mesh LoRa implementations **should** only publish this information as necessary to support the network -
+  but **must** never expose users.
+* signal-strength - this would allow an observer to expose the location of the transmission
+   by analyzing this property of Mesh LoRa communications.
+
+
+
 <!-- guidance toward designers/implementers -->
 
 # Security Considerations
