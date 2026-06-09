@@ -75,7 +75,7 @@ new RFCs will be created [references](#references).
 
 4. Architecture
   
-4.1. LoRa communication properties that reduce `Anonymity Strength`  
+4.1. LoRa communication properties that reduce `Anonymity Strength`
 Mesh LoRa implementations **should** only publish this information as necessary to support the network -
   but **must** never expose users.
 * signal-strength - allows observers to concentrate RF-triangulation efforts to a much smaller
