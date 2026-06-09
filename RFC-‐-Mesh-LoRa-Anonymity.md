@@ -27,7 +27,7 @@ eliminating the need to anonymize the exchange.
 
 Mesh LoRa requires repeating LoRa transmissions which enhances the anonymity of the communication
 as the repeated transmissions **should** obfuscate the original location. This guidance identifies
-specific LoRa transmission data that if published on a Mesh LoRa would threaten anonymity.
+specific LoRa transmission data that if openly published on a Mesh LoRa would threaten anonymity.
 
 
 # Status of This Memo
@@ -45,8 +45,9 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 # Motivation
 We live in a [surveillance economy](https://en.wikipedia.org/wiki/Surveillance_capitalism) - making it economically valuable to de-anonymize users (by both governments and marketers).
+
 Users seek to communicate without interference. To mitigate the interference of the surveillance economy, users
-must be able to communicate anonymously. 
+must be able to communicate anonymously.
 
 # Mesh LoRa Anonymity
 
@@ -59,10 +60,17 @@ distributed communication over RF.
 
 2. Terminology 
 * Anonymity Strength - difficulty of deducing the user's physical location by usage of a protocol.
+* [Surveillance Economy](https://en.wikipedia.org/wiki/Surveillance_capitalism) - `Anonymity Strength`
+  can be measured by the **cost** necessary to de-anonymize communications. Increasing the **cost**
+  of de-anonymizing communications, increases the `Anonymity Strength`. 
+
 
 3. Overview  
-This guidance is provided to strengthen `Anonymity Strength` by identifying the properties of
+This guidance is provided to enhance `Anonymity Strength` by identifying the properties of
 LoRa communication that if published by the Mesh LoRa implementation would reduce `Anonymity Strength`.
+
+`Anonymity Strength` reflects the cost of de-anonymizing the users. By increasing the cost to the
+surveilance economy.
 
 Additional anonymity can also be provided by tunneling within Mesh LoRa - by providing a mechanism
 for users to create tunnels within Mesh LoRa to further obfuscate their location. The design for
