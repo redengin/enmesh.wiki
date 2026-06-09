@@ -71,7 +71,7 @@ LoRa communication that if published by the Mesh LoRa implementation would reduc
 
 As new threats to Mesh LoRa `Anonymity Strength` are found, this RFC will be updated - providing
 general architecture guidance to mitigate the threat. Where threats require specific mitigation,
-new RFCs will be created [referenced](#references).  
+new RFCs will be created [references](#references).  
 
 4. Architecture
   
