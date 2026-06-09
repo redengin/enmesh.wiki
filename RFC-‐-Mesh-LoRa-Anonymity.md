@@ -69,10 +69,9 @@ distributed communication over RF.
 This guidance is provided to enhance `Anonymity Strength` by identifying the properties of
 LoRa communication that if published by the Mesh LoRa implementation would reduce `Anonymity Strength`.
 
-Additional anonymity can also be provided by tunneling within Mesh LoRa - by providing a mechanism
-for users to create tunnels within Mesh LoRa to further obfuscate their location. The design for
-internal Mesh LoRa tunnels isn't a concern of this document, but as new threats to Mesh LoRa anonymity
-are found new RFCs will be created.  
+As new threats to Mesh LoRa `Anonymity Strength` are found, this RFC will be updated - providing
+general architecture guidance to mitigate the threat. Where threats require specific mitigation,
+new RFCs will be created [referenced](#references).  
 
 4. Architecture
   
