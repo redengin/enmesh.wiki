@@ -61,7 +61,7 @@ distributed communication over RF.
 2. Terminology 
 * Anonymity Strength - difficulty of deducing the user's physical location by usage of a protocol.
 * [Surveillance Economy](https://en.wikipedia.org/wiki/Surveillance_capitalism) - `Anonymity Strength`
-  can be measured by the **cost** necessary to de-anonymize communications. Increasing the **cost**
+  can be quantified by the **cost** necessary to de-anonymize communications. Increasing the **cost**
   of de-anonymizing communications, increases the `Anonymity Strength`. 
 
 
