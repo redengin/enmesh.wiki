@@ -62,7 +62,7 @@ distributed communication over RF.
 
 3. Overview  
 This guidance is provided to strengthen `Anonymity Strength` by identifying the properties of
-LoRa communication that if published by the Mesh LoRa implementation would reduce anonymity.
+LoRa communication that if published by the Mesh LoRa implementation would reduce `Anonymity Strength`.
 
 Additional anonymity can also be provided by tunneling within Mesh LoRa - by providing a mechanism
 for users to create tunnels within Mesh LoRa to further obfuscate their location. The design for
@@ -73,9 +73,10 @@ are found new RFCs will be created.
 4.1. LoRa communication properties that diminish anonymity  
 Mesh LoRa implementations **should** only publish this information as necessary to support the network -
   but **must** never expose users.
-* signal-strength - this would allow an observer to expose the location of the transmission
-   by analyzing this property of Mesh LoRa communications.
-
+* signal-strength - allows observers to concentrate RF-triangulation efforts to a much smaller
+   geographical range, decreasing the effort/cost of geo-locating the sender.
+* timestamps - this would allow an observer to expose the location of the transmission
+   by analyzing this property to deduce the sender's location by 
 
 
 <!-- guidance toward designers/implementers -->
