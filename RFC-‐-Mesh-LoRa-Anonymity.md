@@ -69,9 +69,6 @@ distributed communication over RF.
 This guidance is provided to enhance `Anonymity Strength` by identifying the properties of
 LoRa communication that if published by the Mesh LoRa implementation would reduce `Anonymity Strength`.
 
-`Anonymity Strength` reflects the cost of de-anonymizing the users. By increasing the cost to the
-surveilance economy.
-
 Additional anonymity can also be provided by tunneling within Mesh LoRa - by providing a mechanism
 for users to create tunnels within Mesh LoRa to further obfuscate their location. The design for
 internal Mesh LoRa tunnels isn't a concern of this document, but as new threats to Mesh LoRa anonymity
