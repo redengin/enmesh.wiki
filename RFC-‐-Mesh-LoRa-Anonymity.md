@@ -74,20 +74,41 @@ for users to create tunnels within Mesh LoRa to further obfuscate their location
 internal Mesh LoRa tunnels isn't a concern of this document, but as new threats to Mesh LoRa anonymity
 are found new RFCs will be created.  
 
-4. Architecture  
-4.1. LoRa communication properties that diminish anonymity  
+4. Architecture
+  
+4.1. LoRa communication properties that reduce `Anonymity Strength`  
 Mesh LoRa implementations **should** only publish this information as necessary to support the network -
   but **must** never expose users.
 * signal-strength - allows observers to concentrate RF-triangulation efforts to a much smaller
    geographical range, decreasing the effort/cost of geo-locating the sender.
-* timestamps - this would allow an observer to expose the location of the transmission
-   by analyzing this property to deduce the sender's location by 
+* timestamps - allows observers to deduce senders by identifying patterns of when the sender uses Mesh LoRa.
+  * while patterns of usage by a sender will always be observable at the Mesh LoRa protocol level, providing
+      public timestamps reduces the effort/cost to deduce the sender.
 
+4.2. Secrets Privacy
+To mitigate against man-in-the-middle attacks due to exposure of private keys, Mesh Lora designs **must**
+never unnecessarily expose private keys. Only the sender and receiver should have the private keys.
+  * Mesh LoRa implementations **should** never send private keys to an intermediate device
+    * malicious actors could recover these private keys from the intermediate device either by
+        physical access or software exploit.
 
-<!-- guidance toward designers/implementers -->
+4.3. Anonymizing Public Communications
+The growth of Mesh LoRa is largely due to the ability to openly communicate with others.
+`Anonymity Strength` of public communications can be enhanced by protocols that provide
+[deniable authentication](https://en.wikipedia.org/wiki/Deniable_authentication)
+
+4.4. Intra-Mesh LoRa tunneling
+As Mesh LoRa density increases, Mesh LoRa designs will require a routing protocol
+to minimize LoRa channel contention. The Mesh LoRa routing protocol **should**
+allow users to leverage a discovered route to the endpoint to use the intermediate
+route secrets to tunnel the packet (i.e. create envelopes) - each intermediate route node decrypts
+the envelope as it forwards toward the endpoint.
+* the size of the original packet **must** not be reduced
+   * changing the size of the packet allows observers to track the change in packet size to deduce the sender.
 
 # Security Considerations
-<!-- describe the security impact to users -->
+Raising the effort/cost of de-anonymizing Mesh LoRa participants enhances security by leveraging
+`Anonymity Strength` as a quality enhancement of secure communications. 
 
 # IANA Considerations
 <!-- identify impacts to to IANA -->
