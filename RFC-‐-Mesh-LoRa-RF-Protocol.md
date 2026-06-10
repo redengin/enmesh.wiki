@@ -22,6 +22,20 @@ LoRa Mesh needs to be robust to bad-actors that deny access to transmit.
 RFC-XXXX
 ------------------------------------------------------------------------------
 1. Introduction
+It is difficult to jam LoRa, as the LoRa RF protocol will always choose to receive
+from the highest quality signal sender. LoRa can't be jammed by simply creating
+noise on the RF spectrum - as LoRa is able to communicate even beneath the noise
+floor of the RF spectrum.
+
+LoRa can discriminate traffic even on a common RF frequency by discerning LoRa
+qualities of the transmission
+* bandwidth
+* spreading-factor
+* coding-rate
+
+
+
+
 <!-- what is driving the exponential growth of LoRa? -->
 2. Terminology
 3. Overview
