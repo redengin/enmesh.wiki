@@ -29,7 +29,6 @@ Mesh LoRa requires repeating LoRa transmissions which enhances the anonymity of 
 as the repeated transmissions **should** obfuscate the original location. This guidance identifies
 specific LoRa transmission data that if openly published on a Mesh LoRa would threaten anonymity.
 
-
 # Status of This Memo
 This is an Internet Standards Track document.
 <!--
@@ -52,7 +51,6 @@ must be able to communicate anonymously.
 # Mesh LoRa Anonymity
 
 1. Introduction
-
 Mesh LoRa implementations will evolve toward the needs of the users. Mesh LoRa implementations that use this
 guidance are able to provide a higher level of anonymity. As users become more aware of the surveillance economy,
 they will seek out anonymous connectivity. Mesh LoRa implementations can provide higher anonymity by leveraging
@@ -79,8 +77,10 @@ new RFCs will be created [references](#references).
 
 Mesh LoRa implementations **should** only publish this information as necessary to support the network -
   but **must** never expose users.
-* signal-strength - allows observers to concentrate RF-triangulation efforts to a much smaller
-   geographical range, decreasing the effort/cost of geo-locating the sender.
+* signal-strength - allows observers to concentrate upon a smaller
+   geographical area, decreasing the effort/cost of locating the sender.
+* path (hops across Mesh LoRa) - allows observers to concentrate upon a smaller geographical area,
+    decreasing the effort/cost of locating the sender. 
 * timestamps - allows observers to deduce senders by identifying patterns of when the sender uses Mesh LoRa.
   * while patterns of usage by a sender will always be observable at the Mesh LoRa protocol level, providing
       public timestamps reduces the effort/cost to deduce the sender.
