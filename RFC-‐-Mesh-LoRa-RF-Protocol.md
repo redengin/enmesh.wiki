@@ -25,13 +25,22 @@ RFC-XXXX
 It is difficult to jam LoRa, as the LoRa RF protocol will always choose to receive
 from the highest quality signal sender. LoRa can't be jammed by simply creating
 noise on the RF spectrum - as LoRa is able to communicate even beneath the noise
-floor of the RF spectrum.
+floor.
 
-LoRa can discriminate traffic even on a common RF frequency by discerning LoRa
-qualities of the transmission
+LoRa discriminates traffic by discerning properties of the transmission
+* frequency
 * bandwidth
 * spreading-factor
 * coding-rate
+
+Where traditional jamming was a P problem (simplify identify the frequency),
+LoRa can be used to create NP problems by it's design toward properties.
+NP problems require lots of compute (cost). For Mesh LoRa designs to be
+robust, they should maximize the use of LoRa properties to overcome the
+ability of the observer to create a denial-of-service of LoRa.
+
+
+
 
 
 
