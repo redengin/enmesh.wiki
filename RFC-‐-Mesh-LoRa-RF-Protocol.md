@@ -15,9 +15,24 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
-LoRa design provides communication channels that only allow **one node** to transmit at a time.
+Current mesh implementations using LoRa are struggling to provide transmit
+availability. Current mesh implementations use a single LoRa channel.
+As the density of users increases, contention for the LoRa channel reduces
+transmit availability.
 
-LoRa Mesh needs to be robust to bad-actors that deny access to transmit.
+Bad-actor LoRa nodes within the mesh topography are able to create a
+denial of service attack, by constantly transmitting on a LoRa channel.
+
+Mesh LoRa design mitigates the denial of service attack by
+a bad-actor constantly transmitting on a LoRa channel.
+
+Mesh LoRa design prioritizes anonymity (see [Mesh LoRa Anonymity]())
+
+
+LoRa design provides communication channels that only allow **one node** to transmit at a time.
+Allowing a single bad-actor to deny service to 
+
+Mesh LoRa needs to be robust to bad-actors that deny access to transmit. 
 
 RFC-XXXX
 ------------------------------------------------------------------------------
