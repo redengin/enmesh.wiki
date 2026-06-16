@@ -26,7 +26,7 @@ denial of service attack, by constantly transmitting on a LoRa channel.
 Mesh LoRa design mitigates the denial of service attack by
 a bad-actor constantly transmitting on a LoRa channel.
 
-Mesh LoRa design prioritizes anonymity (see [Mesh LoRa Anonymity](RFC-Mesh-LoRa-Anonymity)).
+Mesh LoRa design prioritizes anonymity (see [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)).
 
 
 LoRa design provides communication channels that only allow **one node** to transmit at a time.
