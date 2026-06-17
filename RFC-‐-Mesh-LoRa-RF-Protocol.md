@@ -60,11 +60,18 @@ LoRa discriminates traffic by discerning properties of the transmission
 * spreading-factor
 * coding-rate
 
-Where traditional jamming was a P problem (simplify identify the frequency),
+Current mesh lora implementations are a P problem (as they use a single
+LoRa channel) - allowing malicious actors to dominate the mesh once the
+LoRa channel properties are known.
+
 LoRa can be used to create NP problems by it's design toward properties.
-NP problems require lots of compute (cost). For Mesh LoRa designs to be
-robust, they should maximize the use of LoRa properties to maximize the
-cost of a malicious observer.
+As NP problems require polynomial time, the robustness of Mesh LoRa can
+be measured by the frequency of the change of LoRa properties vs. the
+time necessary to solve the NP problem.
+
+
+
+
 
 <!-- what is driving the exponential growth of LoRa? -->
 2. Terminology
