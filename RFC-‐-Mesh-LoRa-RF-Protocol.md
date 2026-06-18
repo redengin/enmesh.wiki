@@ -82,6 +82,11 @@ time necessary to solve the NP problem.
 
 3. Overview
 ### Leveraging the old
+Before access to to internet was ubiquitous, users communicated over [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system).
+To connect to the BBS, one had to know a phone number (channel) and authenticate (username/password).
+BBS users wanted to communicate across BBS nodes and created [Usenet](https://en.wikipedia.org/wiki/Usenet_newsgroup). Usenet is
+still used today as it provides some anonymity.  
+Accessing **private** Usenet forums requires authorization of the client/service - **private** channel participants vote to support access.
 
 
 4. Architecture
