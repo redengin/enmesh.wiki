@@ -78,12 +78,12 @@ time necessary to solve the NP problem.
 
 2. Terminology
 * [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
-
-
-
-<!-- what is driving the exponential growth of LoRa? -->
+* [LoRa](https://en.wikipedia.org/wiki/LoRa)
 
 3. Overview
+### Leveraging the old
+
+
 4. Architecture
 
 Security Considerations
