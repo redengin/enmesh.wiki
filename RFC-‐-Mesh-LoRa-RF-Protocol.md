@@ -76,12 +76,13 @@ As NP problems require polynomial time, the robustness of Mesh LoRa can
 be measured by the frequency of the change of LoRa properties vs. the
 time necessary to solve the NP problem.
 
-
+2. Terminology
+* [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
 
 
 
 <!-- what is driving the exponential growth of LoRa? -->
-2. Terminology
+
 3. Overview
 4. Architecture
 
