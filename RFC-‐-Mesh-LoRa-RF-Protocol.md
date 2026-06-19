@@ -6,11 +6,10 @@ Mesh LoRa implementations allow users to communicate with others beyond the reac
 Mesh LoRa implementations are now struggling with managing transmit availability as the density of nodes increases.
 
 This design seeks to maximize anonymity [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) while
-also ensuring transmit availability for mesh LoRa participants.
+also ensuring transmit availability for Mesh LoRa participants.
 
-Current mesh LoRa implementations are easily spammed, a bad-actor can send low-value messages (advertisements, etc.)
-This design allows users of Mesh LoRa to democratically judge participants - only allowing good-actor's messages
-to be forwarded.
+Current Mesh LoRa implementations are easily spammed, a bad-actor can send lots of low-value messages (e.g. advertisements, troll-bots).
+This design allows Mesh LoRa users to judge communications and organically control the forwarding of messages on the mesh.
 
 # Status of This Memo
 This is an internet Standards Track document.
