@@ -6,6 +6,7 @@ Mesh LoRa implementations allow users to communicate with others beyond the reac
 Current Mesh LoRa implementations are now struggling with managing transmit availability as the density of nodes increases.
 
 Mesh LoRa provides value by
+TBD
 <!-- identify properties of Mesh LoRa that are valuable -->
 
 <!--
