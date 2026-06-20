@@ -6,8 +6,8 @@ Mesh LoRa implementations allow users to communicate with others beyond the reac
 Current Mesh LoRa implementations are now struggling with managing transmit availability as the density of nodes increases.
 
 Mesh LoRa provides value by
-* increasing access to transmit and receive - by using multiple LoRa channels
-* increasing access to information - by providing cached data that is synchronized across the Mesh LoRa participants
+* Increasing access to transmit and receive - by using multiple LoRa channels
+* Increasing access to information - by providing cached data that is synchronized across the Mesh LoRa participants
  - Mesh LoRa doesn't have the bandwidth to support large transfers
    - user's should provide [URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to large information 
 
