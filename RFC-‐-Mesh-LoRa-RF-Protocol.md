@@ -7,9 +7,13 @@ Current Mesh LoRa implementations are now struggling with managing transmit avai
 
 Mesh LoRa provides value by
 * Increasing access to transmit and receive - by using multiple LoRa channels
-* Increasing access to information - by providing cached data that is synchronized across the Mesh LoRa participants
-  - Mesh LoRa doesn't have the bandwidth (nor node strorage) to support large transfers
-    - user's should provide [URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to large information 
+* Increasing access to data - by providing cached data that is synchronized across the Mesh LoRa participants
+  - Mesh LoRa doesn't have the bandwidth to support timely transfers of large data
+    - user's should use [URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to large data, to provide
+      high-bandwidth access to data.
+  - [URNs](https://en.wikipedia.org/wiki/Uniform_Resource_Name) - allow the users to identify the 'name' of the data
+     - Mesh LoRa nodes can use their storage to provide Mesh LoRa access to information - at low bandwidth
+
 
 
 
