@@ -9,10 +9,10 @@ Mesh LoRa provides value by
 * Increasing access to transmit and receive - by using multiple LoRa channels
 * Increasing access to data - by providing cached data that is synchronized across the Mesh LoRa participants
   - Mesh LoRa doesn't have the bandwidth to support timely transfers of large data
-    - user's should use [URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to large data, to provide
+    - user's should use [URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to provide
       high-bandwidth access to data.
-  - [URNs](https://en.wikipedia.org/wiki/Uniform_Resource_Name) - allow the users to identify the 'name' of the data
-     - Mesh LoRa nodes can use their storage to provide Mesh LoRa access to information - at low bandwidth over LoRa
+  - [URNs](https://en.wikipedia.org/wiki/Uniform_Resource_Name)
+     - Mesh LoRa nodes can use their storage to provide access to information at low bandwidth over LoRa
        - where currently storage capacity of LoRa nodes is very limited, these nodes can be easily modified to
          use additional storage (sdcard, usb drive, etc.)
 
