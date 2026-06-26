@@ -58,22 +58,14 @@ triangulation of the sender - which under dense Mesh LoRa networks
 is extremely difficult as the anonymity design decouples the transmission
 from it's location.
 
-
-<!--
-Mesh LoRa design prioritizes anonymity (see [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)).
-Anonymization using internet protocol must create large amounts of traffic to obscure the
-location of the user. Designing Mesh LoRa toward anonymity, mitigates the need for this additional
-traffic to obscure the location of the sender. [LPWAN/LoraWan](https://datatracker.ietf.org/doc/html/rfc8376)
-focuses on leveraging internet protocol [IP](https://datatracker.ietf.org/doc/html/rfc791) -
-providing a design for LoRa mesh protocols that seek to match IP qualities (low anonymity).
--->
-
 ### Timeliness - delay between the sender and receiver
-Current LoRa mesh protocols follow the internet protocol routing paradigm to minimize
-timeliness. These routing protocols allow de-anonymization.
+Current LoRa mesh protocols follow the internet protocol routing paradigm to maximize
+timeliness. These routing protocols allow de-anonymization, as they expose the route
+back to the sender.
 
-As an anonymous protocol, Mesh LoRa can't guarantee timeliness, but per design
-can minimize the timeliness - matching or exceeding the timeliness of other routing protocols.
+As an anonymous protocol, Mesh LoRa can't guarantee timeliness - but per design
+can maximize the timeliness, matching or exceeding the timeliness of current LoRa mesh
+protocols while being robust to bad-actors.
 
 
 LoRa design provides communication channels that only allow **one node** to transmit at a time.
