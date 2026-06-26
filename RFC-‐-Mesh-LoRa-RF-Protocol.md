@@ -35,8 +35,29 @@ availability. Current mesh implementations use a single LoRa channel.
 As the density of users increases, contention for the LoRa channel reduces
 transmit availability.
 
-Bad-actor LoRa nodes within the mesh topography are able to create a
+Malicious LoRa nodes within the mesh topography are able to create a
 denial-of-service attack, by constantly transmitting on a LoRa channel.
+
+Anonymity traits were adopted to protocols - requiring complex
+multiple transfers to obscure the sender's location.
+Anonymization using internet protocol creates large amounts of traffic to obscure the
+location of the user. Designing Mesh LoRa toward anonymity, mitigates the need for this additional
+traffic to obscure the location of the sender. [LPWAN/LoraWan](https://datatracker.ietf.org/doc/html/rfc8376)
+focuses on leveraging internet protocol [IP](https://datatracker.ietf.org/doc/html/rfc791) -
+providing a design for LoRa mesh protocols that seek to match IP protocol traits.
+
+By designing
+Mesh LoRa toward anonymity traits (leveraging the anonymization provided
+by LoRa RF communications) communications on the Mesh LoRa network are
+much more anonymized than other channels. For example, IP communications
+can be traced back with support of the Internet Service Provider (ISP),
+and telecom modem communications can be traced back by the telecom provider.
+To locate a LoRa transmitter using a protocol designed per 
+[Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) would require
+triangulation of the sender - which under dense Mesh LoRa networks
+is extremely difficult as the anonymity design decouples the transmission
+from it's location.
+
 
 <!--
 Mesh LoRa design prioritizes anonymity (see [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)).
