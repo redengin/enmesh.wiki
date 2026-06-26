@@ -6,7 +6,10 @@ Mesh LoRa implementations allow users to communicate with others beyond the reac
 Current Mesh LoRa implementations are now struggling with managing transmit availability as the density of nodes increases.
 
 Mesh LoRa provides value by
-* Increasing access to transmit and receive - by using multiple LoRa channels
+* Increasing access to transmit - by using multiple LoRa channels
+  * mitigates the denial-of-service by a transmitter dominating transmit access
+    - current Mesh LoRa implementations only support a single LoRa channel - allowing a local transmitter
+      to deny trasmit access.
 * Increasing access to data - by providing cached data that is synchronized across the Mesh LoRa participants
   - Mesh LoRa doesn't have the bandwidth to support timely transfers of large data
     - user's should use [URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to provide
@@ -15,15 +18,7 @@ Mesh LoRa provides value by
      - Mesh LoRa nodes can use their storage to provide access to information at low bandwidth over LoRa
        - where currently storage capacity of LoRa nodes is very limited, these nodes can be easily modified to
          use additional storage (sdcard, usb drive, etc.)
-
-
-<!--
-This design seeks to maximize anonymity [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) while
-also ensuring transmit availability for Mesh LoRa participants.
-
-Current Mesh LoRa implementations are easily spammed, a bad-actor can send lots of low-value messages (e.g. advertisements, troll-bots).
-This design allows Mesh LoRa users to judge communications and organically control the forwarding of messages on the mesh.
--->
+* Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
 # Status of This Memo
 This is an internet Standards Track document.
@@ -41,17 +36,16 @@ As the density of users increases, contention for the LoRa channel reduces
 transmit availability.
 
 Bad-actor LoRa nodes within the mesh topography are able to create a
-denial of service attack, by constantly transmitting on a LoRa channel.
+denial-of-service attack, by constantly transmitting on a LoRa channel.
 
-Mesh LoRa design mitigates the denial of service attack by
-a bad-actor constantly transmitting on a LoRa channel.
-
+<!--
 Mesh LoRa design prioritizes anonymity (see [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)).
 Anonymization using internet protocol must create large amounts of traffic to obscure the
 location of the user. Designing Mesh LoRa toward anonymity, mitigates the need for this additional
 traffic to obscure the location of the sender. [LPWAN/LoraWan](https://datatracker.ietf.org/doc/html/rfc8376)
 focuses on leveraging internet protocol [IP](https://datatracker.ietf.org/doc/html/rfc791) -
 providing a design for LoRa mesh protocols that seek to match IP qualities (low anonymity).
+-->
 
 ### Timeliness - delay between the sender and receiver
 Current LoRa mesh protocols follow the internet protocol routing paradigm to minimize
