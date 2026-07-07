@@ -47,8 +47,7 @@ timeliness. These routing protocols allow de-anonymization, as they expose the r
 back to the sender.
 
 As an anonymous protocol, Mesh LoRa doesn't guarantee timeliness - but per design
-minimizes delay - matching or exceeding the timeliness of current LoRa
-protocols.
+minimizes delay toward matching the timeliness of current LoRa protocols.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
