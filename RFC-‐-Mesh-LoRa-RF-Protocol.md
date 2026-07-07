@@ -8,9 +8,7 @@ Current Mesh LoRa implementations are now struggling with managing transmit avai
 Mesh LoRa provides value by
 * Increasing access to transmit - by using multiple LoRa channels
   * mitigates the denial-of-service by a transmitter dominating transmit access
-    - current Mesh LoRa implementations only support a single LoRa channel - allowing a local transmitter
-      to deny trasmit access.
-* Increasing access to data - by providing cached data that is synchronized across the Mesh LoRa participants
+* Increasing access to data - provide cached data that is synchronized across the Mesh LoRa participants
   - Mesh LoRa doesn't have the bandwidth to support timely transfers of large data
     - user's should use [URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to provide
       high-bandwidth access to data.
@@ -30,48 +28,27 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
-Current mesh implementations using LoRa are struggling to provide transmit
-availability. Current mesh implementations use a single LoRa channel.
-As the density of users increases, contention for the LoRa channel reduces
-transmit availability.
+The LoRa [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
+was designed to mitigate jamming (transmitting noise into the RF band). LoRa selects the
+highest signal quality transmitter on a LoRa channel. A malicious transmitter in the
+vicinity of users is able to deny users access to the LoRa channel. Mesh LoRa designs
+**shall** mitigate this distributed-denial-of-service.
 
-Malicious LoRa nodes within the mesh topography are able to create a
-denial-of-service attack, by constantly transmitting on a LoRa channel.
-
-Anonymity traits were adopted to protocols - requiring complex
-multiple transfers to obscure the sender's location.
-Anonymization using internet protocol creates large amounts of traffic to obscure the
-location of the user. Designing Mesh LoRa toward anonymity, mitigates the need for this additional
-traffic to obscure the location of the sender. [LPWAN/LoraWan](https://datatracker.ietf.org/doc/html/rfc8376)
-focuses on leveraging internet protocol [IP](https://datatracker.ietf.org/doc/html/rfc791) -
-providing a design for LoRa mesh protocols that seek to match IP protocol traits.
-
-By designing
-Mesh LoRa toward anonymity traits (leveraging the anonymization provided
-by LoRa RF communications) communications on the Mesh LoRa network are
-much more anonymized than other channels. For example, IP communications
-can be traced back with support of the Internet Service Provider (ISP),
-and telecom modem communications can be traced back by the telecom provider.
-To locate a LoRa transmitter using a protocol designed per 
-[Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) would require
-triangulation of the sender - which under dense Mesh LoRa networks
-is extremely difficult as the anonymity design decouples the transmission
-from it's location.
+Anonymity ([Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)) is a primary
+design concern. Internet protocols don't consider 'anonymity' as a primary design
+concern - resulting in complex traffic algorithms to obfuscate the identity of the
+user. As an RF protocol, LoRa provides the opportunity to maximize anonymity as it
+doesn't require access from any specific gateway. Where IP traffic can be tracked by
+the ISP to identify the user, LoRa traffic **should** be completely anonymous.  
 
 ### Timeliness - delay between the sender and receiver
 Current LoRa mesh protocols follow the internet protocol routing paradigm to maximize
 timeliness. These routing protocols allow de-anonymization, as they expose the route
 back to the sender.
 
-As an anonymous protocol, Mesh LoRa can't guarantee timeliness - but per design
-can maximize the timeliness, matching or exceeding the timeliness of current LoRa mesh
-protocols while being robust to bad-actors.
-
-
-LoRa design provides communication channels that only allow **one node** to transmit at a time.
-Allowing a single bad-actor to deny service to 
-
-Mesh LoRa needs to be robust to bad-actors that deny access to transmit. 
+As an anonymous protocol, Mesh LoRa doesn't guarantee timeliness - but per design
+minimizes delay - matching or exceeding the timeliness of current LoRa
+protocols.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
