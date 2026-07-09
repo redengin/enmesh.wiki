@@ -29,25 +29,34 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 Motivation
 ==============================================================================
 The LoRa [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
-was designed to mitigate jamming (transmitting noise into the RF band). LoRa selects the
-highest signal quality transmitter on a LoRa channel. A malicious transmitter in the
-vicinity of users is able to deny users access to the LoRa channel. Mesh LoRa designs
-**shall** mitigate this distributed-denial-of-service.
+was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
+LoRa selects the highest signal quality transmitter on a LoRa channel. A malicious
+transmitter in the vicinity of users is able to deny users access to the LoRa channel.
+Mesh LoRa designs **shall** mitigate such distributed-denial-of-service attacks.
 
 Anonymity ([Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)) is a primary
 design concern. Internet protocols don't consider 'anonymity' as a primary design
 concern - resulting in complex traffic algorithms to obfuscate the identity of the
 user. As an RF protocol, LoRa provides the opportunity to maximize anonymity as it
 doesn't require access from any specific gateway. Where IP traffic can be tracked by
-the ISP to identify the user, LoRa traffic **should** be completely anonymous.  
+the ISP to identify the user, LoRa traffic **should** be completely anonymous -
+requiring RF triangulation to locate the sender.  
 
 ### Timeliness - delay between the sender and receiver
-Current LoRa mesh protocols follow the internet protocol routing paradigm to maximize
-timeliness. These routing protocols allow de-anonymization, as they expose the route
-back to the sender.
+The internet has minimized delay by creating routing protocols that expose the
+sender's location. Users seeking anonymity under internet routing protocols
+create lots of traffic to obfuscate their location
+(e.g. [onion routing](https://en.wikipedia.org/wiki/Onion_routing)) incurring
+large delays.
 
-As an anonymous protocol, Mesh LoRa doesn't guarantee timeliness - but per design
-minimizes delay toward matching the timeliness of current LoRa protocols.
+By designing Mesh LoRa routing protocols towards anonymity, timeliness of
+anonymous transfers can be dramatically minimized - albeit at much lower
+bandwidth. Where users desire higher bandwidth transfer of data, they can
+communicate URLs (small strings) that receivers can use to access the
+data using higher bandwidth access (e.g. internet service provider).
+
+
+
 
 RFC-XXXX
 ------------------------------------------------------------------------------
