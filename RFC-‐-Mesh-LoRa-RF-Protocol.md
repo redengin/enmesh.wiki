@@ -44,28 +44,6 @@ doesn't require access from any specific gateway. Where IP traffic can be tracke
 the ISP to identify the user, LoRa traffic **should** be completely anonymous -
 requiring RF triangulation to locate the sender.  
 
-
-
-### Timeliness - delay between the sender and receiver
-The internet has minimized delay by creating routing protocols that expose the
-sender's location. Users seeking anonymity under internet routing protocols
-create lots of traffic to obfuscate their location
-(e.g. [onion routing](https://en.wikipedia.org/wiki/Onion_routing)) incurring
-large delays.
-
-By designing Mesh LoRa towards anonymity, users don't have to obfuscate
-their location by 
-
-By designing Mesh LoRa routing protocols towards anonymity, timeliness of
-anonymous transfers can be dramatically minimized - albeit at much lower
-bandwidth. Where users desire higher bandwidth transfer of data, they can
-communicate [URLs](https://en.wikipedia.org/wiki/URL) that receivers can
-use to access the data using higher bandwidth (e.g. internet service provider).
-Mesh LoRa nodes bridged to the internet allow 
-
-
-
-
 RFC-XXXX
 ------------------------------------------------------------------------------
 1. Introduction  
