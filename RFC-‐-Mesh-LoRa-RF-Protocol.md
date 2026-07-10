@@ -10,7 +10,7 @@ Mesh LoRa provides value by
   * mitigates the denial-of-service by a transmitter dominating transmit access
 * Increasing access to data - provide cached data that is synchronized across the Mesh LoRa participants
   - Mesh LoRa doesn't have the bandwidth to support timely transfers of large data
-    - user's should use [URLs](https://en.wikipedia.org/wiki/URL) to provide
+    - user's should communicate [URLs](https://en.wikipedia.org/wiki/URL) to provide
       high-bandwidth access to data.
   - [URNs](https://en.wikipedia.org/wiki/Uniform_Resource_Name)
      - Mesh LoRa nodes can use their storage to provide access to information at low bandwidth over LoRa
