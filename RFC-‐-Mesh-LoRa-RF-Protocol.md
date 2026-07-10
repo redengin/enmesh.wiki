@@ -48,6 +48,7 @@ RFC-XXXX
 ------------------------------------------------------------------------------
 
 1. Introduction
+
 A LoRa Channel is described by the following properties
 * frequency - center frequency
 * bandwidth - width of the RF band (wider bandwidth allows higher data rates
