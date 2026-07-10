@@ -32,17 +32,17 @@ Motivation
 ==============================================================================
 The LoRa [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
 was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
-LoRa selects the highest signal quality transmitter on a LoRa channel. A malicious
-transmitter in the vicinity of users is able to deny users access to the LoRa channel.
-Mesh LoRa designs **shall** mitigate such distributed-denial-of-service attacks.
+LoRa selects the highest signal quality transmitter on a LoRa channel. A
+malicious transmitter in the vicinity of users is able to deny access to a
+specific LoRa channel. Mesh LoRa designs **shall** mitigate such
+distributed-denial-of-service attacks.
 
-Anonymity ([Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)) is a primary
-design concern. Internet protocols don't consider 'anonymity' as a primary design
-concern - resulting in complex traffic algorithms to obfuscate the identity of the
-user. As an RF protocol, LoRa provides the opportunity to maximize anonymity as it
-doesn't require access from any specific gateway. Where IP traffic can be tracked by
-the ISP to identify the user, LoRa traffic **should** be completely anonymous -
-requiring RF triangulation to locate the sender.  
+Anonymity ([Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)) is a
+primary design concern. As an RF protocol, LoRa provides the opportunity to
+maximize anonymity as it doesn't require access from any specific gateway.
+Where IP traffic can be tracked by the ISP to identify the user, LoRa traffic
+**should** be completely anonymous - requiring RF triangulation to locate the
+sender.  
 
 RFC-XXXX
 ------------------------------------------------------------------------------
