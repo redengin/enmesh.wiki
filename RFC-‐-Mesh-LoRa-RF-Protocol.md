@@ -48,10 +48,12 @@ RFC-XXXX
 ------------------------------------------------------------------------------
 
 1. Introduction  
+
 It is difficult to jam LoRa, as the LoRa RF protocol will always choose to receive
 from the highest quality signal sender. LoRa can't be jammed by simply creating
 noise on the RF spectrum - as LoRa is able to communicate even beneath the noise
 floor.
+
   LoRa discriminates traffic by discerning properties of the transmission
   * frequency
   * bandwidth
