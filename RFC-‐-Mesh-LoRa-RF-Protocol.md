@@ -47,18 +47,20 @@ sender.
 RFC-XXXX
 ------------------------------------------------------------------------------
 
-1. Introduction  
+1. Introduction
+A LoRa Channel is described by the following properties
+* frequency - center frequency
+* bandwidth - width of the RF band (wider bandwidth allows higher data rates
+              and better collision avoidance)
+* spreading-factor - chirp rate (balances data rates vs transmission range)  
+     spreading-factors are orthogonal - providing further segregation of LoRa
+     traffic to non-interfering RF transmissions. 
 
-It is difficult to jam LoRa, as the LoRa RF protocol will always choose to receive
-from the highest quality signal sender. LoRa can't be jammed by simply creating
-noise on the RF spectrum - as LoRa is able to communicate even beneath the noise
-floor.
+In addition, LoRa channel transmissions use a 'coding rate' which defines
+the [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correction_code)
+overhead - where higher FEC overhead reduces data rate to overcome noisy
+environments.
 
-  LoRa discriminates traffic by discerning properties of the transmission
-  * frequency
-  * bandwidth
-  * spreading-factor
-  * coding-rate
 
 Current mesh lora implementations are a P problem (as they use a single
 LoRa channel) - allowing malicious actors to dominate the mesh once the
