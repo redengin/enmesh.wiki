@@ -6,9 +6,11 @@ Mesh LoRa implementations allow users to communicate with others beyond the reac
 Current Mesh LoRa implementations are now struggling with managing transmit availability as the density of nodes increases.
 
 Mesh LoRa provides value by
-* Increasing access to transmit - by using multiple LoRa channels
+* Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
+* Increased access to transmit - by using multiple LoRa channels
   * mitigates the denial-of-service by a transmitter dominating transmit access
-* Increasing access to data - provide cached data that is synchronized across the Mesh LoRa participants
+<!--
+* Increased access to data - provide cached data that is synchronized across the Mesh LoRa participants
   - Mesh LoRa doesn't have the bandwidth to support timely transfers of large data
     - user's should communicate [URLs](https://en.wikipedia.org/wiki/URL) to provide
       high-bandwidth access to data.
@@ -16,7 +18,7 @@ Mesh LoRa provides value by
      - Mesh LoRa nodes can use their storage to provide access to information at low bandwidth over LoRa
        - where currently storage capacity of LoRa nodes is very limited, these nodes can be easily modified to
          use additional storage (sdcard, usb drive, etc.)
-* Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
+-->
 
 # Status of This Memo
 This is an internet Standards Track document.
@@ -42,6 +44,8 @@ doesn't require access from any specific gateway. Where IP traffic can be tracke
 the ISP to identify the user, LoRa traffic **should** be completely anonymous -
 requiring RF triangulation to locate the sender.  
 
+
+
 ### Timeliness - delay between the sender and receiver
 The internet has minimized delay by creating routing protocols that expose the
 sender's location. Users seeking anonymity under internet routing protocols
@@ -49,11 +53,15 @@ create lots of traffic to obfuscate their location
 (e.g. [onion routing](https://en.wikipedia.org/wiki/Onion_routing)) incurring
 large delays.
 
+By designing Mesh LoRa towards anonymity, users don't have to obfuscate
+their location by 
+
 By designing Mesh LoRa routing protocols towards anonymity, timeliness of
 anonymous transfers can be dramatically minimized - albeit at much lower
 bandwidth. Where users desire higher bandwidth transfer of data, they can
 communicate [URLs](https://en.wikipedia.org/wiki/URL) that receivers can
 use to access the data using higher bandwidth (e.g. internet service provider).
+Mesh LoRa nodes bridged to the internet allow 
 
 
 
