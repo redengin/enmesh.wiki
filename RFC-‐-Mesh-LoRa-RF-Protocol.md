@@ -42,7 +42,11 @@ primary design concern. As an RF protocol, LoRa provides the opportunity to
 maximize anonymity as it doesn't require access from any specific gateway.
 Where IP traffic can be tracked by the ISP to identify the user, LoRa traffic
 **should** be completely anonymous - requiring RF triangulation to locate the
-sender.  
+sender.
+
+The design of [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
+identifies the core primitives secure robust decentralized communication with
+low overhead.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
@@ -62,8 +66,14 @@ the [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correct
 overhead - where higher FEC overhead reduces data rate to overcome noisy
 environments.
 
+### Robustness to malicious nodes
+The simplest attack by `malicious nodes` is dominating transmit access - denying
+transmit access to other local users.
 
-Current mesh lora implementations are a P problem (as they use a single
+ 
+
+
+Attacking current mesh lora implementations are a P problem (as they use a single
 LoRa channel) - allowing malicious actors to dominate the mesh once the
 LoRa channel properties are known.
 
