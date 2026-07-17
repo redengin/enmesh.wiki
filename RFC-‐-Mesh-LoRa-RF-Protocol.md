@@ -66,27 +66,17 @@ the [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correct
 overhead - where higher FEC overhead reduces data rate to overcome noisy
 environments.
 
-### Robustness to malicious nodes
+1.1. Robustness to malicious nodes
 The simplest attack by `malicious nodes` is dominating transmit access - denying
-transmit access to other local users.
-
- 
-
-
-Attacking current mesh lora implementations are a P problem (as they use a single
-LoRa channel) - allowing malicious actors to dominate the mesh once the
-LoRa channel properties are known.
-
-LoRa can be used to create NP problems by it's design toward properties.
-As NP problems require polynomial time, the robustness of Mesh LoRa can
-be measured by the frequency of the change of LoRa properties vs. the
-time necessary to solve the NP problem.
+transmit access to other nearby users of a LoRa channel. To mitigate this attack
+Mesh LoRa needs the ability to switch LoRa channels.
 
 2. Terminology
 * [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
 * [LoRa](https://en.wikipedia.org/wiki/LoRa)
 
 3. Overview
+
 ### Leveraging the old
 Before access to to internet was ubiquitous, users communicated over [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system).
 To connect to the BBS, one had to know a phone number (channel) and authenticate (username/password).
