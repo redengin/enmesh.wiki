@@ -70,13 +70,13 @@ The simplest attack by `malicious nodes` is dominating transmit access - denying
 transmit access to other nearby users of a LoRa channel. To mitigate this attack
 Mesh LoRa needs the ability to switch LoRa channels.
 
-2. Terminology
+### 2. Terminology
 * [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
 * [LoRa](https://en.wikipedia.org/wiki/LoRa)
 
-3. Overview
+### 3. Overview
 
-### Leveraging the old
+#### Leveraging the old
 Before access to to internet was ubiquitous, users communicated over [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system).
 To connect to the BBS, one had to know a phone number (channel) and authenticate (username/password).
 BBS users wanted to communicate across BBS nodes and created [Usenet](https://en.wikipedia.org/wiki/Usenet_newsgroup). Usenet is
@@ -84,7 +84,7 @@ still used today as it provides some anonymity.
 Accessing **private** Usenet forums requires authorization of the client/service - **private** channel participants vote to support access.
 
 
-4. Architecture
+### 4. Architecture
 
 Security Considerations
 ==============================================================================
