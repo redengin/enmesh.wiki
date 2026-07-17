@@ -52,6 +52,11 @@ RFC-XXXX
 ------------------------------------------------------------------------------
 
 ### 1. Introduction
+### 2. Terminology
+* [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
+* [LoRa](https://en.wikipedia.org/wiki/LoRa)
+
+### 3. Overview
 A LoRa Channel is described by the following properties
 * frequency - center frequency
 * bandwidth - width of the RF band (wider bandwidth allows higher data rates
@@ -69,12 +74,6 @@ environments.
 The simplest attack by `malicious nodes` is dominating transmit access - denying
 transmit access to other nearby users of a LoRa channel. To mitigate this attack
 Mesh LoRa needs the ability to switch LoRa channels.
-
-### 2. Terminology
-* [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
-* [LoRa](https://en.wikipedia.org/wiki/LoRa)
-
-### 3. Overview
 
 #### Leveraging the old
 Before access to to internet was ubiquitous, users communicated over [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system).
