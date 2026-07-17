@@ -52,6 +52,34 @@ RFC-XXXX
 ------------------------------------------------------------------------------
 
 ### 1. Introduction
+Mesh LoRa design presents an opportunity to redesign information exchange
+around [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) - providing greater
+anonymity than usage of IP networks.
+
+As LoRa nodes are capable of connecting to the internet, IP <--> Mesh LoRa
+bridges are possible. This allows Mesh LoRa nodes to provide anonymous
+access to content from the internet - and IP users to access anonymous
+content contained on Mesh LoRa.
+* While current designs of commercial LoRa nodes provide minimal storage,
+  adding large storage (sdcard, usb drive, etc.) to these nodes is possible.
+
+The primary objective of Mesh LoRa is to share information anonymously.
+Mesh LoRa nodes are analogous to a
+[CDN](https://en.wikipedia.org/wiki/Content_delivery_network) -
+while anonymizing both the source and consumption of the content.
+
+Per the following design, a CDN store-and-forward paradigm supports:
+* chat - small text transfer between users
+  * timely communication - Mesh LoRa design prioritizes small data
+      transfers
+* file-transfer - ability to receive large data
+  * eventual transfer - Mesh LoRa design de-prioritizes large data
+        transfers
+
+
+
+  
+
 ### 2. Terminology
 * [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
 * [LoRa](https://en.wikipedia.org/wiki/LoRa)
