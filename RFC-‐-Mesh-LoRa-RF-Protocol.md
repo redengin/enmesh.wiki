@@ -51,7 +51,7 @@ low overhead.
 RFC-XXXX
 ------------------------------------------------------------------------------
 
-### 1. Introduction  
+### 1. Introduction
 A LoRa Channel is described by the following properties
 * frequency - center frequency
 * bandwidth - width of the RF band (wider bandwidth allows higher data rates
@@ -65,7 +65,7 @@ the [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correct
 overhead - where higher FEC overhead reduces data rate to overcome noisy
 environments.
 
-1.1. Robustness to malicious nodes
+#### Robustness to malicious nodes
 The simplest attack by `malicious nodes` is dominating transmit access - denying
 transmit access to other nearby users of a LoRa channel. To mitigate this attack
 Mesh LoRa needs the ability to switch LoRa channels.
