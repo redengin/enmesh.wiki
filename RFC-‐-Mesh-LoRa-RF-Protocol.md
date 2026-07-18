@@ -56,6 +56,15 @@ Mesh LoRa design presents an opportunity to redesign information exchange
 around [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) - providing greater
 anonymity than usage of IP networks.
 
+Where IP networks focus on routing protocols that can be tracked by
+observers to locate the sender and receiver, Mesh LoRa focuses on the
+Store-and-Forward pattern - focusing on anonymous information exchange
+in a timely manner (rather than focus on timeliness as the priority which
+begets complex routing protocols).
+
+
+
+
 As LoRa nodes are capable of connecting to the internet, IP <--> Mesh LoRa
 bridges are possible. This allows Mesh LoRa nodes to provide anonymous
 access to content from the internet - and IP users to access anonymous
