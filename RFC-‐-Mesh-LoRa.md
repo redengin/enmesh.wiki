@@ -20,13 +20,16 @@ Memo
 
 Introduction
 -----------------------------------------------------------------
-  The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
-  but the qualities of communication haven't been well-defined.
+The growth of Mesh LoRa is largely due to providing forums for users to 
+chat with others.
 
-  This memo provides definitive qualities of a `Mesh LoRa` implementation that have
-  led to the rapid adoption. 
+The exponential increase in `Mesh LoRa` nodes demonstrates a need for communication,
+but the qualities of communication haven't been well-defined.
 
-  `Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
+This memo provides definitive qualities of a `Mesh LoRa` implementation that have
+led to the rapid adoption. 
+
+`Mesh LoRa` designers should leverage the IETF to design toward best-of-practice.  
 
 Mesh LoRa Qualities (aka - why do users desire to use LoRa vs the internet)
 -----------------------------------------------------------------
@@ -58,27 +61,24 @@ are struggling to provide availability as density of participating LoRa nodes in
 
 Current Mesh LoRa implementations use a single LoRa channel. This only allows one
 transmitter at a time. As the density of users increases, the access to transmit
-is inhibited.
-
-A malicious node could constantly transmit on that LoRa channel
-to deny Mesh LoRa service to local area (inability to transmit).
+is inhibited. Additionally, malicious nodes can create a denial-of-service attack
+by constantly transmitting on the LoRa channel - denying transmit access to nearby
+users.
 
 ### Privacy
-Current Mesh LoRa implementations are using public-key cryptography.
+Current Mesh LoRa implementations are leveraging encryption for privacy.
+Unfortunately, current implementations have poor controls for private keys
+* placing private keys onto physically uncontrolled nodes
+  * private keys could be exposed by a malicious actor taking physical control
+    of the node
+* no design for revoking exposed keys
+  * allows malicious actor having the keys to continuously pose as the actual
+       user
+* lack of design for end-to-end communication authentication
+  * [Fernet spec](https://github.com/fernet/spec/blob/master/Spec.md)
+  * [Deniable Encryption](https://en.wikipedia.org/wiki/Deniable_encryption)
 
-User to user communication is supported by advertising the public key over
-LoRa. The private key management is left to the user.
-
-The growth of Mesh LoRa is largely due to providing forums for users to 
-communicate with others.
-Current Mesh LoRa implementations provide forums by sharing both the public and
-private key of the forum.
-
-To increase privacy, Mesh Lora forums should leverage [Deniable Encryption](https://en.wikipedia.org/wiki/Deniable_encryption).
-
-
-
-
+### Evolution of functionality
 Mesh LoRa forums are quickly evolving (similar to the internet)
 1. peer-to-peer - communicate directly
 2. peer-to-others - communicate on a forum  
@@ -86,7 +86,6 @@ Mesh LoRa forums are quickly evolving (similar to the internet)
    * expect [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system)
          -> [Usenet](https://en.wikipedia.org/wiki/Usenet) 
          -> [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
-     
 
 ### Anonymity
 Current Mesh LoRa implementations aren't designed toward anonymity.
@@ -98,11 +97,6 @@ a physical location by the routing protocols.
 * Fine Location - leverage multiple nodes reporting the received power (dB)
   - user's location can be triangulated by RF monitors near the user's location
     - the constant sending of data under the current implementations exposes the user's location
-
-<!--
-Security Considerations
------------------------------------------------------------------
--->
 
 IANA Considerations
 -----------------------------------------------------------------
@@ -119,12 +113,8 @@ Informative References
 * Automatic Packet Reporting System(APRS)
   * [HAM radio support of digital packets](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)
 
-
-<!--
 ### Acknowledgements
--->
 
 ### Contributors
 * Stephen Holstein (sneakernet.app@gmail.com)
-
 
