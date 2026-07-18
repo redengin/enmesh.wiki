@@ -50,20 +50,20 @@ must be able to communicate anonymously.
 
 # Mesh LoRa Anonymity
 
-1. Introduction
+## 1. Introduction
 Mesh LoRa implementations will evolve toward the needs of the users. Mesh LoRa implementations that use this
 guidance are able to provide a higher level of anonymity. As users become more aware of the surveillance economy,
 they will seek out anonymous connectivity. Mesh LoRa implementations can provide higher anonymity by leveraging
 distributed communication over RF.
 
-2. Terminology 
+## 2. Terminology 
 * Anonymity Strength - difficulty of deducing the user's physical location by usage of a protocol.
 * [Surveillance Economy](https://en.wikipedia.org/wiki/Surveillance_capitalism) - `Anonymity Strength`
   can be quantified by the **cost** necessary to de-anonymize communications. Increasing the **cost**
   of de-anonymizing communications, increases the `Anonymity Strength`. 
 
 
-3. Overview  
+## 3. Overview  
 This guidance is provided to enhance `Anonymity Strength` by identifying the properties of
 LoRa communication that if published by the Mesh LoRa implementation would reduce `Anonymity Strength`.
 
@@ -71,9 +71,9 @@ As new threats to Mesh LoRa `Anonymity Strength` are found, this RFC will be upd
 general architecture guidance to mitigate the threat. Where threats require specific mitigation,
 new RFCs will be created [references](#references).  
 
-4. Architecture
+## 4. Architecture
   
-4.1. LoRa communication properties that reduce `Anonymity Strength`
+### 4.1. LoRa communication properties that reduce `Anonymity Strength`
 
 Mesh LoRa implementations **should** only publish this information as necessary to support the network -
   but **must** never expose users.
@@ -85,7 +85,7 @@ Mesh LoRa implementations **should** only publish this information as necessary 
   * while patterns of usage by a sender will always be observable at the Mesh LoRa protocol level, providing
       public timestamps reduces the effort/cost to deduce the sender.
 
-4.2. Secrets Privacy
+### 4.2. Secrets Privacy
 
 To mitigate against man-in-the-middle attacks due to exposure of private keys, Mesh Lora designs **must**
 never unnecessarily expose private keys. Only the sender and receiver should have the private keys.
@@ -93,13 +93,13 @@ never unnecessarily expose private keys. Only the sender and receiver should hav
     * malicious actors could recover these private keys from the intermediate device either by
         physical access or software exploit.
 
-4.3. Anonymizing Public Communications
+### 4.3. Anonymizing Public Communications
 
 The growth of Mesh LoRa is largely due to the ability to openly communicate with others.
 `Anonymity Strength` of public communications can be enhanced by protocols that provide
 [deniable authentication](https://en.wikipedia.org/wiki/Deniable_authentication)
 
-4.4. Intra-Mesh LoRa tunneling
+### 4.4. Intra-Mesh LoRa tunneling
 
 As Mesh LoRa density increases, Mesh LoRa designs will require a routing protocol
 to minimize LoRa channel contention. The Mesh LoRa routing protocol **should**
