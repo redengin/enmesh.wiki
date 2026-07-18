@@ -43,16 +43,16 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 # [RFC-NAME]
 <!-- describe the design -->
 
-1. Introduction
+## 1. Introduction
 <!-- what concepts are you introducing to current designs -->
 
-2. Terminology
+## 2. Terminology
 <!-- what terminology are you introducing -->
 
-3. Overview
+## 3. Overview
 <!-- how does one understand this design at a high-level -->
 
-4. Architecture
+## 4. Architecture
 <!-- guidance toward designers/implementers -->
 
 # Security Considerations
