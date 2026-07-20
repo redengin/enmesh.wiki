@@ -7,21 +7,8 @@ Current Mesh LoRa implementations are now struggling to provide transmit availab
 of nodes increases.
 
 Mesh LoRa provides value by
-* Mitigating contention under dense LoRa environments
-Increased access to transmit - by using multiple LoRa channels
-  * mitigates the denial-of-service by a transmitter dominating transmit access
+* Ensuring transmit availability in dense LoRa environments
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
-
-<!--
-* Increased access to data - provide cached data that is synchronized across the Mesh LoRa participants
-  - Mesh LoRa doesn't have the bandwidth to support timely transfers of large data
-    - user's should communicate [URLs](https://en.wikipedia.org/wiki/URL) to provide
-      high-bandwidth access to data.
-  - [URNs](https://en.wikipedia.org/wiki/Uniform_Resource_Name)
-     - Mesh LoRa nodes can use their storage to provide access to information at low bandwidth over LoRa
-       - where currently storage capacity of LoRa nodes is very limited, these nodes can be easily modified to
-         use additional storage (sdcard, usb drive, etc.)
--->
 
 # Status of This Memo
 This is an internet Standards Track document.
@@ -33,27 +20,26 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
-The LoRa [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
+LoRa was designed to be near impossible to jam -
+[chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
 was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
-LoRa selects the highest signal quality transmitter on a LoRa channel. A
-malicious transmitter in the vicinity of users is able to deny access to a
-specific LoRa channel. Mesh LoRa designs **shall** mitigate such
-distributed-denial-of-service attacks.
+Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
+either density or malicious actors).
 
+As a long-range RF protocol, identifying the location of the sender **should**
+be difficult - providing greater anonymity to the users of Mesh LoRa.
 Anonymity ([Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)) is a
-primary design concern. As an RF protocol, LoRa provides the opportunity to
-maximize anonymity as it doesn't require access from any specific gateway.
-Where IP traffic can be tracked by the ISP to identify the user, LoRa traffic
-**should** be completely anonymous - requiring RF triangulation to locate the
-sender.
+primary design concern of Mesh LoRa.
 
-The design of [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
-identifies the core primitives secure robust decentralized communication with
-low overhead.
+There is a growing desire for user-maintained-networks (vs use of service
+provided networks such as the internet) to increase the user-community
+control of the information. Designs like
+[Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
+demonstrate how a user-maintained-network can be created and bridged
+across the internet.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
-
 ### 1. Introduction
 Mesh LoRa design presents an opportunity to redesign information exchange
 around [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) - providing greater
