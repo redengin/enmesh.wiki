@@ -68,9 +68,12 @@ observe the norms of the mesh.
 To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
 protocols - rather hunting should require RF triangulation.
 
+#### Mesh of Meshes
+Nodes within a local vicinity will leverage alternative LoRa channels access
+the mesh. These local vicinity communications are essentially a shard of the mesh.
+To connect mesh shards, nodes with longer-range access bridge communications
+via a LoRa channel supported by their long-distance peers.
 
-
-  
 
 ### 2. Terminology
 * [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
