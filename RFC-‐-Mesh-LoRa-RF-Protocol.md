@@ -66,7 +66,7 @@ bad actors - de-anonymizing the bad actor and motivating the bad actor to
 observe the norms of the mesh.
 
 To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
-protocols - rather hunting should only use RF triangulation.
+protocols - rather hunting should require RF triangulation.
 
 
 
