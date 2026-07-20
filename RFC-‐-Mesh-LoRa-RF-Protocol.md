@@ -74,6 +74,9 @@ the mesh. These local vicinity communications are essentially a shard of the mes
 To connect mesh shards, nodes with longer-range access bridge communications
 via a LoRa channel supported by their long-distance peers.
 
+**Guidance** - Long-range nodes **should** have multiple LoRa radios to
+maximize the mesh bandwidth available for their local-vicinity participants.
+
 
 ### 2. Terminology
 * [P problem vs NP problem](https://en.wikipedia.org/wiki/P_versus_NP_problem)
