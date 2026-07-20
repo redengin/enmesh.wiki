@@ -58,10 +58,17 @@ When the user is unable to transmit on the primary channel, they will
 attempt to transmit on secondary channels - the mesh will therefore
 evolve to maximize participant access.
 
+##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
+Most participants of Mesh LoRa don't want to be concerned about the
+survival of the mesh. For user-maintained-networks, there only needs to
+be a small crowd of concerned participants that will actively hunt
+bad actors - de-anonymizing the bad actor and motivating the bad actor to
+observe the norms of the mesh.
+
+To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
+protocols - rather hunting should only use RF triangulation.
 
 
-
- 
 
   
 
