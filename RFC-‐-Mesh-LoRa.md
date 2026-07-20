@@ -3,7 +3,8 @@ Mesh LoRa Overview [Informational]
 # Abstract
 The use of LoRa has expanded as [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) predicted.
 Mesh LoRa implementations allow users to communicate with others beyond the reach of their LoRa radio.
-Mesh LoRa implementations are now struggling with managing transmit availability as the density of nodes increases.
+Mesh LoRa implementations are now struggling to provide transmit availability as the density of nodes
+increases.
 
 Status of this memo
 -----------------------------------------------------------------
