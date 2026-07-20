@@ -41,40 +41,27 @@ across the internet.
 RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Introduction
-Mesh LoRa design presents an opportunity to redesign information exchange
-around [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) - providing greater
-anonymity than usage of IP networks.
+The primary weakness of current mesh LoRa protocols comes from the use a
+**single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
+node that overly transmits), mesh participants struggles with contention for
+access to transmit. Mesh participants unable to transmit are
+**disenfranchised** from the mesh.
 
-Where IP networks focus on routing protocols that can be tracked by
-observers to locate the sender and receiver, Mesh LoRa focuses on the
-Store-and-Forward pattern - focusing on anonymous information exchange
-in a timely manner (rather than focus on timeliness as the priority which
-begets complex routing protocols).
+#### Use of Multiple LoRa Channels
+By supporting multiple LoRa channels, the mesh can be made **robust** to
+denial of transmit access. The following design, allows the mesh to
+dynamically evolve itself toward maximizing transmit access.
 
-
-
-
-As LoRa nodes are capable of connecting to the internet, IP <--> Mesh LoRa
-bridges are possible. This allows Mesh LoRa nodes to provide anonymous
-access to content from the internet - and IP users to access anonymous
-content contained on Mesh LoRa.
-* While current designs of commercial LoRa nodes provide minimal storage,
-  adding large storage (sdcard, usb drive, etc.) to these nodes is possible.
-
-The primary objective of Mesh LoRa is to share information anonymously.
-Mesh LoRa nodes are analogous to a
-[CDN](https://en.wikipedia.org/wiki/Content_delivery_network) -
-while anonymizing both the source and consumption of the content.
-
-Per the following design, a CDN store-and-forward paradigm supports:
-* chat - small text transfer between users
-  * timely communication - Mesh LoRa design prioritizes small data
-      transfers
-* file-transfer - ability to receive large data
-  * eventual transfer - Mesh LoRa design de-prioritizes large data
-        transfers
+The use of multiple LoRa channels is supported by current hardware -
+but only one LoRa channel can be used to receive/transmit at a time.
+When the user is unable to transmit on the primary channel, they will
+attempt to transmit on secondary channels - the mesh will therefore
+evolve to maximize participant access.
 
 
+
+
+ 
 
   
 
