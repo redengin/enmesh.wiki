@@ -82,7 +82,7 @@ maximize the mesh bandwidth available for their local-vicinity participants.
 * [LoRa](https://en.wikipedia.org/wiki/LoRa)
     LoRa is a physical proprietary radio communication technique
     based on spread spectrum modulation supporting half-duplex
-    communication at 0.3 kbit/s to 27 kbit/s.
+    communication at [0.3 to 27] kbit/s.
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf)
 
 ### 3. Overview
