@@ -118,7 +118,12 @@ LoRa radios are very sensitive (capable of communication below the noise
 floor). LoRa nodes that use excessive `Tx Gain` reduce the transmit access
 to other participants in the vicinity.
 
-
+#### Contract for Mesh LoRa access
+Each participant of Mesh LoRa **should** ascribe to the following -
+all Mesh LoRa participants autonomously manage a beta reputation function.
+Participants are able to judge other participants and determine when they
+need to switch to an alternative channel (only providing the new channel
+properties to "trusted" participants).
 
 
 ### 4. Architecture
