@@ -76,6 +76,9 @@ via a LoRa channel supported by their long-distance peers.
 
 **Guidance** - Long-range nodes **should** have multiple LoRa radios to
 maximize the mesh bandwidth available for their local-vicinity participants.
+Long-range nodes without multiple LoRa radios can still support Mesh LoRa,
+but the transition between LoRa channels will greatly reduce bandwidth
+available to the local-vicinity users.
 
 
 ### 2. Terminology
@@ -91,6 +94,8 @@ maximize the mesh bandwidth available for their local-vicinity participants.
 
 
 ### 3. Overview
+
+#### What is a LoRa Channel?
 A LoRa Channel is described by the following properties
 * frequency - center frequency
 * bandwidth - width of the RF band (wider bandwidth allows higher data rates
@@ -104,17 +109,16 @@ the [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correct
 overhead - where higher FEC overhead reduces data rate to overcome noisy
 environments.
 
-#### Robustness to malicious nodes
-The simplest attack by `malicious nodes` is dominating transmit access - denying
-transmit access to other nearby users of a LoRa channel. To mitigate this attack
-Mesh LoRa needs the ability to switch LoRa channels.
+#### How do LoRa radios handle contention on a LoRa Channel?
+LoRa radios seek out the "loudest" transmitter in the vicinity. When there
+are multiple nodes transmitting on a LoRa channel, the participant's node
+will only see the "loudest" transmitter.
 
-#### Leveraging the old
-Before access to to internet was ubiquitous, users communicated over [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system).
-To connect to the BBS, one had to know a phone number (channel) and authenticate (username/password).
-BBS users wanted to communicate across BBS nodes and created [Usenet](https://en.wikipedia.org/wiki/Usenet_newsgroup). Usenet is
-still used today as it provides some anonymity.  
-Accessing **private** Usenet forums requires authorization of the client/service - **private** channel participants vote to support access.
+LoRa radios are very sensitive (capable of communication below the noise
+floor). LoRa nodes that use excessive `Tx Gain` reduce the transmit access
+to other participants in the vicinity.
+
+
 
 
 ### 4. Architecture
