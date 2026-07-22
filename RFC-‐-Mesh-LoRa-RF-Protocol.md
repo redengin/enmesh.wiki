@@ -87,11 +87,11 @@ available to the local-vicinity users.
     based on spread spectrum modulation supporting half-duplex
     communication at [0.3 ... 27] kbit/s.
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
-   Uses beta probability density functions to combine feedback and derive
-   reputation ratings. The advantage of the beta reputation system is
-   flexibility and simplicity as well as its foundation on the theory of
-   statistics.
-
+    Where most `Reputation Systems` require additional traffic to
+    coordinate the reputation of nodes, `Beta Reputation Systems`
+    allow nodes to leverage statistics (Beta Probability) to create
+    their own judgement of peer nodes they observe - aka the
+    likelihood that a peer is able to support access to the mesh. 
 
 ### 3. Overview
 
