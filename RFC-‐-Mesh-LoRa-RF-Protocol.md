@@ -89,9 +89,9 @@ available to the local-vicinity users.
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
     Where most `Reputation Systems` require additional traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
-    allow nodes to leverage statistics (Beta Probability) to create
-    their own judgement of peer nodes they observe - aka the
-    likelihood that a peer is able to support access to the mesh. 
+    allow each node to leverage statistics (Beta Probability) to create
+    their own judgement of peer nodes by LoRa observations - aka the
+    likelihood that including a peer will support access to the mesh. 
 
 ### 3. Overview
 
@@ -119,11 +119,15 @@ floor). LoRa nodes that use excessive `Tx Gain` reduce the transmit access
 to other participants in the vicinity.
 
 #### Contract for Mesh LoRa access
-Each participant of Mesh LoRa **should** ascribe to the following -
-all Mesh LoRa participants autonomously manage a beta reputation function.
-Participants are able to judge other participants and determine when they
-need to switch to an alternative channel (only providing the new channel
-properties to "trusted" participants).
+`Reputation Systems` are guided by a contract that defines the norms for
+system participants. Mesh LoRa design seeks to maximize the ability of
+new participants to have transmit access.
+
+* Use of a LoRa channel must allow all nodes to transmit
+  * When a node observes contention for transmit, the node must delay
+      it's own transmissions to allow access to others
+
+
 
 
 ### 4. Architecture
