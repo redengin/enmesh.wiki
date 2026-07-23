@@ -7,7 +7,8 @@ Current Mesh LoRa implementations are now struggling to provide transmit availab
 of nodes increases.
 
 Mesh LoRa provides value by
-* Ensuring transmit availability in dense LoRa environments
+* Eliminating LoRa channel contention - allowing all participants (even those in dense LoRa environments)
+   equal access to the mesh.
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
 # Status of This Memo
@@ -20,6 +21,18 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
+The internet hasn't evolved to increase coordination of people - instead the
+algorithms are focused on monetization by maximizing usage. To maximize usage,
+these algorithms don't maximize coordination, but rather prioritize providing
+content that will lead the user to keep clicking.
+
+For a network to maximize coordination it must not be monetizable - as
+monetization has always lead to biased information.
+
+
+ 
+
+
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
 was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
@@ -31,9 +44,11 @@ be difficult - providing greater anonymity to the users of Mesh LoRa.
 Anonymity ([Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)) is a
 primary design concern of Mesh LoRa.
 
-There is a growing desire for user-maintained-networks (vs use of service
-provided networks such as the internet) to increase the user-community
-control of the information. Designs like
+There is a growing desire for user-maintained-networks 
+
+ (versus use of service
+provided networks such as the internet) to increase the user-community control
+ of the information. Designs like
 [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
 demonstrate how a user-maintained-network can be created and bridged
 across the internet.
