@@ -120,8 +120,8 @@ to other participants in the vicinity.
 
 #### Contract for Mesh LoRa access
 `Reputation Systems` are guided by a contract that defines the norms for
-system participants. Mesh LoRa design seeks to maximize the ability of
-new participants to have transmit access.
+system participants. Mesh LoRa design seeks to maximize the number of 
+participants - even at the cost of increased latency and lower bandwidth.
 
 * Use of a LoRa channel must allow all nodes to transmit
   * When a node observes contention for transmit, the node must delay
