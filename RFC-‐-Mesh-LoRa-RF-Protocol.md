@@ -21,15 +21,11 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
-The internet hasn't evolved to increase coordination of people - instead the
-algorithms are focused on monetization by maximizing usage. To maximize usage,
-these algorithms don't maximize coordination, but rather prioritize providing
-content that will lead the user to keep clicking.
-
-For a network to maximize coordination it must not be monetizable - as
-monetization has always lead to biased information.
-
-
+People need a more direct way to interact with their local community.
+The internet has diluted local community interactions by
+* requiring use of a platform (e.g. Facebook)
+  * platforms focus on monetization
+    * managing the distribution of content toward increasing usage
  
 
 
