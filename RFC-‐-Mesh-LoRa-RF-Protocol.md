@@ -27,10 +27,11 @@ The internet has diluted local community interactions by
   * platforms focus on monetization
     * managing the distribution of content toward increasing usage
 
-There is a growing desire for user-maintained-networks
-[Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf) to
-avoid algorithms that manage content distribution, using designs like
-[Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
+There is a growing desire for user-maintained-networks to increase access to
+  locally important communication
+* [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
+* [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project)).
+
 
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
