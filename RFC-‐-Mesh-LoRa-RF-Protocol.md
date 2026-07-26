@@ -26,8 +26,11 @@ The internet has diluted local community interactions by
 * requiring use of a platform (e.g. Facebook)
   * platforms focus on monetization
     * managing the distribution of content toward increasing usage
- 
 
+There is a growing desire for user-maintained-networks
+[Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf) to
+avoid algorithms that manage content distribution, using designs like
+[Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
 
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
@@ -39,15 +42,6 @@ As a long-range RF protocol, identifying the location of the sender **should**
 be difficult - providing greater anonymity to the users of Mesh LoRa.
 Anonymity ([Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)) is a
 primary design concern of Mesh LoRa.
-
-There is a growing desire for user-maintained-networks 
-
- (versus use of service
-provided networks such as the internet) to increase the user-community control
- of the information. Designs like
-[Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
-demonstrate how a user-maintained-network can be created and bridged
-across the internet.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
