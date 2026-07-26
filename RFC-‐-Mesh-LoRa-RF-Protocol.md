@@ -27,8 +27,8 @@ The internet has diluted local community interactions by
   * platforms focus on monetization
     * managing the distribution of content toward increasing usage
 
-There is a growing desire for user-maintained-networks to increase access to
-  locally important communication
+There is a growing desire for user-maintained-networks, providing users
+greater access and control of information.
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project)).
 
