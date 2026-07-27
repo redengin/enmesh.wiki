@@ -32,7 +32,6 @@ greater access and control of information.
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project)).
 
-
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
 was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
@@ -49,14 +48,24 @@ RFC-XXXX
 ### 1. Introduction
 The primary weakness of current mesh LoRa protocols comes from the use a
 **single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
-node that overly transmits), mesh participants struggles with contention for
-access to transmit. Mesh participants unable to transmit are
-**disenfranchised** from the mesh.
+node that overly transmits) mesh participants are denied access to transmit.
+Mesh participants unable to transmit are **disenfranchised** from the mesh.
+
+The paradigm shift is to look at mesh networking as distributed attempt
+to provide communication. Rather than designing the network based upon
+the concept of routing, Mesh LoRa leverages the broadcast pattern.
+
+#### Broadcast Pattern
+Mesh LoRa communications converge via
+[Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
+Each participant node in Mesh LoRa maintains a cache of content
+to support nearby participants - forwarding content autonomously.
+
 
 #### Use of Multiple LoRa Channels
 By supporting multiple LoRa channels, the mesh can be made **robust** to
 denial of transmit access. The following design, allows the mesh to
-dynamically evolve itself toward maximizing transmit access.
+dynamically evolve transmit access toward mesh integration.
 
 The use of multiple LoRa channels is supported by current hardware -
 but only one LoRa channel can be used to receive/transmit at a time.
