@@ -69,8 +69,8 @@ dynamically evolve transmit access toward mesh integration.
 
 The use of multiple LoRa channels is supported by current hardware -
 but only one LoRa channel can be used to receive/transmit at a time.
-When the user is unable to transmit on the primary channel, they will
-attempt to transmit on secondary channels - the mesh will therefore
+When the node is unable to transmit on the primary channel, the node
+will attempt to transmit on secondary channels - the mesh will therefore
 evolve to maximize participant access.
 
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
