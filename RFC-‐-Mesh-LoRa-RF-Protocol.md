@@ -67,11 +67,11 @@ By supporting multiple LoRa channels, the mesh can be made **robust** to
 denial of transmit access. The following design, allows the mesh to
 dynamically evolve transmit access toward mesh integration.
 
-The use of multiple LoRa channels is supported by current hardware -
+The use of multiple LoRa channels is supported by current LoRa hardware -
 but only one LoRa channel can be used to receive/transmit at a time.
-When the node is unable to transmit on the primary channel, the node
-will attempt to transmit on secondary channels - the mesh will therefore
-evolve to maximize participant access.
+When a node is unable to transmit on the primary channel, the node
+will attempt to transmit on a secondary channel.
+
 
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
