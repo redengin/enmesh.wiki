@@ -30,7 +30,9 @@ The internet has diluted local community interactions by
 There is a growing desire for user-maintained-networks, providing users
 greater access and control of information.
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
+  cryptography-based networking stack for building local and wide-area networks
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
+  a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data) applications that are completely decentralized and fully under users' control
 
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
