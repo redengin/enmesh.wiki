@@ -21,11 +21,17 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
-People need a more direct way to interact with their local community.
+People need a more direct way to interact - especially with their local community.
 The internet has diluted local community interactions by
-* requiring use of a platform (e.g. Facebook)
-  * platforms focus on monetization
-    * managing the distribution of content toward increasing usage
+* use of platforms (e.g. Facebook) that control access to information
+  * hiding information from users to maximize monetization -
+      rather focus on coordination of individuals, monetization algorithms
+      increase platform usage by minimizing coordination - creating endless
+      rabbit holes, sustaining usage (doom scrolling) by de-prioritizing access
+      to communities that the user could directly engage with.
+* Low Anonymity
+  * Discussions are muted by the risk that speech could be de-anonymized,
+    exposing the user to parties that wish to limit speech.
 
 There is a growing desire for user-maintained-networks, providing users
 greater access and control of information.
