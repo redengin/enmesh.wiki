@@ -7,7 +7,7 @@ Current Mesh LoRa implementations are now struggling to provide transmit availab
 of nodes increases.
 
 Mesh LoRa provides value by
-* Eliminating LoRa channel contention - allowing all participants (even those in dense LoRa environments)
+* Mitigating LoRa channel contention - allowing all participants (even those in dense LoRa environments)
    equal access to the mesh.
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
