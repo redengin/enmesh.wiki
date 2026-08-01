@@ -94,7 +94,7 @@ maximize the mesh bandwidth available for their shard participants.
 Long-range nodes without multiple LoRa radios can still support Mesh LoRa,
 but the mesh bandwidth for the shard will be constrained - as the 
 `long-range node` needs to divide it's time between handling
-*long range communications* and *shard communications*.
+*long-range LoRa channel* and the *shard LoRa channel*.
 
 
 
