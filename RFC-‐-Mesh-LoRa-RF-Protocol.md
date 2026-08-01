@@ -103,8 +103,8 @@ shards to support the user's communication(s).
 
 ##### Managing the LoRa Spectrum
 While the following design mitigates the ability of a bad-actor to deny
-transmit access, bad-actor's **should** be de-anonymized to either
-mitigate their impact or expose their intent.
+transmit access, bad-actor's **should** be de-anonymized to mitigate their
+impact (and expose their intent).
 
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
