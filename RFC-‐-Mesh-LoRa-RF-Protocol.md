@@ -126,8 +126,8 @@ protocols - rather hunting should require RF triangulation.
     Where most `Reputation Systems` require additional traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
     allow each node to leverage statistics (Beta Probability) to create
-    their own judgement of peer nodes by LoRa observations - aka the
-    likelihood that including a peer will support access to the mesh. 
+    their own judgement of peer nodes by observations by adherence
+    to a contract. 
 
 ### 3. Overview
 
