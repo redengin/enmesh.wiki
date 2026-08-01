@@ -92,7 +92,10 @@ Communication beyond the shard is only possible if there are
 **Guidance** - Long-range nodes **should** have multiple LoRa radios to
 maximize the mesh bandwidth available for their shard participants.
 Long-range nodes without multiple LoRa radios can still support Mesh LoRa,
-but will greatly reduce bandwidth to the shard.
+but the mesh bandwidth for the shard will be constrained - as the 
+`long-range node` needs to divide it's time between handling
+*long range communications* and *shard communications*.
+
 
 
 
