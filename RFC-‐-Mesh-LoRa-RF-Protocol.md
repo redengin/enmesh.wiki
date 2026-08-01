@@ -93,14 +93,19 @@ Communication beyond the shard is only possible if there are
 maximize the mesh bandwidth available for their shard participants.
 Long-range nodes without multiple LoRa radios can still support Mesh LoRa,
 but the mesh bandwidth for the shard will be constrained - as the 
-`long-range node` needs to divide it's time between handling
+`long-range node` needs to divide it's time between handling the
 *long-range LoRa channel* and the *shard LoRa channel*.
 
+#### Mesh LoRa Channel(s) Robustness
+Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
+channel usage evolves per the user's needs - Mesh LoRa nodes seek/create
+shards to support the user's communication(s).
 
+##### Managing the LoRa Spectrum
+While the following design mitigates the ability of a bad-actor to deny
+transmit access, bad-actor's **should** be de-anonymized to either
+mitigate their impact or expose their intent.
 
-
-
-<!--
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
 survival of the mesh. For user-maintained-networks, there only needs to
@@ -110,7 +115,7 @@ observe the norms of the mesh.
 
 To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
 protocols - rather hunting should require RF triangulation.
--->
+
 
 ### 2. Terminology
 * [LoRa](https://en.wikipedia.org/wiki/LoRa) - 
