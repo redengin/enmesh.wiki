@@ -8,7 +8,7 @@ of nodes increases.
 
 Mesh LoRa provides value by
 * Mitigating LoRa channel contention - allowing all participants (even those in dense LoRa environments)
-   both upstream and downstream access.
+   both upstream and downstream access
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
 # Status of This Memo
@@ -48,16 +48,16 @@ was designed to mitigate jamming (denial of service by transmitting noise into t
 Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
 either density or malicious actors).
 
-As a long-range RF protocol, identifying the location of the sender **should**
-be difficult - providing [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
+As a long-range RF protocol, identifying the location of the LoRa sender
+**should** be difficult - providing [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
 
 RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Introduction
-The primary weakness of current mesh LoRa protocols comes from the use a
+Current mesh LoRa protocols are not **robust** because they use a
 **single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
-node that overly transmits) mesh participants are denied access to transmit.
-Mesh participants unable to transmit are **disenfranchised** from the mesh.
+node that overly transmits) LoRa participants can be denied access to transmit.
+LoRa participants unable to transmit are **disenfranchised** from the mesh.
 
 The paradigm shift is to look at mesh networking as distributed attempt
 to provide communication. Rather than designing the network based upon
@@ -69,18 +69,7 @@ Mesh LoRa communications converge via
 Each participant node in Mesh LoRa maintains a cache of content
 to support nearby participants - forwarding content autonomously.
 
-
-#### Use of Multiple LoRa Channels
-By supporting multiple LoRa channels, the mesh can be made **robust** to
-denial of transmit access. The following design, allows the mesh to
-dynamically evolve transmit access toward mesh integration.
-
-The use of multiple LoRa channels is supported by current LoRa hardware -
-but only one LoRa channel can be used to receive/transmit at a time.
-When a node is unable to transmit on the primary channel, the node
-will attempt to transmit on a secondary channel.
-
-
+<!--
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
 survival of the mesh. For user-maintained-networks, there only needs to
@@ -90,6 +79,7 @@ observe the norms of the mesh.
 
 To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
 protocols - rather hunting should require RF triangulation.
+-->
 
 #### Mesh of Meshes
 Nodes within a local vicinity will leverage alternative LoRa channels access
