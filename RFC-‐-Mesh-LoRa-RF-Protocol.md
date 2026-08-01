@@ -69,17 +69,30 @@ Mesh LoRa communications converge via
 Each participant node in Mesh LoRa maintains a cache of content
 to support nearby participants.
 
-#### Mesh of Meshes
-Nodes within a local vicinity will leverage alternative LoRa channels access
-the mesh. These local vicinity communications are essentially a shard of the mesh.
-To connect mesh shards, nodes with longer-range access bridge communications
-via a LoRa channel supported by their long-distance peers.
+#### Mesh of Shards
+To overcome the **non-robust** of use of a single mesh LoRa channel,
+Mesh LoRa nodes will use multiple LoRa channels. Mesh LoRa nodes will
+seek out LoRa channels that maximize the user's desired communication.
+
+As LoRa communications are range based, there will be two classes of
+nodes
+* local nodes - only able to communicate with near nodes
+* long-range nodes - able to communicate with distant nodes
+
+Where the `local nodes` are locked into a shard, `long-range nodes` in
+the shard allow the shard to join the greater mesh.
+
+Communication within a shard provides the user with timely communication
+with other users connected on the same shard.
+
+Communication beyond the shard is only possible if there are
+`long-range nodes` in the shard - and are **eventual**
+(i.e. there is no guarantee on timeliness).
 
 **Guidance** - Long-range nodes **should** have multiple LoRa radios to
-maximize the mesh bandwidth available for their local-vicinity participants.
+maximize the mesh bandwidth available for their shard participants.
 Long-range nodes without multiple LoRa radios can still support Mesh LoRa,
-but the transition between LoRa channels will greatly reduce bandwidth
-available to the local-vicinity users.
+but will greatly reduce bandwidth available to the shard.
 
 
 
