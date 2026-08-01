@@ -61,25 +61,13 @@ LoRa participants unable to transmit are **disenfranchised** from the mesh.
 
 The paradigm shift is to look at mesh networking as distributed attempt
 to provide communication. Rather than designing the network based upon
-the concept of routing, Mesh LoRa leverages the broadcast pattern.
+the concept of routing, Mesh LoRa leverages a Store-and-Forward pattern.
 
-#### Broadcast Pattern
+##### Store-and-Forward Pattern
 Mesh LoRa communications converge via
 [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
 Each participant node in Mesh LoRa maintains a cache of content
-to support nearby participants - forwarding content autonomously.
-
-<!--
-##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
-Most participants of Mesh LoRa don't want to be concerned about the
-survival of the mesh. For user-maintained-networks, there only needs to
-be a small crowd of concerned participants that will actively hunt
-bad actors - de-anonymizing the bad actor and motivating the bad actor to
-observe the norms of the mesh.
-
-To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
-protocols - rather hunting should require RF triangulation.
--->
+to support nearby participants.
 
 #### Mesh of Meshes
 Nodes within a local vicinity will leverage alternative LoRa channels access
@@ -93,6 +81,20 @@ Long-range nodes without multiple LoRa radios can still support Mesh LoRa,
 but the transition between LoRa channels will greatly reduce bandwidth
 available to the local-vicinity users.
 
+
+
+
+<!--
+##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
+Most participants of Mesh LoRa don't want to be concerned about the
+survival of the mesh. For user-maintained-networks, there only needs to
+be a small crowd of concerned participants that will actively hunt
+bad actors - de-anonymizing the bad actor and motivating the bad actor to
+observe the norms of the mesh.
+
+To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
+protocols - rather hunting should require RF triangulation.
+-->
 
 ### 2. Terminology
 * [LoRa](https://en.wikipedia.org/wiki/LoRa) - 
