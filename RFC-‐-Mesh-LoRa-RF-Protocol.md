@@ -8,7 +8,7 @@ of nodes increases.
 
 Mesh LoRa provides value by
 * Mitigating LoRa channel contention - allowing all participants (even those in dense LoRa environments)
-   equal access to the mesh.
+   both upstream and downstream access.
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
 # Status of This Memo
@@ -21,14 +21,16 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 
 Motivation
 ==============================================================================
-People need a more direct way to interact - especially with their local community.
-The internet has diluted local community interactions by
+People need a more direct way to interact - especially with their local
+community. The internet has diluted local community interactions by
 * use of platforms (e.g. Facebook) that control access to information
-  * hiding information from users to maximize monetization -
-      rather focus on coordination of individuals, monetization algorithms
-      increase platform usage by minimizing coordination - creating endless
-      rabbit holes, sustaining usage (doom scrolling) by de-prioritizing access
-      to communities that the user could directly engage with.
+  toward monetization
+  * rather than prioritize interactions that would increase the coordination
+    of local communities, the algorithms specifically de-prioritize access
+    to one's local community to drive them into interactions that they have
+    no agency in. By minimizing agency, platform usage is maximized by
+    creating  endless rabbit holes to explore rather than address current
+    local issues.
 * Low Anonymity
   * Discussions are muted by the risk that speech could be de-anonymized,
     exposing the user to parties that wish to limit speech.
