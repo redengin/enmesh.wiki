@@ -166,7 +166,7 @@ participants - even at the cost of increased latency and lower bandwidth.
     allowing autonomous eventual mesh synchronization
   * When a node faces storage constraints
      * any communication older than a day can be dropped
-     * storage of local shard communications takes precedence
+     * storage of local shard communications takes precedence  
        Mesh Lora is focused on increasing access to local users. The
        ability to connect local users to a greater mesh is secondary.
 
