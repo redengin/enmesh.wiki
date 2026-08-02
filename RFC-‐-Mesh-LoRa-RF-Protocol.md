@@ -159,10 +159,12 @@ to other participants in the vicinity.
 system participants. Mesh LoRa design seeks to maximize the number of 
 participants - even at the cost of increased latency and lower bandwidth.
 
-#### Mesh LoRa contract
+##### Mesh LoRa contract
 * Use of a LoRa channel must allow all local participants to transmit
   * When a node observes contention for transmit, the node must delay
       it's own transmissions to allow access to others
+* Each node in Mesh LoRa provides store-and-forward functionality -
+    allowing autonomous eventual mesh synchronization
 
 
 
