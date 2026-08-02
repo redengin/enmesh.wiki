@@ -154,12 +154,11 @@ LoRa radios are very sensitive (capable of communication below the noise
 floor). LoRa nodes that use excessive `Tx Gain` reduce the transmit access
 to other participants in the vicinity.
 
-#### Contract for Mesh LoRa access
+#### Mesh LoRa Contract
 `Reputation Systems` are guided by a contract that defines the norms for
 system participants. Mesh LoRa design seeks to maximize the number of 
 participants - even at the cost of increased latency and lower bandwidth.
 
-##### Mesh LoRa contract
 * Use of a LoRa channel must allow all local participants to transmit
   * When a node observes contention for transmit, the node must delay
       it's own transmissions to allow access to others
