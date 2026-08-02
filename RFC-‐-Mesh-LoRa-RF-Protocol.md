@@ -113,8 +113,8 @@ be a small crowd of concerned participants that will actively hunt
 bad actors - de-anonymizing the bad actor and motivating the bad actor to
 observe the norms of the mesh.
 
-To maximize anonymity, Mesh LoRa **shouldn't** support hunting via it's
-protocols - rather hunting should require RF triangulation.
+As Mesh LoRa protocols focus on anonymity, hunting efforts must create
+their own methods to de-anonymize a Mesh LoRa participant.
 
 
 ### 2. Terminology
