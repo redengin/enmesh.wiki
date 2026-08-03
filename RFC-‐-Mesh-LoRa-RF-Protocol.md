@@ -175,8 +175,8 @@ participants - even at the cost of increased latency and lower bandwidth.
   [Application]
   [Transport]
 </pre>
-This design creates a store-and-forward layer that
-supports mesh protocols (e.g. Meshtastic, Meshcore, Reticulum).
+This design uses a store-and-forward layer for 'Transport' -
+supporting 'Application' mesh protocols (e.g. Meshtastic, Meshcore, Reticulum).
 
 
 
