@@ -70,9 +70,9 @@ Each participant node in Mesh LoRa maintains a cache of content
 to support nearby participants.
 
 #### Mesh of Shards
-To overcome the **non-robust** of use of a single mesh LoRa channel,
+To overcome the **non-robust** use of a single mesh LoRa channel,
 Mesh LoRa nodes will use multiple LoRa channels. Mesh LoRa nodes will
-seek out LoRa channels that maximize the user's desired communication.
+seek out LoRa channels that maximize the user's communication needs.
 
 As LoRa communications are range based, there will be two classes of
 nodes
@@ -99,7 +99,7 @@ but the mesh bandwidth for the shard will be constrained - as the
 #### Mesh LoRa Channel(s) Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
 channel usage evolves per the user's needs - Mesh LoRa nodes seek/create
-shards to support the user's communication(s).
+shards to support fair communication.
 
 ##### Managing the LoRa Spectrum
 While the following design mitigates the ability of a bad-actor to deny
@@ -170,9 +170,15 @@ participants - even at the cost of increased latency and lower bandwidth.
        Mesh Lora is focused on increasing access to local users. The
        ability to connect local users to a greater mesh is secondary.
 
-
-
 ### 4. Architecture
+<pre>
+  [Application]
+  [Transport]
+</pre>
+This design creates a store-and-forward layer that
+supports mesh protocols (e.g. Meshtastic, Meshcore, Reticulum).
+
+
 
 Security Considerations
 ==============================================================================
