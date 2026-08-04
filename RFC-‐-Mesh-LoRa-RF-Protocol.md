@@ -165,18 +165,20 @@ participants - even at the cost of increased latency and lower bandwidth.
 * Each node in Mesh LoRa provides store-and-forward functionality -
     allowing autonomous eventual mesh synchronization
   * When a node faces storage constraints
-     * any communication older than a day can be dropped
-     * storage of local shard communications takes precedence  
+     * packets can be dropped from the store-and-forward cache
+     * storage of local shard communications takes precedence as  
        Mesh Lora is focused on increasing access to local users. The
        ability to connect local users to a greater mesh is secondary.
 
 ### 4. Architecture
-<pre>
-  [Application]
-  [Transport]
-</pre>
-This design uses a store-and-forward layer for 'Transport' -
-supporting 'Application' mesh protocols (e.g. Meshtastic, Meshcore, Reticulum).
+Per the [OSI model](https://en.wikipedia.org/wiki/OSI_model) the `media layers`
+are decoupled from the `host layers`. Mesh LoRa provides the `media layers`
+toward support of `host layers` (e.g. Meshtastic, MeshCore).
+
+By decoupling the `media layer`, `host layer` protocols are supported
+while the `media layer` evolves.
+
+
 
 
 
