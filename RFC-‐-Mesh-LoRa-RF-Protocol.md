@@ -171,12 +171,15 @@ participants - even at the cost of increased latency and lower bandwidth.
        ability to connect local users to a greater mesh is secondary.
 
 ### 4. Architecture
-Per the [OSI model](https://en.wikipedia.org/wiki/OSI_model) the `media layers`
-are decoupled from the `host layers`. Mesh LoRa provides the `media layers`
-toward support of `host layers` (e.g. Meshtastic, MeshCore).
+Per the [OSI model](https://en.wikipedia.org/wiki/OSI_model) the `media layer`
+can be decoupled from the `host layer`. This decoupling allows implementations
+(e.g. Meshtastic, MeshCore, Reticulum) to focus on functionality provided at
+the `host layer`.
 
-By decoupling the `media layer`, `host layer` protocols are supported
-while the `media layer` evolves.
+This design provides an evolving `media layer` protocol toward:
+* maximizing transmit access - ability of a user to send information into the mesh
+* maximizing anonymity - transmissions **should** not expose the user's location
+
 
 
 
