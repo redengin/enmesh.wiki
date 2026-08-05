@@ -178,6 +178,17 @@ This design provides an evolving `media layer` protocol toward:
 * maximizing transmit access - ability of a user to send information into the mesh
 * maximizing anonymity - transmissions **should** not expose the user's location
 
+#### Store-and-Forward Paradigm
+Every node maintains a cache of LoRa packets labeled by the destination -
+allowing the destination node to query for packets when they didn't observe
+the original LoRa transmission.
+
+As each shard node is able to observe the transmissions of the shard, they
+only transmit their cached data if the observed cached data is incomplete.
+
+
+
+
 
 
 
