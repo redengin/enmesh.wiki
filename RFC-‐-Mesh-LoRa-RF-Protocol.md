@@ -89,9 +89,10 @@ Communication beyond the shard is only possible if there are
 (i.e. there is no guarantee on timeliness).
 
 **Guidance** - Long-range nodes **should** have multiple LoRa radios to
-maximize the mesh bandwidth available for their shard participants.
+maximize the timeliness for their shard participants.
 Long-range nodes using a single LoRa radio can still support Mesh LoRa
-but reduce bandwidth of communications beyond the shard.  
+but will pose additional delay to their shard when the upstream LoRa
+channel is different than their shard LoRa channel. 
 
 #### Mesh LoRa Channel(s) Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
