@@ -49,7 +49,7 @@ Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
 either density or malicious actors).
 
 As a long-range RF protocol, located the LoRa sender **should** be difficult
-- providing [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
+- providing [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
 
 RFC-XXXX
 ------------------------------------------------------------------------------
