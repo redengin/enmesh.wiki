@@ -48,8 +48,8 @@ was designed to mitigate jamming (denial of service by transmitting noise into t
 Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
 either density or malicious actors).
 
-As a long-range RF protocol, identifying the location of the LoRa sender
-**should** be difficult - providing [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
+As a long-range RF protocol, located the LoRa sender **should** be difficult
+- providing [anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
 
 RFC-XXXX
 ------------------------------------------------------------------------------
