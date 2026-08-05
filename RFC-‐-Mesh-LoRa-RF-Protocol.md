@@ -80,10 +80,9 @@ nodes
 * long-range nodes - able to communicate with distant nodes
 
 Where the `local nodes` are locked into a shard, `long-range nodes` in
-the shard allow the shard to join the greater mesh.
-
-Communication within a shard provides the user with timely communication
-with other users connected on the same shard.
+the shard allow the shard to join the greater mesh. Communication within
+a shard provides the user with timely communication with other users
+connected on the same shard.
 
 Communication beyond the shard is only possible if there are
 `long-range nodes` in the shard - and are **eventual**
@@ -91,10 +90,8 @@ Communication beyond the shard is only possible if there are
 
 **Guidance** - Long-range nodes **should** have multiple LoRa radios to
 maximize the mesh bandwidth available for their shard participants.
-Long-range nodes without multiple LoRa radios can still support Mesh LoRa,
-but the mesh bandwidth for the shard will be constrained - as the 
-`long-range node` needs to divide it's time between handling the
-*long-range LoRa channel* and the *shard LoRa channel*.
+Long-range nodes using a single LoRa radio can still support Mesh LoRa
+but reduce bandwidth of communications beyond the shard.  
 
 #### Mesh LoRa Channel(s) Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
@@ -127,7 +124,7 @@ their own methods to de-anonymize a Mesh LoRa participant.
     coordinate the reputation of nodes, `Beta Reputation Systems`
     allow each node to leverage statistics (Beta Probability) to create
     their own judgement of peer nodes by observations by adherence
-    to a contract. 
+    to a contract.
 
 ### 3. Overview
 
