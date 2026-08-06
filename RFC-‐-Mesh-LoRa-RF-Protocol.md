@@ -94,7 +94,7 @@ can be completed on a single LoRa channel.
 
 Communications beyond the shard are not guaranteed - as there needs
 to be a `long-range node` in the shard to provide a gateway.
-`Long-range node`s may not have the storage to support both the
+`Long-range nodes` may not have the storage to support both the
 upstream shard(s) and the local shard - and will drop communications
 under storage contention.
 
