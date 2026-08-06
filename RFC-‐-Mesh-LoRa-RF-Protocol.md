@@ -87,19 +87,24 @@ nodes
 * long-range nodes - able to communicate with distant nodes
 
 Where the `local nodes` are locked into a shard, `long-range nodes` in
-the shard allow the shard to join the greater mesh. Communication within
-a shard provides the user with timely communication with other users
-connected on the same shard.
+the shard allow synchronization with the greater mesh.
 
-Communication beyond the shard is only possible if there are
-`long-range nodes` in the shard - and are **eventual**
-(i.e. there is no guarantee on timeliness).
+Communication within a shard are more timely - as the communications
+can be completed on a single LoRa channel.
 
-**Guidance** - Long-range nodes **should** have multiple LoRa radios to
-maximize the timeliness for their shard participants.
-Long-range nodes using a single LoRa radio can still support Mesh LoRa
-but will pose additional delay to their shard when the upstream LoRa
-channel is different than their shard LoRa channel. 
+Communications beyond the shard are not guaranteed - as there needs
+to be a `long-range node` in the shard to provide a gateway.
+`Long-range node`s may not have the storage to support both the
+upstream shard(s) and the local shard - and will drop communications
+under storage contention.
+
+##### Node Design Guidance
+* Use multiple LoRa radios to simultaneously support synchronization of
+    the mesh between `long-range nodes` and the local shard -
+    maximizing the timeliness of the mesh synchronization.
+* Maximize storage (per support of the store-and-forward pattern) to
+    increase likelihood that communications will eventually reach
+    beyond the shard.
 
 #### Mesh LoRa Channel(s) Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
