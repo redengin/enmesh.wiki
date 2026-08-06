@@ -43,15 +43,17 @@ community. The internet has diluted local community interactions.
   a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data) applications that are completely decentralized and fully under
   users' control
 
-### Re-enforcing  LoRa design 
+### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
 was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
 Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
 either density or malicious actors).
 
-As a long-range RF protocol, located the LoRa sender **should** be difficult
-- providing [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
+LoRa provides an anonymous broadcast channel - Mesh LoRa **should** leverage
+[Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) to minimize the user's
+risk of de-anonymization. 
+
 
 RFC-XXXX
 ------------------------------------------------------------------------------
