@@ -67,17 +67,20 @@ The paradigm shift is to look at mesh networking as distributed attempt
 to provide communication. Rather than designing the network based upon
 the concept of routing, Mesh LoRa leverages a Store-and-Forward pattern.
 
-##### Store-and-Forward Pattern
-Mesh LoRa communications converge via
-[Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
+### Store-and-Forward Pattern
+Mesh LoRa communications converge via [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
 Each participant node in Mesh LoRa maintains a cache of content
 to support nearby participants.
 
-#### Mesh of Shards
+### Mesh of Shards
 To overcome the **non-robust** use of a single mesh LoRa channel,
 Mesh LoRa nodes will use multiple LoRa channels. Mesh LoRa nodes will
 seek out LoRa channels that maximize the user's communication needs.
+This use of different LoRa channels creates shards of mesh communications.
+The store-and-forward pattern allows these shard communications to
+eventually be synchronized across the mesh.
 
+#### Shard Nodes
 As LoRa communications are range based, there will be two classes of
 nodes
 * local nodes - only able to communicate with near nodes
