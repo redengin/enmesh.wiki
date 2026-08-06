@@ -43,6 +43,7 @@ community. The internet has diluted local community interactions.
   a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data) applications that are completely decentralized and fully under
   users' control
 
+### Re-enforcing  LoRa design 
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
 was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
