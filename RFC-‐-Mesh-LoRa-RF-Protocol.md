@@ -106,7 +106,7 @@ under storage contention.
     increase likelihood that communications will eventually reach
     beyond the shard.
 
-### Mesh LoRa Channel(s) Robustness
+### Mesh LoRa Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
 channel usage evolves per the user's needs - Mesh LoRa nodes seek/create
 shards to support fair communication.
