@@ -22,25 +22,26 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 Motivation
 ==============================================================================
 People need a more direct way to interact - especially with their local
-community. The internet has diluted local community interactions by
-* use of platforms (e.g. Facebook) that control access to information
-  toward monetization
-  * rather than prioritize interactions that would increase the coordination
-    of local communities, the algorithms specifically de-prioritize access
-    to one's local community to drive them into interactions that they have
-    no agency in. By minimizing agency, platform usage is maximized by
-    creating  endless rabbit holes to explore rather than address current
-    local issues.
-* Low Anonymity
-  * High risk that speech could be de-anonymized, exposing the user to
-    parties that wish to limit speech.
+community. The internet has diluted local community interactions.
+* Increase Coordination - platforms (e.g. Facebook) control access
+  to information toward monetization
+  * rather than prioritize interactions that would increase the coordination,
+    the algorithms specifically de-prioritize coordination to increase
+    interactions where the use has no agency. By minimizing agency, platform
+    usage is maximized by creating endless rabbit holes to explore rather
+    than address immediate local issues.
+* Increase Anonymity - internet based communications provide many vectors
+    to de-anonymize the participants
+  * The evolution of the internet has maximized it's ability to de-anonymize
+    users by monetization of targeted marketing. As well, this ability to
+    de-anonymize a user has been used by governments to control speech.
 
-There is a growing desire for user-maintained-networks, providing users
-greater access and control of information.
+### Growing interest in user control of communications
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
   cryptography-based networking stack for building local and wide-area networks
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
-  a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data) applications that are completely decentralized and fully under users' control
+  a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data) applications that are completely decentralized and fully under
+  users' control
 
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
