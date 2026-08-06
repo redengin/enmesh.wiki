@@ -32,8 +32,8 @@ community. The internet has diluted local community interactions by
     creating  endless rabbit holes to explore rather than address current
     local issues.
 * Low Anonymity
-  * Discussions are muted by the risk that speech could be de-anonymized,
-    exposing the user to parties that wish to limit speech.
+  * High risk that speech could be de-anonymized, exposing the user to
+    parties that wish to limit speech.
 
 There is a growing desire for user-maintained-networks, providing users
 greater access and control of information.
