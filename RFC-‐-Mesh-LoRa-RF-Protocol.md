@@ -106,17 +106,17 @@ under storage contention.
     increase likelihood that communications will eventually reach
     beyond the shard.
 
-#### Mesh LoRa Channel(s) Robustness
+### Mesh LoRa Channel(s) Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
 channel usage evolves per the user's needs - Mesh LoRa nodes seek/create
 shards to support fair communication.
 
-##### Managing the LoRa Spectrum
+#### Managing the LoRa Spectrum
 While the following design mitigates the ability of a bad-actor to deny
 transmit access, bad-actor's **should** be de-anonymized to mitigate their
 impact (and expose their intent).
 
-##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
+#### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
 survival of the mesh. For user-maintained-networks, there only needs to
 be a small crowd of concerned participants that will actively hunt
