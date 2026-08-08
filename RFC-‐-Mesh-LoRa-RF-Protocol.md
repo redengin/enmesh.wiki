@@ -79,28 +79,24 @@ needs of their shard participants.
 ### Mesh of Shards
 To overcome the **non-robust** use of a single mesh LoRa channel,
 Mesh LoRa nodes will use multiple LoRa channels. Mesh LoRa nodes will
-seek out LoRa channels that maximize the user's communication needs.
-This use of different LoRa channels creates shards of mesh communications.
-The store-and-forward pattern allows these shard communications to
+seek out a local LoRa channel (shard) to maximize the user's communication
+needs. The store-and-forward pattern allows these shard communications to
 eventually be synchronized across the mesh.
 
-#### Shard Nodes
+The shard LoRa channel should provide timely communications between all
+shard participants. Each participant in the shard observes the use
+of shard participants to determine when to switch/create a new shard -
+(see Mesh LoRa contract). 
+
+#### Shard Nodes Types
 As LoRa communications are range based, there will be two classes of
 nodes
 * local nodes - only able to communicate with near nodes
-* long-range nodes - able to communicate with distant nodes
+* long-range nodes - able to communicate with distant node
 
 Where the `local nodes` are locked into a shard, `long-range nodes` in
-the shard allow synchronization with the greater mesh.
-
-Communication within a shard are more timely - as the communications
-can be completed on a single LoRa channel.
-
-Communications beyond the shard are not guaranteed - as there needs
-to be a `long-range node` in the shard to provide a gateway.
-`Long-range nodes` may not have the storage to support both the
-upstream shard(s) and the local shard - and will drop communications
-under storage contention.
+the shard allow synchronization with the greater mesh - 
+bridging of shards.
 
 ##### Node Design Guidance
 * Use multiple LoRa radios to simultaneously support synchronization of
