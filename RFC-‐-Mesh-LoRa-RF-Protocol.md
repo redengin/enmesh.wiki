@@ -27,13 +27,13 @@ community. The internet has diluted local community interactions.
   to information toward monetization
   * rather than prioritize interactions that would increase the coordination,
     the algorithms specifically de-prioritize coordination to increase
-    interactions where the use has no agency. By minimizing agency, platform
+    interactions where the user has no agency. By minimizing agency, platform
     usage is maximized by creating endless rabbit holes to explore rather
-    than address immediate local issues.
+    than leverage agency to resolve the local issues.
 * Increase Anonymity - internet based communications provide many vectors
     to de-anonymize the participants
   * The evolution of the internet has maximized it's ability to de-anonymize
-    users by monetization of targeted marketing. As well, this ability to
+    users toward monetization of targeted marketing. As well, this ability to
     de-anonymize a user has been used by governments to control speech.
 
 ### Growing interest in user control of communications
