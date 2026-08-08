@@ -109,22 +109,27 @@ bridging of shards.
 ### Mesh LoRa Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
 channel usage evolves per the user's needs - Mesh LoRa nodes seek/create
-shards to support fair communication.
+shards toward fair communication.
+
+Mesh LoRa participants constantly evolved to a new `shard` LoRa channel
+to coordinate with their `trusted` participants. This design automates
+the `trust metric` by using a Beta-Reputation algorithm designed toward
+duplex access.
 
 #### Managing the LoRa Spectrum
 While the following design mitigates the ability of a bad-actor to deny
 transmit access, bad-actor's **should** be de-anonymized to mitigate their
-impact (and expose their intent).
+impact (and expose their intent) toward maximizing access to LoRa.
 
 #### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
-survival of the mesh. For user-maintained-networks, there only needs to
+survival of the mesh (or LoRa). For user-maintained-networks, there only needs to
 be a small crowd of concerned participants that will actively hunt
 bad actors - de-anonymizing the bad actor and motivating the bad actor to
-observe the norms of the mesh.
+observe the norms.
 
 As Mesh LoRa protocols focus on anonymity, hunting efforts must create
-their own methods to de-anonymize a Mesh LoRa participant.
+their own methods to de-anonymize a LoRa participant.
 
 
 ### 2. Terminology
