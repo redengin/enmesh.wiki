@@ -64,15 +64,17 @@ node that overly transmits) LoRa participants can be denied access to transmit.
 LoRa participants unable to transmit are **disenfranchised** from the mesh.
 
 The paradigm shift is to look at mesh networking as distributed attempt
-to provide duplex(both receive and transmit) access. Where routing protocols
-reduce anonymity and aren't designed to handle contention, Mesh LoRa
-leverages the Store-and-Forward pattern to maximize anonymity and eventually
-overcome contention.
+to provide duplex(both receive and transmit) access. Mesh LoRa maximizes
+anonymity and duplex access by leveraging the Store-and-Forward pattern.
+Routing protocols were designed to maximize bandwidth - at the cost of
+lower anonymity and increased contention for transmit access.
 
 ### Store-and-Forward Pattern
 Mesh LoRa communications converge via [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
-Each participant node in Mesh LoRa maintains a cache of content
-to support nearby participants.
+Each participant node in Mesh LoRa maintains a cache of content to support
+nearby participants (a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)).
+Mesh LoRa nodes have limited storage. Like a CDN, they will prioritize
+caching per the needs of their shard participants.
 
 ### Mesh of Shards
 To overcome the **non-robust** use of a single mesh LoRa channel,
