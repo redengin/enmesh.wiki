@@ -64,8 +64,10 @@ node that overly transmits) LoRa participants can be denied access to transmit.
 LoRa participants unable to transmit are **disenfranchised** from the mesh.
 
 The paradigm shift is to look at mesh networking as distributed attempt
-to provide communication. Rather than designing the network based upon
-the concept of routing, Mesh LoRa leverages a Store-and-Forward pattern.
+to provide duplex(both receive and transmit) access. Where routing protocols
+reduce anonymity and aren't designed to handle contention, Mesh LoRa
+leverages the Store-and-Forward pattern to maximize anonymity and eventually
+overcome contention.
 
 ### Store-and-Forward Pattern
 Mesh LoRa communications converge via [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
