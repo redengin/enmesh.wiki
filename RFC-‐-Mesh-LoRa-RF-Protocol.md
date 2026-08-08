@@ -73,8 +73,8 @@ lower anonymity and increased contention for transmit access.
 Mesh LoRa communications converge via [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
 Each participant node in Mesh LoRa maintains a cache of content to support
 nearby participants (a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)).
-Mesh LoRa nodes have limited storage. Like a CDN, they will prioritize
-caching per the needs of their shard participants.
+As Mesh LoRa nodes have limited storage, they will prioritize caching per the
+needs of their shard participants.
 
 ### Mesh of Shards
 To overcome the **non-robust** use of a single mesh LoRa channel,
