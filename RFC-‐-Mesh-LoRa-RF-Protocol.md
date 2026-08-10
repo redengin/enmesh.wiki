@@ -111,10 +111,16 @@ Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
 channel usage evolves per the user's needs - Mesh LoRa nodes seek/create
 shards toward fair communication.
 
-Mesh LoRa participants constantly evolved to a new `shard` LoRa channel
-to coordinate with their `trusted` participants. This design automates
-the `trust metric` by using a Beta-Reputation algorithm designed toward
-duplex access.
+Mesh LoRa participants constantly evolve to use `shard` LoRa channels
+per their communication needs
+* timeliness - minimize the time to destination
+* bandwidth - maximize bandwidth for large transfers
+* storage - maximize the duration that content will be preserved
+     inside the mesh
+
+A Beta-Reputation algorithm is used by each node to track the
+performance of a `shard` LoRa channel toward the above needs
+per the participant's communications and observed responses.
 
 #### Managing the LoRa Spectrum
 While the following design mitigates the ability of a bad-actor to deny
