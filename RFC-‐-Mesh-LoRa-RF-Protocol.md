@@ -83,36 +83,34 @@ seek out a local LoRa channel (shard) to maximize the user's communication
 needs. The store-and-forward pattern allows these shard communications to
 eventually be synchronized across the mesh.
 
-The shard LoRa channel should provide timely communications between all
-shard participants. Each participant in the shard observes the use
-of shard participants to determine when to switch/create a new shard -
-(see Mesh LoRa contract). 
+The shard provides timely communications between all shard participants -
+as they use a common local LoRa channel for communication.
 
 #### Shard Nodes Types
 As LoRa communications are range based, there will be two classes of
-nodes
+`shard` nodes
 * local nodes - only able to communicate with near nodes
-* long-range nodes - able to communicate with distant node
+* long-range nodes - able to communicate with distant node(s)
 
-Where the `local nodes` are locked into a shard, `long-range nodes` in
-the shard allow synchronization with the greater mesh - 
-bridging of shards.
+Where the `shard local nodes` are locked into a shard,
+`shard long-range nodes` in allow synchronization with the greater mesh - 
+the bridging of shards.
 
 ##### Node Design Guidance
-* Use multiple LoRa radios to simultaneously support synchronization of
-    the mesh between `long-range nodes` and the local shard -
-    maximizing the timeliness of the mesh synchronization.
+* Use multiple LoRa radios to simultaneously provide timely synchronization of
+    `shards` - one LoRa radio per `shard`
+  * if the number of LoRa radios is less than the number of `shards`, the
+      participant node will time-divide a LoRa radio to service one `shard` at
+      a time - reducing the timeliness of the unserviced `shards`.
 * Maximize storage (per support of the store-and-forward pattern) to
     increase likelihood that communications will eventually reach
     beyond the shard.
 
 ### Mesh LoRa Robustness
-Under Mesh LoRa, there are **no defined LoRa channels**. Instead, LoRa
-channel usage evolves per the user's needs - Mesh LoRa nodes seek/create
-shards toward fair communication.
+Under Mesh LoRa, there are **no defined LoRa channels**.
 
-Mesh LoRa participants constantly evolve to use `shard` LoRa channels
-per their communication needs
+Mesh LoRa participants constantly seek/create `shards` per their
+communication needs
 * timeliness - minimize the time to destination
 * bandwidth - maximize bandwidth for large transfers
 * storage - maximize the duration that content will be preserved
