@@ -144,10 +144,10 @@ their own methods to de-anonymize a LoRa participant.
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
     Where most `Reputation Systems` require additional traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
-    allow each node to leverage statistics (Beta Probability) to create
-    their own judgement of peer nodes by observations by adherence
-    to a contract.
-
+    allow each node to observe the response of their peers to
+    judge which peer(s) best support their needs - where `contract(s)`
+    define the performance of peers toward the need.
+ 
 ### 3. Overview
 
 #### What is a LoRa Channel?
