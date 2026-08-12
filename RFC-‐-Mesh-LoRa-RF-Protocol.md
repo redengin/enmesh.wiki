@@ -43,6 +43,13 @@ community. The internet has diluted local community interactions.
   a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data) applications that are completely decentralized and fully under
   users' control
 
+Half-duplex broadcast networks didn't evolve - as full-duplex routing
+came into fashion (aka internet protocol).
+
+LoRa (as a half-duplex broadcast) provides a new opportunity to
+evolve these forgotten protocols to create a fully distributed
+network.
+
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam -
 [chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
@@ -149,18 +156,6 @@ their own methods to de-anonymize a LoRa participant.
     define the performance of peers toward the need.
  
 ### 3. Overview
-Half-duplex broadcast networks didn't evolve - as full-duplex routing
-came into fashion (aka internet protocol).
-
-LoRa (as a half-duplex broadcast) provides a new opportunity to
-evolve these forgotten protocols to create a fully distributed
-network.
-
-
-This design focuses on supporting duplex communication on a
-half-duplex broadcast based network.
-
-LoRa (a half-duplex broadcast) 
 
 
 #### LoRa RF usage is described by the following properties
