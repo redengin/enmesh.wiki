@@ -151,18 +151,22 @@ their own methods to de-anonymize a LoRa participant.
 ### 3. Overview
 
 #### What is a LoRa Channel?
-A LoRa Channel is described by the following properties
-* frequency - center frequency (F)
-* band width - width of the RF band (BW)
-   uses the spectrum (F +/- BW/2) 
-* spreading-factor - (aka chirp rate) determines the data rate of the LoRa Channel
-  * higher spreading-factor increases sensitivity (range) but reduces data rates
-    (and vice-versa)
+A LoRa Channel RF usage is described by the following properties
+* frequency (F) - center frequency
+* band width (BW) - width of the RF band
+* spreading-factor (SF) - (aka chirp rate)
+  * Chirp protocol allows LoRa participants to communicate below the
+    noise floor of the RF spectrum of the environment
+  * spreading-factors are orthogonal on the RF spectrum  
+      each spreading-factor is effectively a separate LoRa Channel
 
-In addition, LoRa channel transmissions use a 'coding rate' which defines
-the [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correction_code)
-overhead - where higher FEC overhead reduces data rate to overcome noisy
-environments.
+LoRa channel transmissions use a 'coding rate'
+[Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correction_code)
+which adds overhead to the transmission.
+
+
+
+
 
 #### How do LoRa radios handle contention on a LoRa Channel?
 LoRa radios seek out the "loudest" transmitter in the vicinity. When there
