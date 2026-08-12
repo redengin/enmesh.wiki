@@ -149,6 +149,19 @@ their own methods to de-anonymize a LoRa participant.
     define the performance of peers toward the need.
  
 ### 3. Overview
+Half-duplex broadcast networks didn't evolve - as full-duplex routing
+came into fashion (aka internet protocol).
+
+LoRa (as a half-duplex broadcast) provides a new opportunity to
+evolve these forgotten protocols to create a fully distributed
+network.
+
+
+This design focuses on supporting duplex communication on a
+half-duplex broadcast based network.
+
+LoRa (a half-duplex broadcast) 
+
 
 #### LoRa RF usage is described by the following properties
 * frequency (F) - center frequency
