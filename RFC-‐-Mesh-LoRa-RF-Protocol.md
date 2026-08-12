@@ -51,16 +51,12 @@ evolve these forgotten protocols to create a fully distributed
 network.
 
 ### Re-enforcing LoRa design 
-LoRa was designed to be near impossible to jam -
-[chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
-was designed to mitigate jamming (denial of service by transmitting noise into the RF band).
+LoRa was designed to be near impossible to jam (denial of service by transmitting
+noise into the RF band). [Chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
+mitigates jamming - and even supports communication below the noise floor.
+
 Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
 either density or malicious actors).
-
-LoRa provides an anonymous broadcast channel - Mesh LoRa **should** leverage
-[Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity) to minimize the user's
-risk of de-anonymization. 
-
 
 RFC-XXXX
 ------------------------------------------------------------------------------
