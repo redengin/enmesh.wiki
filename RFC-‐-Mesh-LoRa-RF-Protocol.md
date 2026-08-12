@@ -150,8 +150,7 @@ their own methods to de-anonymize a LoRa participant.
  
 ### 3. Overview
 
-#### What is a LoRa Channel?
-A LoRa Channel RF usage is described by the following properties
+#### LoRa RF usage is described by the following properties
 * frequency (F) - center frequency
 * band width (BW) - width of the RF band
 * spreading-factor (SF) - (aka chirp rate)
@@ -160,11 +159,11 @@ A LoRa Channel RF usage is described by the following properties
   * spreading-factors are orthogonal on the RF spectrum  
       each spreading-factor is effectively a separate LoRa Channel
 
-LoRa channel transmissions use a 'coding rate'
+LoRa transmissions use a 'coding rate'
 [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correction_code)
 which adds overhead to the transmission.
 
-
+LoRa Channel 
 
 
 
