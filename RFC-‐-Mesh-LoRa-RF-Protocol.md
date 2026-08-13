@@ -40,15 +40,15 @@ community. The internet has diluted local community interactions.
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
   cryptography-based networking stack for building local and wide-area networks
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
-  a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data) applications that are completely decentralized and fully under
-  users' control
+  a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data)
+     where the user controls the access to the information
 
-Half-duplex broadcast networks didn't evolve - as full-duplex routing
-came into fashion (aka internet protocol).
+The current [OSI Model](https://en.wikipedia.org/wiki/OSI_model) 
+evolved under the routing paradigm to match the design of internet protocols
+that leveraged routing to maximize timeliness. Maximizing timeliness isn't
+necessary for communication - instead robust decentralized communications
+`eventually synchronize`.
 
-LoRa (as a half-duplex broadcast) provides a new opportunity to
-evolve these forgotten protocols to create a fully distributed
-network.
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
