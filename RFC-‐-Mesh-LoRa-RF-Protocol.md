@@ -61,16 +61,13 @@ either density or malicious actors).
 RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Introduction
-Current mesh LoRa protocols are not **robust** because they use a
+Current mesh LoRa protocols are not **robust**, as they rely upon a
 **single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
-node that overly transmits) LoRa participants can be denied access to transmit.
-LoRa participants unable to transmit are **disenfranchised** from the mesh.
+nodes that overly transmit) participants can be denied transmit access.
 
-The paradigm shift is to look at mesh networking as distributed attempt
-to provide duplex(both receive and transmit) access. Mesh LoRa maximizes
-anonymity and duplex access by leveraging the Store-and-Forward pattern.
-Routing protocols were designed to maximize bandwidth - at the cost of
-lower anonymity and increased contention for transmit access.
+This design leverages multiple LoRa channels to
+* maximize transmit access to the mesh
+* maximize the anonymity of LoRa participants
 
 ### Store-and-Forward Pattern
 Mesh LoRa communications converge via [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward).
@@ -138,7 +135,6 @@ observe the norms.
 As Mesh LoRa protocols focus on anonymity, hunting efforts must create
 their own methods to de-anonymize a LoRa participant.
 
-
 ### 2. Terminology
 * [LoRa](https://en.wikipedia.org/wiki/LoRa) - 
     LoRa is a physical proprietary radio communication technique
@@ -152,7 +148,6 @@ their own methods to de-anonymize a LoRa participant.
     define the performance of peers toward the need.
  
 ### 3. Overview
-
 
 #### LoRa RF usage is described by the following properties
 * frequency (F) - center frequency
