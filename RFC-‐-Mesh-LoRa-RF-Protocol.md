@@ -44,11 +44,11 @@ community. The internet has diluted local community interactions.
      where the user controls the access to the information
 
 The current [OSI Model](https://en.wikipedia.org/wiki/OSI_model) 
-evolved under the routing paradigm to match the design of internet protocols
-that leveraged routing to maximize timeliness. Maximizing timeliness isn't
-necessary for communication - instead robust decentralized communications
-`eventually synchronize`.
-
+evolved under a routing paradigm to maximize timeliness. Maximizing timeliness
+isn't necessary for communication - instead robust decentralized communications
+`eventually synchronize` per a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+paradigm. Where the routing paradigm can be used to directly de-anonymize both
+the origin and receiver, the CDN paradigm obfuscates the origin (increasing anonymity).
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
