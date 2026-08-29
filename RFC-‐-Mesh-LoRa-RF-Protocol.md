@@ -61,7 +61,7 @@ either density or bad actors).
 RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Introduction
-Current LoRa protocols are not **robust**, as they rely upon a
+Current mesh LoRa protocols are not **robust**, as they rely upon a
 **single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
 nodes that overly transmit) participants can be denied transmit access.
 
@@ -103,20 +103,19 @@ communication needs
      inside the mesh
 
 A Beta-Reputation algorithm is used by each node to track the
-performance of a `shard` LoRa channel toward the above needs
-per the participant's communications and observed responses.
+performance of a `shard` LoRa channel toward the user's needs
+- judging the `shard` per observed responses.
 
 #### Managing the LoRa Spectrum
 While the following design mitigates the ability of a bad-actor to deny
 transmit access, bad-actor's **should** be de-anonymized to mitigate their
 impact (and expose their intent) toward maximizing access to LoRa.
 
-#### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
+##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
-survival of the mesh (or LoRa). For user-maintained-networks, there only needs to
+`bad actors`. For user-maintained-networks, there only needs to
 be a small crowd of concerned participants that will actively hunt
-bad actors - de-anonymizing the bad actor and motivating the bad actor to
-observe the norms.
+`bad actors` - de-anonymizing them to motivate observation of the norms.
 
 As Mesh LoRa protocols focus on anonymity, hunting efforts must create
 their own methods to de-anonymize a LoRa participant.
