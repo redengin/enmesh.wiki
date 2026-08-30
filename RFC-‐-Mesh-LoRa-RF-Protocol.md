@@ -65,29 +65,31 @@ Current mesh LoRa protocols are not **robust**, as they rely upon a
 **single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
 nodes that overly transmit) participants can be denied transmit access.
 
-Rather than a routed network, this design proposes a Store-and-Forward
-paradigm - communications eventually synchronize across `shards` of LoRa
-transmissions, much like [USENET](https://en.wikipedia.org/wiki/Usenet).
+This design coordinates the use of multiple LoRa channels (shards) toward
+eventual synchronization. Rather than a routed network, this design proposes a
+Store-and-Forward paradigm - communications eventually synchronize across
+`shards` of LoRa transmissions, much like [USENET](https://en.wikipedia.org/wiki/Usenet).
 
 #### [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 Each participant node in Mesh LoRa maintains a cache of content to support
 nearby participants (aka [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)).
 
 #### Mesh of Shards
-Mesh LoRa nodes will seek out LoRa channels to maximize
+Mesh LoRa nodes will seek out shards (LoRa channels) that maximize
 the user's communication needs (timeliness, bandwidth, caching, etc.).
 
 Node Types
 * local only - only able to communicate with nearby nodes
 * long-range - able to communicate with distant node(s)
-* bridged - leverage internet to communicate 
+   * LoRa broadcasters with greater range
+   * bridged - nodes with access to non-LoRa channels (e.g. internet)
 
-##### Node Design Guidance
-* Use multiple LoRa radios to simultaneously provide timely synchronization of
+##### Long-Range Node Design Guidance
+* Use multiple LoRa radios to provide timely synchronization of
     `shards` - one LoRa radio per `shard`
   * if the number of LoRa radios is less than the number of `shards`, the
-      participant node will time-divide a LoRa radio to service one `shard` at
-      a time - reducing the timeliness of the unserviced `shards`.
+      node must time-divide `shard` service - delaying and increasing the
+      the lossyness of the `shard`.
 * Maximize storage (per support of the store-and-forward pattern) to
     increase likelihood that communications will eventually reach
     beyond the shard.
