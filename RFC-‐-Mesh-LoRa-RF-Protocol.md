@@ -188,11 +188,11 @@ This design provides an evolving `media layer` protocol toward:
 
 #### Store-and-Forward Paradigm
 Every node maintains a cache of LoRa packets labeled by the destination -
-allowing the destination node to query for packets when they didn't observe
+allowing the destination node to query for data when they didn't observe
 the original LoRa transmission.
 
-As each shard node is able to observe the transmissions of the shard, they
-only transmit their cached data if the observed cached data is incomplete.
+Senders query for data to comprehend the state of synchronization. When
+the sender doesn't find the data, it will retransmit.
 
 
 
