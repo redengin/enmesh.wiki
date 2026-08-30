@@ -81,7 +81,7 @@ the user's communication needs (timeliness, bandwidth, caching, etc.).
 Node Types
 * local only - only able to communicate with nearby nodes
 * long-range - able to communicate with distant node(s)
-   * LoRa broadcasters with greater range
+   * LoRa nodes with greater range (aka repeaters)
    * bridged - nodes with access to non-LoRa channels (e.g. internet)
 
 ##### Long-Range Node Design Guidance
