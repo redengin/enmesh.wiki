@@ -88,11 +88,9 @@ Node Types
 * Use multiple LoRa radios to provide timely synchronization of
     `shards` - one LoRa radio per `shard`
   * if the number of LoRa radios is less than the number of `shards`, the
-      node must time-divide `shard` service - delaying and increasing the
-      the lossyness of the `shard`.
-* Maximize storage (per support of the store-and-forward pattern) to
-    increase likelihood that communications will eventually reach
-    beyond the shard.
+      node must time-divide `shard` service - delaying data synchronization
+      and increasing the lossyness of the `shard`.
+* Maximize storage to support the eventual transfer (per support of the store-and-forward pattern)
 
 ### Mesh LoRa Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**.
