@@ -46,9 +46,10 @@ community. The internet has diluted local community interactions.
 The current [OSI Model](https://en.wikipedia.org/wiki/OSI_model) 
 evolved under a routing paradigm to maximize timeliness. Maximizing timeliness
 isn't necessary for communication - instead robust decentralized communications
-`eventually synchronize` per a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
-paradigm. Where the routing paradigm can be used to directly de-anonymize both
-the origin and receiver, the CDN paradigm obfuscates the origin (increasing anonymity).
+`eventually synchronize` per a [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
+paradigm. Where routing protocols can be used to directly de-anonymize both
+the origin and receiver, the `Store and Forward` paradigm obfuscates the origin and receiver(s) -
+requiring greater effort to de-anonymize participants.
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
@@ -68,7 +69,8 @@ nodes that overly transmit) participants can be denied transmit access.
 This design coordinates the use of multiple LoRa channels (shards) toward
 eventual synchronization. Rather than a routed network, this design proposes a
 Store-and-Forward paradigm - communications eventually synchronize across
-`shards` of LoRa transmissions, much like [USENET](https://en.wikipedia.org/wiki/Usenet).
+`shards` of LoRa transmissions, much like [USENET](https://en.wikipedia.org/wiki/Usenet)
+but further obfuscated by LoRa - as transmissions are public.
 
 #### [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 Each participant node in Mesh LoRa maintains a cache of content to support
