@@ -57,7 +57,7 @@ noise into the RF band). [Chirp spread spectrum (CSS)](https://en.wikipedia.org/
 mitigates jamming - and even supports communication below the noise floor.
 
 Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
-either density or bad actors).
+either density or bad actors). Participants **must** always have transmit access.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
@@ -69,8 +69,7 @@ nodes that overly transmit) participants can be denied transmit access.
 This design coordinates the use of multiple LoRa channels (shards) toward
 eventual synchronization. Rather than a routed network, this design proposes a
 Store-and-Forward paradigm - communications eventually synchronize across
-`shards` of LoRa transmissions, much like [USENET](https://en.wikipedia.org/wiki/Usenet)
-but further obfuscated by LoRa - as transmissions are public.
+`shards` of LoRa transmissions, much like [USENET](https://en.wikipedia.org/wiki/Usenet).
 
 #### [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 Each participant node in Mesh LoRa maintains a cache of content to support
@@ -91,8 +90,10 @@ Node Types
     `shards` - one LoRa radio per `shard`
   * if the number of LoRa radios is less than the number of `shards`, the
       node must time-divide `shard` service - delaying data synchronization
-      and increasing the lossyness of the `shard`.
-* Maximize storage to support the eventual transfer (per support of the store-and-forward pattern)
+      and decreasing the timeliness of the `shard`.
+* Maximize storage
+  * minimize the need for data retransmissions by storing the data
+    locally to progress data transfer.
 
 ### Mesh LoRa Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**.
@@ -104,14 +105,9 @@ communication needs
 * storage - maximize the duration that content will be preserved
      inside the mesh
 
-A Beta-Reputation algorithm is used by each node to track the
+A Beta-Reputation algorithm is used by each participant to track the
 performance of a `shard` LoRa channel toward the user's needs
-- judging the `shard` per observed responses.
-
-#### Managing the LoRa Spectrum
-While the following design mitigates the ability of a bad-actor to deny
-transmit access, bad-actor's **should** be de-anonymized to mitigate their
-impact (and expose their intent) toward maximizing access to LoRa.
+- judging the `shard` per observed response.
 
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
