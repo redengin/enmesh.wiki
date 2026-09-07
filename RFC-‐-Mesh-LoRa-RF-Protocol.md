@@ -106,7 +106,7 @@ communication needs
      inside the mesh
 
 A Beta-Reputation algorithm is used by each participant to track the
-performance of a `shard` LoRa channel toward the user's needs
+performance of each `shard` toward the user's needs
 - judging the `shard` per observed response.
 
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
@@ -134,6 +134,8 @@ their own methods to de-anonymize a LoRa participant.
 
 #### LoRa RF usage is described by the following properties
 * frequency (F) - center frequency
+  * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
+  * EU868 Partitioning: The 1 MHz total band is segmented into 8 orthogonal channels of 125 kHz each.  
 * band width (BW) - width of the RF band
 * spreading-factor (SF) - (aka chirp rate)
   * Chirp protocol allows LoRa participants to communicate below the
