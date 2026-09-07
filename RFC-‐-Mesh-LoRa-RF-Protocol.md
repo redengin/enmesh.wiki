@@ -147,10 +147,6 @@ LoRa transmissions use a 'coding rate'
 [Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correction_code)
 which adds overhead to the transmission.
 
-LoRa Channel 
-
-
-
 #### How do LoRa radios handle contention on a LoRa Channel?
 LoRa radios seek out the "loudest" transmitter in the vicinity. When there
 are multiple nodes transmitting on a LoRa channel, the participant's node
