@@ -165,12 +165,10 @@ participants - even at the cost of increased latency and lower bandwidth.
   * When a node observes contention for transmit, the node must delay
       it's own transmissions to allow access to others
 * Each node in Mesh LoRa provides store-and-forward functionality -
-    allowing autonomous eventual mesh synchronization
-  * When a node faces storage constraints
-     * packets can be dropped from the store-and-forward cache
-     * storage of local shard communications takes precedence as  
-       Mesh Lora is focused on increasing access to local users. The
-       ability to connect local users to a greater mesh is secondary.
+    supporting autonomous eventual mesh synchronization
+  * As storage is limited, nodes are free to drop packets 
+     per their discretion
+     * to maximize service, packets for `local users` should be prioritized.
 
 ### 4. Architecture
 Per the [OSI model](https://en.wikipedia.org/wiki/OSI_model) the `media layer`
