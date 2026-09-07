@@ -181,20 +181,10 @@ This design provides an evolving `media layer` protocol toward:
 * maximizing anonymity - transmissions **should** not expose the user's location
 
 #### Store-and-Forward Paradigm
-Every node maintains a cache of LoRa packets labeled by the destination -
-allowing the destination node to query for data when they didn't observe
-the original LoRa transmission.
-
-Senders query for data to comprehend the state of synchronization. When
-the sender doesn't find the data, it will retransmit.
-
-
-
-
-
-
-
-
+Every node maintains a cache of Mesh LoRa packets labeled by the destination
+* upon storage constraints, the node should prioritize storage of packets
+    relevant to their participants
+   
 
 Security Considerations
 ==============================================================================
