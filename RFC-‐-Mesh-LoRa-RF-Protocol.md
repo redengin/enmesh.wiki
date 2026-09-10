@@ -169,7 +169,8 @@ participants - even at the cost of increased latency and lower bandwidth.
     supporting autonomous eventual synchronization
   * As storage is limited, nodes are free to drop packets 
      per their discretion
-     * to maximize service, packets for `local users` are be prioritized.
+     * to maximize service, packets for `local users` have storage
+          priority.
 
 ### 4. Architecture
 Per the [OSI model](https://en.wikipedia.org/wiki/OSI_model) the `media layer`
