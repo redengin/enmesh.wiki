@@ -61,6 +61,10 @@ Participants must always have transmit access.
 RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Introduction
+Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
+paradigm. Each Mesh LoRa node is essentially a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+
+
 Current mesh LoRa protocols are not **robust**, as they rely upon a
 **single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
 nodes that overly transmit) participants can be denied transmit access.
