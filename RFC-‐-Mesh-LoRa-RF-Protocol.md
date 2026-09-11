@@ -7,8 +7,7 @@ Current Mesh LoRa implementations are now struggling to provide transmit availab
 of nodes increases.
 
 Mesh LoRa provides value by
-* Mitigating LoRa channel contention - allowing all participants (even those in dense LoRa environments)
-   both upstream and downstream access
+* Ensuring Mesh participants can both send and receive mesh data.
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
 # Status of This Memo
@@ -49,15 +48,15 @@ isn't necessary for communication - instead robust decentralized communications
 `eventually synchronize` per a [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm. Where routing protocols can be used to directly de-anonymize both
 the origin and receiver, the `Store and Forward` paradigm obfuscates the origin and receiver(s) -
-requiring greater effort to de-anonymize participants.
+requiring greater effort to de-anonymize publishers/receivers.
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
 noise into the RF band). [Chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
 mitigates jamming - and even supports communication below the noise floor.
 
-Mesh LoRa **should** be equally robust to denial-of-service attacks (caused by
-either density or bad actors). Participants **must** always have transmit access.
+Mesh LoRa **should** be equally robust to denial-of-service attacks.
+Participants must always have transmit access.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
