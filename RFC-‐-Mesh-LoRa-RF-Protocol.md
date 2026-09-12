@@ -98,7 +98,12 @@ Node Types
     locally to progress data transfer.
 
 ### Mesh LoRa Robustness
-Under Mesh LoRa, there are **no defined LoRa channels**.
+Under Mesh LoRa, there are **no defined LoRa channels**. This makes
+Mesh LoRa robust to malicious actors that overly transmit on a LoRa channel
+denying transmit access to other participants.
+
+A Beta-Reputation algorithm is used by each participant to prioritize usage of a
+`shard` toward the communication needs.
 
 Mesh LoRa participants constantly seek/create `shards` per their
 communication needs
@@ -106,10 +111,6 @@ communication needs
 * bandwidth - maximize bandwidth for large transfers
 * storage - maximize the duration that content will be preserved
      inside the mesh
-
-A Beta-Reputation algorithm is used by each participant to track the
-performance of each `shard` toward the user's needs
-- judging the `shard` per observed response.
 
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
 Most participants of Mesh LoRa don't want to be concerned about the
