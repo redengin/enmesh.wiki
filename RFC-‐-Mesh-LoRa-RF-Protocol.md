@@ -75,7 +75,7 @@ eventual synchronization - much like [USENET](https://en.wikipedia.org/wiki/Usen
 
 #### [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 Each participant node in Mesh LoRa maintains a cache of content to support
-nearby participants (aka [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)).
+participants (aka [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)).
 
 #### Mesh of Shards
 Mesh LoRa nodes will seek out shards (LoRa channels) that maximize
