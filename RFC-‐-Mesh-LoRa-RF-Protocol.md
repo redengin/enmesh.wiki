@@ -62,17 +62,16 @@ RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Introduction
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
-paradigm. Each Mesh LoRa node is essentially a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+paradigm. Each Mesh LoRa node is essentially a participant of a
+[CDN](https://en.wikipedia.org/wiki/Content_delivery_network). By using the
+CDN pattern no routing protocols are required - maximizing the anonymity of
+both senders and receivers (as LoRa is a broadcast based network).
 
+To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
+LoRa channels (seeking out LoRa channels that support their needs).
 
-Current mesh LoRa protocols are not **robust**, as they rely upon a
-**single LoRa channel**. Under dense LoRa environments (or due to a bad-actor
-nodes that overly transmit) participants can be denied transmit access.
-
-This design coordinates the use of multiple LoRa channels (shards) toward
-eventual synchronization. Rather than a routed network, this design proposes a
-Store-and-Forward paradigm - communications eventually synchronize across
-`shards` of LoRa transmissions, much like [USENET](https://en.wikipedia.org/wiki/Usenet).
+This design coordinates the Mesh LoRa participants (shards) toward
+eventual synchronization - much like [USENET](https://en.wikipedia.org/wiki/Usenet).
 
 #### [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 Each participant node in Mesh LoRa maintains a cache of content to support
