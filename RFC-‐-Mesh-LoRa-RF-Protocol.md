@@ -32,8 +32,7 @@ community. The internet has diluted local community interactions.
 * Increase Anonymity - internet based communications provide many vectors
     to de-anonymize the participants
   * The evolution of the internet has maximized it's ability to de-anonymize
-    users toward monetization of targeted marketing. As well, this ability to
-    de-anonymize a user has been used by governments to control speech.
+    users toward monetization and controlling speech.
 
 ### Growing interest in user control of communications
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
