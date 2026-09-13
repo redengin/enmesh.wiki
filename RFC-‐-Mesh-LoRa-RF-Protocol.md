@@ -46,8 +46,8 @@ evolved under a routing paradigm to maximize timeliness. Maximizing timeliness
 isn't necessary for communication - instead robust decentralized communications
 `eventually synchronize` per a [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm. Where routing protocols can be used to directly de-anonymize both
-the origin and receiver, the `Store and Forward` paradigm obfuscates the origin and receiver(s) -
-requiring greater effort to de-anonymize publishers/receivers.
+the author and receivers, the `Store and Forward` paradigm obfuscates the author and receivers -
+requiring greater effort to de-anonymize authors/receivers.
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
