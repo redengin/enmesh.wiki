@@ -59,7 +59,20 @@ Participants must always have transmit access.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
-### 1. Introduction
+### 1. Terminology
+* [LoRa](https://en.wikipedia.org/wiki/LoRa) - 
+    LoRa is a physical proprietary radio communication technique
+    based on spread spectrum modulation supporting half-duplex
+    communication at [0.3 ... 27] kbit/s.
+* [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
+    Where most `Reputation Systems` require additional traffic to
+    coordinate the reputation of nodes, `Beta Reputation Systems`
+    allow each node to observe the response of their peers to
+    judge which peer(s) best support their needs - where `contract(s)`
+    define the performance of peers toward the need.
+ 
+
+### 2. Introduction
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm. Each Mesh LoRa node is essentially a participant of a
 [CDN](https://en.wikipedia.org/wiki/Content_delivery_network). By using the
@@ -120,18 +133,6 @@ be a small crowd of concerned participants that will actively hunt
 As Mesh LoRa protocols focus on anonymity, hunting efforts must create
 their own methods to de-anonymize a LoRa participant.
 
-### 2. Terminology
-* [LoRa](https://en.wikipedia.org/wiki/LoRa) - 
-    LoRa is a physical proprietary radio communication technique
-    based on spread spectrum modulation supporting half-duplex
-    communication at [0.3 ... 27] kbit/s.
-* [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
-    Where most `Reputation Systems` require additional traffic to
-    coordinate the reputation of nodes, `Beta Reputation Systems`
-    allow each node to observe the response of their peers to
-    judge which peer(s) best support their needs - where `contract(s)`
-    define the performance of peers toward the need.
- 
 ### 3. Overview
 
 #### LoRa RF usage is described by the following properties
