@@ -61,7 +61,7 @@ RFC-XXXX
     LoRa is a physical proprietary radio communication technique
     based on spread spectrum modulation supporting half-duplex
     communication at [0.3 ... 27] kbit/s.
-* [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)  
+* [Content Distribution Network (CDN)](https://en.wikipedia.org/wiki/Content_delivery_network)  
     CDN nodes manage stored data toward their participant's needs -
     providing timely access to data for active participants.
 * [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)  
