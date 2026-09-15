@@ -65,12 +65,10 @@ RFC-XXXX
     based on spread spectrum modulation supporting half-duplex
     communication at [0.3 ... 27] kbit/s.
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
-    Where most `Reputation Systems` require additional traffic to
+    Where most `Reputation Systems` require additional meta-traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
-    allow each node to observe the response of their peers to
-    judge which peer(s) best support their needs - where `contract(s)`
-    define the performance of peers toward the need.
- 
+    eliminate the need for additional traffic. Instead, the node itself
+    observes and updates the `Reputation` of peers per their transmissions. 
 
 ### 2. Introduction
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
