@@ -78,8 +78,9 @@ RFC-XXXX
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm. Each Mesh LoRa node is essentially a participant of a
 [CDN](https://en.wikipedia.org/wiki/Content_delivery_network). By using the
-CDN pattern no routing protocols are required - maximizing the anonymity of
-both senders and receivers (as LoRa is a broadcast based network).
+CDN pattern no routing protocols are required - increasing the anonymity of
+both senders and receivers. Anonymity under Mesh LoRa is further increased by
+LoRa being a regional broadcast channel - further obfuscating the participant.
 
 To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
 LoRa channels (seeking out LoRa channels that support their needs).
