@@ -34,20 +34,17 @@ community. The internet has diluted local community interactions.
   * The evolution of the internet has maximized it's ability to de-anonymize
     users toward monetization and controlling speech.
 
-### Growing interest in user control of communications
+### Growing interest in Decentralized Networks
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
   cryptography-based networking stack for building local and wide-area networks
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
   a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data)
-     where the user controls the access to the information
 
-The current [OSI Model](https://en.wikipedia.org/wiki/OSI_model) 
-evolved under a routing paradigm to maximize timeliness. Maximizing timeliness
-isn't necessary for communication - instead robust decentralized communications
-`eventually synchronize` per a [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
-paradigm. Where routing protocols can be used to directly de-anonymize both
-the author and receivers, the `Store and Forward` paradigm obfuscates the author and receivers -
-requiring greater effort to de-anonymize authors/receivers.
+Where routed network protocols can be used to de-anonymize the senders and receivers,
+`Decentralized Networking` provides greater anonymity as a
+[CDN](https://en.wikipedia.org/wiki/Content_delivery_network). CDN
+participants can obfuscate their usage by leveraging multiple routes to the
+CDN.
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
@@ -60,15 +57,22 @@ Participants must always have transmit access.
 RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Terminology
-* [LoRa](https://en.wikipedia.org/wiki/LoRa) - 
+* [LoRa](https://en.wikipedia.org/wiki/LoRa)  
     LoRa is a physical proprietary radio communication technique
     based on spread spectrum modulation supporting half-duplex
     communication at [0.3 ... 27] kbit/s.
+* [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)  
+    CDN nodes manage stored data toward their participant's needs -
+    providing timely access to data for active participants.
+* [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)  
+    To coordinate data across CDN nodes, the `Store and Forward` pattern is
+    used - each CDN node pushes data per their participants' needs toward
+    the CDN.
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
     Where most `Reputation Systems` require additional meta-traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
-    eliminate the need for additional traffic. Instead, the node itself
-    observes and updates the `Reputation` of peers per their transmissions. 
+    eliminate the need for additional traffic. Instead, the CDN node itself
+    observes and updates the `Reputation` of peer CDN nodes. 
 
 ### 2. Introduction
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
