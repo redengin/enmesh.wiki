@@ -40,11 +40,8 @@ community. The internet has diluted local community interactions.
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
   a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data)
 
-Where routed network protocols can be used to de-anonymize the senders and receivers,
-`Decentralized Networking` provides greater anonymity as a
-[CDN](https://en.wikipedia.org/wiki/Content_delivery_network). CDN
-participants can obfuscate their usage by leveraging multiple routes to the
-CDN.
+<!-- TODO add more rationale for why user's are using Decentralized Networking -->
+
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
