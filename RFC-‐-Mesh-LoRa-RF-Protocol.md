@@ -79,8 +79,9 @@ LoRa is a broadcast based protocol with limited range. For Mesh LoRa participant
 within direct range they will have access to each other's content.
 
 As a broadcast based protocol, some Mesh LoRa nodes will interact with
-Mesh LoRa nodes that are not reachable via LoRa by a local participant -
-providing greater reach under the mesh.
+Mesh LoRa nodes that are not reachable via LoRa by a local participant.
+By following the CDN pattern, these interactions allow the mesh to
+continuously extend toward greater regional reach.
 
 
 
