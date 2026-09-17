@@ -32,7 +32,7 @@ community. The internet has diluted local community interactions.
 * Increase Anonymity - internet based communications provide many vectors
     to de-anonymize the participants
   * The evolution of the internet has maximized it's ability to de-anonymize
-    users toward monetization and controlling speech.
+    users - used by observers toward monetization and controlling speech.
 
 ### Growing interest in Decentralized Networks
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
