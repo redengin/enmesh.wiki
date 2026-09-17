@@ -71,6 +71,26 @@ RFC-XXXX
     observes and updates the `Reputation` of peer CDN nodes. 
 
 ### 2. Introduction
+Mesh LoRa follows a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+pattern. The 'contents' of Mesh LoRa nodes are indexed by the unique identifier of
+the destination.
+
+LoRa is a broadcast based protocol with limited range. For Mesh LoRa participants
+within direct range they will have access to each other's content.
+
+As a broadcast based protocol, some Mesh LoRa nodes will interact with
+Mesh LoRa nodes that are not reachable via LoRa by a local participant -
+providing greater reach under the mesh.
+
+
+
+
+
+
+
+
+ 
+
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm. Each Mesh LoRa node is essentially a participant of a
 [CDN](https://en.wikipedia.org/wiki/Content_delivery_network). By using the
