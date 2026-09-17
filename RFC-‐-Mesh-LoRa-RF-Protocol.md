@@ -22,8 +22,7 @@ Motivation
 ==============================================================================
 People need a more direct way to interact - especially with their local
 community. The internet has diluted local community interactions.
-* Increase Coordination - platforms (e.g. Facebook) control access
-  to information toward monetization
+* Increase Coordination - platforms control access to information toward monetization
   * rather than prioritize interactions that would increase the coordination,
     the algorithms specifically de-prioritize coordination to increase
     interactions where the user has no agency. By minimizing agency, platform
@@ -34,14 +33,14 @@ community. The internet has diluted local community interactions.
   * The evolution of the internet has maximized it's ability to de-anonymize
     users - used by observers toward monetization and controlling speech.
 
-### Growing interest in Decentralized Networks
+### Growing use of Decentralized Networks
 * [Reticulum](https://reticulum.network/manual/Reticulum%20Manual.pdf)
   cryptography-based networking stack for building local and wide-area networks
 * [Solid](https://en.wikipedia.org/wiki/Solid_(web_decentralization_project))
   a platform for [linked-data](https://en.wikipedia.org/wiki/Linked_data)
 
-<!-- TODO add more rationale for why user's are using Decentralized Networking -->
-
+Users are seeking out the ability to communicate without the interference of
+platforms - returning the control of communication to the users.
 
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
