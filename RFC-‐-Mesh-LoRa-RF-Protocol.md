@@ -78,7 +78,7 @@ the destination.
 LoRa is a broadcast based paradigm with limited range. All participants within the
 range can observe usage of LoRa channels.
 
-#### LoRa channels
+#### LoRa channel
 * frequency (F) - center frequency
   * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
   * EU868 Partitioning: The 1 MHz total band is segmented into 8 orthogonal channels of 125 kHz each.  
