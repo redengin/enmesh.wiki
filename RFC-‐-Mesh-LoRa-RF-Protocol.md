@@ -75,10 +75,24 @@ Mesh LoRa follows a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network
 pattern. The 'contents' of Mesh LoRa nodes are indexed by the unique identifier of
 the destination.
 
-LoRa is a broadcast based protocol with limited range. For Mesh LoRa participants
-within direct range they will have access to each other's content.
+LoRa is a broadcast based paradigm with limited range. All participants within the
+range can observe usage of LoRa channels.
 
-As a broadcast based protocol, some Mesh LoRa nodes will interact with
+#### LoRa channels
+* frequency (F) - center frequency
+  * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
+  * EU868 Partitioning: The 1 MHz total band is segmented into 8 orthogonal channels of 125 kHz each.  
+* band width (BW) - width of the RF band
+* spreading-factor (SF) - (aka chirp rate)
+  * Chirp protocol allows LoRa participants to communicate below the
+    noise floor of the RF spectrum of the environment
+  * spreading-factors are orthogonal on the RF spectrum  
+      each spreading-factor is effectively a separate LoRa Channel
+
+ 
+As a broadcast based protocol, 
+
+ some Mesh LoRa nodes broadcasts will
 Mesh LoRa nodes that are not reachable via LoRa by a local participant.
 By following the CDN pattern, these interactions allow the mesh to
 continuously extend toward greater regional reach.
@@ -154,21 +168,6 @@ As Mesh LoRa protocols focus on anonymity, hunting efforts must create
 their own methods to de-anonymize a LoRa participant.
 
 ### 3. Overview
-
-#### LoRa RF usage is described by the following properties
-* frequency (F) - center frequency
-  * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
-  * EU868 Partitioning: The 1 MHz total band is segmented into 8 orthogonal channels of 125 kHz each.  
-* band width (BW) - width of the RF band
-* spreading-factor (SF) - (aka chirp rate)
-  * Chirp protocol allows LoRa participants to communicate below the
-    noise floor of the RF spectrum of the environment
-  * spreading-factors are orthogonal on the RF spectrum  
-      each spreading-factor is effectively a separate LoRa Channel
-
-LoRa transmissions use a 'coding rate'
-[Forward Error Correction (FEC)](https://en.wikipedia.org/wiki/Error_correction_code)
-which adds overhead to the transmission.
 
 #### How do LoRa radios handle contention on a LoRa Channel?
 LoRa radios seek out the "loudest" transmitter in the vicinity. When there
