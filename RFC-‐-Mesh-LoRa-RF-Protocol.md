@@ -89,23 +89,8 @@ range can observe usage of LoRa channels.
   * spreading-factors are orthogonal on the RF spectrum  
       each spreading-factor is effectively a separate LoRa Channel
 
+TODO how does a broadcast based paradigm eventually synchronize....
  
-As a broadcast based protocol, 
-
- some Mesh LoRa nodes broadcasts will
-Mesh LoRa nodes that are not reachable via LoRa by a local participant.
-By following the CDN pattern, these interactions allow the mesh to
-continuously extend toward greater regional reach.
-
-
-
-
-
-
-
-
- 
-
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm. Each Mesh LoRa node is essentially a participant of a
 [CDN](https://en.wikipedia.org/wiki/Content_delivery_network). By using the
