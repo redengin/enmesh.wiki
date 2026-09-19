@@ -78,12 +78,6 @@ observe communications. To create a mesh, `participants with greater range` re-t
 the communication (i.e. [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)).  
 
 
-
-Mesh LoRa follows a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
-pattern. The 'contents' of Mesh LoRa nodes are indexed by the unique identifier of
-the destination - where the destination can be either a specific participant or
-a bucket of data accessible by all participants.
-
 #### LoRa channel
 * frequency (F) - center frequency
   * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
