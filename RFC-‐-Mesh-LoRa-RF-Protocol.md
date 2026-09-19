@@ -69,13 +69,20 @@ RFC-XXXX
     observes and updates the `Reputation` of peers. 
 
 ### 2. Introduction
+Mesh LoRa follows in the footsteps of [FidoNet](https://en.wikipedia.org/wiki/FidoNet).
+FidoNet provided worldwide communication when communications were confined to dial-up
+[modem](https://en.wikipedia.org/wiki/Modem).
+
+LoRa transmissions are a geographical broadcast, allowing all participants **in range** to
+observe communications. To create a mesh, `participants with greater range` re-transmit
+the communication (i.e. [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)).  
+
+
+
 Mesh LoRa follows a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
 pattern. The 'contents' of Mesh LoRa nodes are indexed by the unique identifier of
 the destination - where the destination can be either a specific participant or
 a bucket of data accessible by all participants.
-
-LoRa is a broadcast based paradigm with limited range. All participants within the
-range can observe usage of LoRa channels.
 
 #### LoRa channel
 * frequency (F) - center frequency
