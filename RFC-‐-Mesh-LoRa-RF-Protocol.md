@@ -57,11 +57,11 @@ RFC-XXXX
     LoRa is a physical proprietary radio communication technique
     based on spread spectrum modulation supporting half-duplex
     communication at [0.3 ... 27] kbit/s.
+* [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)  
+    Provides a delay tolerant network - communications propagate toward the end user(s)
 * [Content Distribution Network (CDN)](https://en.wikipedia.org/wiki/Content_delivery_network)  
     CDNs provide high availability and performance by distributing content geographically closer
     to the end user.
-* [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)  
-    Provides a delay tolerant network - communications propagate toward the end user(s)
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
     Where most `Reputation Systems` require additional meta-traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
