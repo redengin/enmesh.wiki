@@ -58,17 +58,15 @@ RFC-XXXX
     based on spread spectrum modulation supporting half-duplex
     communication at [0.3 ... 27] kbit/s.
 * [Content Distribution Network (CDN)](https://en.wikipedia.org/wiki/Content_delivery_network)  
-    CDN nodes manage stored data toward their participant's needs -
-    providing timely access to data for active participants.
+    CDNs provide high availability and performance by distributing content geographically closer
+    to the end user.
 * [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)  
-    To coordinate data across CDN nodes, the `Store and Forward` pattern is
-    used - each CDN node pushes data per their participants' needs toward
-    the CDN.
+    Provides a delay tolerant network - communications propagate toward the end user(s)
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
     Where most `Reputation Systems` require additional meta-traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
-    eliminate the need for additional traffic. Instead, the CDN node itself
-    observes and updates the `Reputation` of peer CDN nodes. 
+    eliminate the need for additional traffic. Instead, the node itself
+    observes and updates the `Reputation` of peers. 
 
 ### 2. Introduction
 Mesh LoRa follows a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
