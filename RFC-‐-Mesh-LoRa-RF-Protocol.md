@@ -78,11 +78,10 @@ LoRa transmissions are a geographical RF broadcast. Not all nodes within the
 geographical range will be able to receive the transmission as LoRa
 design requires line-of-sight for reception.
 
-
- allowing all participants **in range** to
-observe communications. To create a mesh , `participants with greater range` re-transmit
-the communication (i.e. [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)).  
-
+Mesh LoRa participants propagate transmissions beyond the reach of the
+sender by re-broadcasting the transmission. As each Mesh LoRa node
+re-broadcasts transmissions, the transmission will propagate across
+the accessible mesh.
 
 #### LoRa channel
 * frequency (F) - center frequency
