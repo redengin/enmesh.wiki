@@ -83,8 +83,8 @@ sender by re-broadcasting the transmission. Each Mesh LoRa node
 re-broadcasts transmissions, forwarding the transmission toward participants
 that didn't observe the original transmission.
 
-Mesh LoRa nodes may also support internet connectivity - providing access
-to distant nodes without needing to use LoRa. 
+Mesh LoRa nodes may also support internet connectivity - providing
+global reach of transmissions over the internet.
 
 #### LoRa channel
 * frequency (F) - center frequency
