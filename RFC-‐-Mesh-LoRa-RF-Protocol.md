@@ -79,9 +79,12 @@ geographical range will be able to receive the transmission as LoRa
 design requires line-of-sight for reception.
 
 Mesh LoRa participants propagate transmissions beyond the reach of the
-sender by re-broadcasting the transmission. As each Mesh LoRa node
-re-broadcasts transmissions, the transmission will propagate across
-the accessible mesh.
+sender by re-broadcasting the transmission. Each Mesh LoRa node
+re-broadcasts transmissions, forwarding the transmission toward participants
+that didn't observe the original transmission.
+
+Mesh LoRa nodes may also support internet connectivity - providing access
+to distant nodes without needing to use LoRa. 
 
 #### LoRa channel
 * frequency (F) - center frequency
