@@ -65,8 +65,8 @@ RFC-XXXX
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
     Where most `Reputation Systems` require additional meta-traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
-    eliminate the need for additional traffic. Instead, the node itself
-    observes and updates the `Reputation` of peers. 
+    eliminate the need for additional traffic when nodes can directly
+    observe performance of peers. 
 
 ### 2. Introduction
 Mesh LoRa follows in the footsteps of [FidoNet](https://en.wikipedia.org/wiki/FidoNet).
