@@ -75,7 +75,6 @@ FidoNet provided global communication when communications were confined to dial-
 [modem](https://en.wikipedia.org/wiki/Modem). Mesh LoRa provides global communication
 via LoRa. 
 
-
 LoRa transmissions are a geographical RF broadcast. Not all nodes within the
 geographical range will be able to receive the transmission as LoRa
 transmissions require line-of-sight for reception.
@@ -85,8 +84,9 @@ sender by re-broadcasting the transmission. Each Mesh LoRa node
 re-broadcasts transmissions, forwarding the transmission toward participants
 that didn't observe the original transmission.
 
-Mesh LoRa also support internet connectivity of nodes - providing
-global reach of transmissions via the internet.
+Mesh LoRa also support internet connectivity of nodes. Nodes with internet
+connectivity provide an alternative path via the internet toward
+global communication.
 
 #### LoRa channel
 * frequency (F) - center frequency
