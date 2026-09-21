@@ -71,9 +71,10 @@ RFC-XXXX
 
 ### 2. Introduction
 Mesh LoRa follows in the footsteps of [FidoNet](https://en.wikipedia.org/wiki/FidoNet).
-FidoNet provided worldwide communication when communications were confined to dial-up
-[modem](https://en.wikipedia.org/wiki/Modem). Mesh LoRa provides participants
-use LoRa toward worldwide communication.
+FidoNet provided global communication when communications were confined to dial-up
+[modem](https://en.wikipedia.org/wiki/Modem). Mesh LoRa provides global communication
+via LoRa. 
+
 
 LoRa transmissions are a geographical RF broadcast. Not all nodes within the
 geographical range will be able to receive the transmission as LoRa
