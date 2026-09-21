@@ -49,7 +49,7 @@ mitigates jamming - allowing communication even below the noise floor of the RF
 channel.
 
 Mesh LoRa **should** be equally robust to denial-of-service attacks.
-Participants must always have transmit access.
+Participants shall always have transmit access.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
