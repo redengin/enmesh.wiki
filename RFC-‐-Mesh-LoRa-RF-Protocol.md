@@ -74,16 +74,23 @@ Mesh LoRa follows in the footsteps of [FidoNet](https://en.wikipedia.org/wiki/Fi
 FidoNet provided global communication when communications were confined to dial-up
 [modem](https://en.wikipedia.org/wiki/Modem).
 
-Mesh LoRa provides global communication via LoRa.
-Mesh LoRa also supports internet connected nodes, creating bridges between LoRa
-and internet services.
+Mesh LoRa is a distributed mesh - providing communication for local participants,
+which is a shard of global communication. Shards can be connected toward
+global communication by:
+* creating Mesh LoRa nodes accessible to the shard, that provide access to other shards via LoRa
+* internet bridges - Mesh LoRa nodes may support internet connectivity, providing
+   access to shards via the internet.
 
 LoRa transmissions are a geographical RF broadcast. Not all nodes within the
 geographical range will be able to receive the transmission as LoRa
-transmissions require line-of-sight for reception.
+transmissions require line-of-sight for reception. For transmissions to
+propagate across the mesh, Mesh LoRa nodes re-transmit the transmission via
+LoRa. As LoRa transmissions are broadcasts, nodes which didn't observe
+the original transmission may receive the forwarded message - propagating
+communications toward a greater mesh range.
 
 Mesh LoRa participants propagate transmissions beyond the reach of the
-sender by re-broadcasting the transmission. Each Mesh LoRa node
+sender by a LoRa broadcast. Each Mesh LoRa node
 re-broadcasts transmissions, forwarding the transmission toward participants
 that didn't observe the original transmission.
 
