@@ -48,8 +48,8 @@ noise into the RF band). [Chirp spread spectrum (CSS)](https://en.wikipedia.org/
 mitigates jamming - allowing communication even below the noise floor of the RF
 channel.
 
-Mesh LoRa **should** be equally robust to denial-of-service attacks.
-Participants shall always have transmit access.
+Mesh LoRa **should** be equally robust to denial-of-service attacks - 
+participants shall always have transmit access.
 
 RFC-XXXX
 ------------------------------------------------------------------------------
