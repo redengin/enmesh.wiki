@@ -45,7 +45,8 @@ platforms - returning the control of communication to the users.
 ### Re-enforcing LoRa design 
 LoRa was designed to be near impossible to jam (denial of service by transmitting
 noise into the RF band). [Chirp spread spectrum (CSS)](https://en.wikipedia.org/wiki/Chirp_spread_spectrum)
-mitigates jamming - and even supports communication below the noise floor.
+mitigates jamming - allowing communication even below the noise floor of the RF
+channel.
 
 Mesh LoRa **should** be equally robust to denial-of-service attacks.
 Participants must always have transmit access.
