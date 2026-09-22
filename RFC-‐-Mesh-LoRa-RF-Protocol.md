@@ -62,11 +62,11 @@ RFC-XXXX
     Provides a delay tolerant network - communications propagate toward the end user(s).
 * [Content Distribution Network (CDN)](https://en.wikipedia.org/wiki/Content_delivery_network) -
     CDNs provide high availability and performance by distributing content geographically closer
-    to the end user.
+    to the end user(s).
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
-    Where most `Reputation Systems` require additional meta-traffic to
+    Where most `Reputation Systems` require additional traffic to
     coordinate the reputation of nodes, `Beta Reputation Systems`
-    eliminate the need for additional traffic when nodes can directly
+    eliminate the need for additional traffic as nodes can directly
     observe performance of peers. 
 
 ### 2. Introduction
