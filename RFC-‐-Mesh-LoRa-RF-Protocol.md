@@ -75,7 +75,7 @@ FidoNet provided global communication when communications were confined to dial-
 [modem](https://en.wikipedia.org/wiki/Modem).
 
 Mesh LoRa is a distributed mesh - providing communication for local participants,
-which is a shard of global communication. Shards are connected toward
+which are shards of global communication. Shards are connected toward
 global communication by:
 * Lora bridges - Mesh LoRa node(s) accessible to the shard with access to
    more distant shards via LoRa
