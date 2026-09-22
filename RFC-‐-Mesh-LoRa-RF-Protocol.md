@@ -80,7 +80,7 @@ global communication by:
 * Lora bridges - Mesh LoRa node(s) accessible to the shard with access to
    more distant shards via LoRa
 * internet bridges - Mesh LoRa nodes that provide internet connectivity to
-   to distant shards via an internet gateway
+   distant shards via an internet gateway
 
 LoRa transmissions are a geographical RF broadcast. Not all nodes within a
 geographical range will receive local transmissions, as LoRa
