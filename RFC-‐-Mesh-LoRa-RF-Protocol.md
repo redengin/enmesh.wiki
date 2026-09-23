@@ -7,7 +7,7 @@ Current Mesh LoRa implementations are now struggling to provide transmit availab
 of nodes increases.
 
 Mesh LoRa provides value by
-* Ensuring participants can both send and receive mesh data.
+* Ensuring participants can both send and receive on the mesh
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
 # Status of This Memo
