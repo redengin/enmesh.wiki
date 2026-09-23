@@ -99,14 +99,12 @@ LoRa transmissions to propagate transmission toward bridge nodes.
   * spreading-factors are orthogonal on the RF spectrum  
       each spreading-factor is effectively a separate LoRa Channel
 
-TODO how does a broadcast based paradigm eventually synchronize....
- 
 Mesh LoRa follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm. Each Mesh LoRa node is essentially a participant of a
 [CDN](https://en.wikipedia.org/wiki/Content_delivery_network). By using the
 CDN pattern no routing protocols are required - increasing the anonymity of
 both senders and receivers. Anonymity under Mesh LoRa is further increased by
-LoRa being a regional broadcast channel - further obfuscating the participant.
+LoRa being a regional broadcast channel - obfuscating the location of participants.
 
 To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
 LoRa channels (seeking out LoRa channels that support their needs).
