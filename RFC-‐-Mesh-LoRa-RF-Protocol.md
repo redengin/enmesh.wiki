@@ -99,7 +99,7 @@ LoRa transmissions to propagate transmission toward bridge nodes.
   * spreading-factors are orthogonal on the RF spectrum  
       each spreading-factor is effectively a separate LoRa Channel
 
-Mesh LoRa nodes follows the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
+Mesh LoRa nodes follow the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm to propagate LoRa communications toward the mesh. As Mesh LoRa nodes
 store data they can support the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
 paradigm. As Mesh LoRa nodes prioritize storage toward supporting local LoRa peers,
@@ -110,14 +110,14 @@ local LoRa peers, unless the Mesh Node chooses to preserve specific content.
 By using the `Store and Forward` and `CDN` patterns over LoRa, both senders and receivers
 are anonymous per [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
 
+#### Mesh of Shards
 To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
 LoRa channels (seeking out LoRa channels that support their needs) - creating
 shards of a universal mesh.
 
 Mesh LoRa design coordinates the participants (shards) toward
-eventual synchronization - much like [USENET](https://en.wikipedia.org/wiki/Usenet).
+eventual universal synchronization - much like [USENET](https://en.wikipedia.org/wiki/Usenet).
 
-#### Mesh of Shards
 Mesh LoRa nodes will seek out shards (LoRa channels) that maximize
 the user's communication needs (timeliness, bandwidth, caching, etc.)
 toward mesh communication.
