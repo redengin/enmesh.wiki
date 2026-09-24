@@ -2,8 +2,8 @@ Mesh LoRa RF Protocol
 ==============================================================
 # Abstract
 The use of LoRa has expanded as [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) predicted.
-Mesh LoRa implementations allow users to communicate with others beyond the reach of their LoRa radio.
-Current Mesh LoRa implementations are now struggling to provide transmit availability as the density
+LoRa mesh implementations allow users to communicate with others beyond the reach of their LoRa radio.
+Current LoRa mesh implementations are now struggling to provide transmit availability as the density
 of LoRa nodes increases.
 
 Mesh LoRa provides value by
