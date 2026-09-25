@@ -122,11 +122,12 @@ Mesh LoRa nodes will seek out shards (LoRa channels) that maximize
 the user's communication needs (timeliness, bandwidth, caching, etc.)
 toward mesh communication.
 
-Node Types
-* local only - only able to communicate with nearby nodes
-* long-range - able to communicate with distant node(s)
+LoRa Node Types
+* local only - only able to communicate with nearby nodes via LoRa
+* long-range - able to communicate with distant node(s) via LoRa
    * LoRa nodes with greater range (aka repeaters)
-   * bridged - nodes with access to non-LoRa channels (e.g. internet)
+   * bridged - nodes which use non-LoRa channels (e.g. internet) to
+     proxy LoRa transmissions. 
 
 ##### Long-Range Node Design Guidance
 * Use multiple LoRa radios to provide timely synchronization of
