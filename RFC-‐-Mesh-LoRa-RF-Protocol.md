@@ -83,10 +83,10 @@ global communication via `bridges`:
    distant shards via an internet gateway
 
 LoRa transmissions are a geographical RF broadcast. Not all nodes within a
-geographical range will receive local transmissions, as LoRa
-transmissions require line-of-sight for reception. To increase the range
-of LoRa transmissions toward the mesh, Mesh LoRa nodes rebroadcast
-LoRa transmissions to propagate toward `bridges`.
+geographical range will receive local transmissions as LoRa
+transmissions require line-of-sight for reception. To propogate
+LoRa transmissions toward the mesh, Mesh LoRa nodes rebroadcast
+LoRa transmissions - increasing the access to `bridge nodes`.
 
 #### LoRa channel
 * frequency (F) - center frequency
