@@ -76,7 +76,7 @@ FidoNet provided global communication when communications were confined to dial-
 
 Mesh LoRa is a distributed mesh - providing communication for local participants,
 which are shards of global communication. Shards are connected toward
-global communication by:
+global communication via `bridges`:
 * Lora bridges - Mesh LoRa node(s) accessible to the shard with access to
    more distant shards via LoRa
 * internet bridges - Mesh LoRa nodes that provide internet connectivity to
@@ -86,7 +86,7 @@ LoRa transmissions are a geographical RF broadcast. Not all nodes within a
 geographical range will receive local transmissions, as LoRa
 transmissions require line-of-sight for reception. To increase the range
 of LoRa transmissions toward the mesh, Mesh LoRa nodes rebroadcast
-LoRa transmissions to propagate transmission toward bridge nodes.
+LoRa transmissions to propagate transmission toward `bridges`.
 
 #### LoRa channel
 * frequency (F) - center frequency
