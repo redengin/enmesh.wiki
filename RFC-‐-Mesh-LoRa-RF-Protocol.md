@@ -119,8 +119,7 @@ Mesh LoRa design coordinates the participants (shards) toward
 eventual universal synchronization - much like [USENET](https://en.wikipedia.org/wiki/Usenet).
 
 Mesh LoRa nodes will seek out shards (LoRa channels) that maximize
-the user's communication needs (timeliness, bandwidth, caching, etc.)
-toward mesh communication.
+the user's communication needs (timeliness, bandwidth, caching, etc.).
 
 LoRa Node Types
 * local only - only able to communicate with nearby nodes via LoRa
