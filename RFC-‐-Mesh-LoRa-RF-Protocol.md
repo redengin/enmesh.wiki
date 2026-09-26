@@ -176,10 +176,9 @@ will only see the "loudest" transmitter.
 LoRa nodes that use excessive `Tx Gain` reduce the transmit access
 to other participants in the vicinity.
 
-#### Mesh LoRa Contract
-`Reputation Systems` are guided by a contract that defines the norms for
-system participants. Mesh LoRa design seeks to maximize the number of 
-participants - even at the cost of increased latency and lower bandwidth.
+#### Mesh LoRa Contract - Beta Reputation
+Mesh LoRa's **objective** is to maximize the number of participants
+by ensuring ability to transmit and receive.
 
 ##### Contract
 * Use of a LoRa channel must allow all local participants to transmit
