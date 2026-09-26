@@ -166,12 +166,14 @@ their own methods to de-anonymize a participant.
 ### 3. Overview
 
 #### How do LoRa radios handle contention on a LoRa Channel?
+LoRa radios are very sensitive (capable of communication below the noise
+floor).
+
 LoRa radios seek out the "loudest" transmitter in the vicinity. When there
 are multiple nodes transmitting on a LoRa channel, the participant's node
 will only see the "loudest" transmitter.
 
-LoRa radios are very sensitive (capable of communication below the noise
-floor). LoRa nodes that use excessive `Tx Gain` reduce the transmit access
+LoRa nodes that use excessive `Tx Gain` reduce the transmit access
 to other participants in the vicinity.
 
 #### Mesh LoRa Contract
