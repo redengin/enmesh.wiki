@@ -55,9 +55,8 @@ RFC-XXXX
 ------------------------------------------------------------------------------
 ### 1. Terminology
 * [LoRa](https://en.wikipedia.org/wiki/LoRa) -
-    LoRa is a physical proprietary radio communication technique
-    based on spread spectrum modulation supporting half-duplex
-    communication at [0.3 ... 27] kbit/s.
+    LoRa is a proprietary RF radio broadcast mechanism
+    supporting half-duplex communication at [0.3 ... 27] kbit/s.
 * [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward) -
     Provides a delay tolerant network - communications propagate toward the end user(s).
 * [Content Distribution Network (CDN)](https://en.wikipedia.org/wiki/Content_delivery_network) -
