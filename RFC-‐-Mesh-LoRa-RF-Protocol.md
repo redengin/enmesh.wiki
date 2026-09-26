@@ -100,11 +100,13 @@ LoRa transmissions - increasing the access toward `bridge nodes`.
 
 Mesh LoRa nodes follow the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm to propagate LoRa communications toward the mesh. As Mesh LoRa nodes
-store data they can support the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
-paradigm. As Mesh LoRa nodes prioritize storage toward supporting local LoRa peers,
-the CDN provided by Mesh LoRa is timely but lossy - i.e. if no peer needs the content,
+store data, they can support the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+paradigm. Upon storage constraints, Mesh LoRa nodes prioritize storage toward supporting
+local peers.
+
+The CDN provided by Mesh LoRa is timely but lossy - i.e. if no local peer needs the content,
 the Mesh LoRa node will re-use that storage space toward supporting more immediate needs of
-local LoRa peers, unless the Mesh Node chooses to preserve specific content.
+local peers.
 
 By using the `Store and Forward` and `CDN` patterns over LoRa, both senders and receivers
 are anonymous per [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
