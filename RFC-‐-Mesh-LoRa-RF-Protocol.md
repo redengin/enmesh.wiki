@@ -117,17 +117,16 @@ LoRa channels (seeking out LoRa channels that support their needs) - creating
 shards of a universal mesh.
 
 Mesh LoRa design coordinates the participants (shards) toward
-eventual universal synchronization - much like [USENET](https://en.wikipedia.org/wiki/Usenet).
-
-Mesh LoRa nodes will seek out shards (LoRa channels) that maximize
-the user's communication needs (timeliness, bandwidth, caching, etc.).
+eventual universal synchronization - by each Mesh LoRa participant node
+seeking out shards (LoRa channels) that maximize the peer's communication
+needs (timeliness, bandwidth, caching, etc.).
 
 LoRa Node Types
 * local only - only able to communicate with nearby nodes via LoRa
 * long-range - able to communicate with distant node(s) via LoRa
-   * LoRa nodes with greater range (aka repeaters)
-   * bridged - nodes which use non-LoRa channels (e.g. internet) to
-     proxy LoRa transmissions. 
+   * LoRa nodes with greater range via LoRa (aka repeaters)
+   * bridged - nodes that proxy LoRa communications over other channels
+      (e.g. internet gateways)
 
 ##### Long-Range Node Design Guidance
 * Use multiple LoRa radios to provide timely synchronization of
@@ -137,31 +136,32 @@ LoRa Node Types
       and decreasing the timeliness of the `shard`.
 * Maximize storage
   * minimize the need for data retransmissions by storing the data
-    locally to progress data transfer.
+    locally, eliminating the need of participants to re-transmit into the
+    mesh.
 
 ### Mesh LoRa Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. This makes
 Mesh LoRa robust to malicious actors that overly transmit on a LoRa channel
 denying transmit access to other participants.
 
-A Beta-Reputation algorithm is used by each participant to prioritize usage of a
-`shard` toward the communication needs.
+A Beta-Reputation algorithm is used by each participant to prioritize usage of
+LoRa channels toward the `shard` communication needs.
 
-Mesh LoRa participants constantly seek/create `shards` per their
-communication needs
+Mesh LoRa nodes constantly seek/create `shards` per the communication
+needs of their peers:
 * timeliness - minimize the time to destination
 * bandwidth - maximize bandwidth for large transfers
 * storage - maximize the duration that content will be preserved
      inside the mesh
 
 ##### [Mesopredators](https://en.wikipedia.org/wiki/Mesopredator_release_hypothesis)
-Most participants of Mesh LoRa don't want to be concerned about the
+Most participants of a mesh don't want to be concerned about the
 `bad actors`. For user-maintained-networks, there only needs to
 be a small crowd of concerned participants that will actively hunt
 `bad actors` - de-anonymizing them to motivate observation of the norms.
 
 As Mesh LoRa protocols focus on anonymity, hunting efforts must create
-their own methods to de-anonymize a LoRa participant.
+their own methods to de-anonymize a participant.
 
 ### 3. Overview
 
