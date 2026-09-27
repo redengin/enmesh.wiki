@@ -108,12 +108,9 @@ The CDN provided by Mesh LoRa is timely but lossy - i.e. if no local peer needs 
 the Mesh LoRa node will re-use that storage space toward supporting more immediate needs of
 local peers.
 
-By using the `Store and Forward` and `CDN` patterns over LoRa, both senders and receivers
-are anonymous per [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity).
-
 #### Mesh of Shards
 To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
-LoRa channels (seeking out LoRa channels that support their needs) - creating
+LoRa channels (seeking out LoRa channels that support their needs) - operating as
 shards of a universal mesh.
 
 Mesh LoRa design coordinates the participants (shards) toward
