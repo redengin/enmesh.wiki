@@ -89,11 +89,9 @@ LoRa transmissions toward the mesh, Mesh LoRa nodes rebroadcast
 LoRa transmissions - increasing the access toward `bridge nodes`.
 
 #### LoRa channel
-* frequency (F) - center frequency
-  * where to look for LoRa communications (chirps) in the local area
-    * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
-    * EU868 Partitioning: The 1 MHz total band is segmented into 8 orthogonal channels of 125 kHz each.  
-* band width (BW) - width of the RF band
+* frequency (F) and band width (BW) - center frequency, and bandwidth
+  * [US915 Partitioning](https://www.thethingsnetwork.org/docs/lorawan/regional-parameters/us915/): 64 channels of 125 kHz bandwidth, and 8 channels of 500 kHz
+  * [EU868 Partitioning](https://www.thethingsnetwork.org/docs/lorawan/regional-parameters/eu868/): 8 orthogonal channels of 125 kHz bandwidth.  
 * spreading-factor (SF) - (aka chirp rate)
   * Chirp protocol allows LoRa participants to communicate below the
     noise floor of the RF spectrum of the environment
