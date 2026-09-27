@@ -80,6 +80,7 @@ global communication via `bridges`:
    more distant shards via LoRa
 * internet bridges - Mesh LoRa nodes that provide internet connectivity to
    distant shards via an internet gateway
+* (or any other communication channel that supports a bridge)
 
 LoRa transmissions are a geographical RF broadcast. Not all nodes within a
 geographical range will receive local transmissions as LoRa
@@ -89,8 +90,9 @@ LoRa transmissions - increasing the access toward `bridge nodes`.
 
 #### LoRa channel
 * frequency (F) - center frequency
-  * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
-  * EU868 Partitioning: The 1 MHz total band is segmented into 8 orthogonal channels of 125 kHz each.  
+  * where to look for LoRa communications (chirps) in the local area
+    * US915 Partitioning: The 902–928 MHz spectrum is partitioned into 64 uplink channels of 125 kHz each and 8 uplink channels of 500 kHz
+    * EU868 Partitioning: The 1 MHz total band is segmented into 8 orthogonal channels of 125 kHz each.  
 * band width (BW) - width of the RF band
 * spreading-factor (SF) - (aka chirp rate)
   * Chirp protocol allows LoRa participants to communicate below the
