@@ -134,7 +134,8 @@ LoRa Node Types
 * Maximize storage
   * minimize the need for data retransmissions by storing the data
     locally, eliminating the need of participants to re-transmit into the
-    mesh.
+    mesh. By providing longer-term storage, the CDN contents are more
+    likely to be available to participants.
 
 ### Mesh LoRa Robustness
 Under Mesh LoRa, there are **no defined LoRa channels**. This makes
