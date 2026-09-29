@@ -178,7 +178,7 @@ to other participants in the vicinity.
 Mesh LoRa's **objective** is to maximize the number of participants
 by ensuring ability to transmit and receive.
 
-##### Contract
+##### Contract - Used by Beta Reputation algorithm
 * Use of a LoRa channel must allow all local participants to transmit
   * When a node observes contention for transmit, the node must delay
       it's own transmissions to allow access to others
@@ -190,16 +190,26 @@ by ensuring ability to transmit and receive.
           priority.
 
 ### 4. Architecture
-Per the [OSI model](https://en.wikipedia.org/wiki/OSI_model) the `media layer`
-can be decoupled from the `host layer`. This decoupling allows implementations
-(e.g. Meshtastic, MeshCore, Reticulum) to focus on functionality provided at
-the `host layer`.
+Current LoRa mesh implementations (e.g. Meshtastic, MeshCore, Reticulum) provide
+great functionality to users but aren't robust to LoRa denial of service
+attacks. Mesh LoRa provides a **distributed networking layer** below these
+LoRa mesh implementations while still supporting the protocols.
+Mesh LoRa is agnostic to the higher level protocols of the mesh implementation,
+while increasing access and anonymity of mesh participants.
 
-This design provides an evolving `media layer` protocol toward:
-* maximizing transmit access - ability of a user to send information into the mesh
-* maximizing anonymity - transmissions **should** not expose the user's location
+Current LoRa mesh implementations unnecessarily followed the internet routing
+paradigm. As a broadcast based paradigm, LoRa better matches a distributed
+networking paradigm. Where the routing paradigm requires complex analysis of
+routes, distributed networks simply forward data toward possible recipients.
+Mesh LoRa corrects the evolution of LoRa mesh implementations
+* no amount of routing protocols will address the denial-of-service of a 
+     single LoRa channel
+  * increased routing complexity will only increase islanding (shards stuck in isolated route endpoints)
+
+
 
 #### Store-and-Forward Paradigm
+
 Every node maintains a cache of Mesh LoRa packets labeled by the destination
 * upon storage constraints, the node should prioritize storage of packets
     relevant to their participants
