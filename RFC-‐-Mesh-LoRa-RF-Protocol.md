@@ -104,9 +104,9 @@ store data, they can support the [CDN](https://en.wikipedia.org/wiki/Content_del
 paradigm. Upon storage constraints, Mesh LoRa nodes prioritize storage toward supporting
 local peers.
 
-The CDN provided by Mesh LoRa is timely but lossy - i.e. if no local peer needs the content,
-the Mesh LoRa node will re-use that storage space toward supporting more immediate needs of
-local peers.
+The CDN provided by Mesh LoRa is timely **but lossy** - i.e. if no local peer needs
+the content, the Mesh LoRa node will re-use that storage space toward more immediate
+needs of local peers.
 
 #### Mesh of Shards
 To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
