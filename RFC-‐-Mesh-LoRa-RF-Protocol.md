@@ -198,18 +198,15 @@ Mesh LoRa is agnostic to the higher level protocols of the mesh implementation,
 while increasing access and anonymity of mesh participants.
 
 Current LoRa mesh implementations unnecessarily followed the internet routing
-paradigm. As a broadcast based paradigm, LoRa better matches a distributed
-networking paradigm. Where the routing paradigm requires complex analysis of
-routes, distributed networks simply forward data toward possible recipients.
-Mesh LoRa corrects the evolution of LoRa mesh implementations
-* no amount of routing protocols will address the denial-of-service of a 
-     single LoRa channel
-  * increased routing complexity will only increase islanding (shards stuck in isolated route endpoints)
-
-
+paradigm. As LoRa is broadcast based, LoRa better matches a distributed
+networking paradigm - leveraging the `Store and Forward` pattern over
+broadcast based channels. Mesh LoRa transmissions bubble up across the mesh
+toward reaching more distant participants. Where routing protocols
+expose the end-points of the sender and receiver, Mesh LoRa forwards
+`content` across the mesh - there are no sources or destinations, just
+distributed `content` (providing anonymity of usage).
 
 #### Store-and-Forward Paradigm
-
 Every node maintains a cache of Mesh LoRa packets labeled by the destination
 * upon storage constraints, the node should prioritize storage of packets
     relevant to their participants
