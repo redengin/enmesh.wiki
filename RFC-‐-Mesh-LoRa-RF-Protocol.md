@@ -197,8 +197,7 @@ LoRa mesh implementations while still supporting the protocols.
 Mesh LoRa is agnostic to the higher level protocols of the mesh implementation,
 while increasing access and anonymity of mesh participants.
 
-Current LoRa mesh implementations unnecessarily followed the internet routing
-paradigm. As LoRa is broadcast based, LoRa better matches a distributed
+As LoRa is broadcast based, LoRa better matches a distributed
 networking paradigm - leveraging the `Store and Forward` pattern over
 broadcast based channels. Mesh LoRa transmissions bubble up across the mesh
 toward reaching more distant participants. Where routing protocols
