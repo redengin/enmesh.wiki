@@ -167,27 +167,34 @@ their own methods to de-anonymize a participant.
 LoRa radios are very sensitive (capable of communication below the noise
 floor).
 
-LoRa radios seek out the "loudest" transmitter in the vicinity. When there
-are multiple nodes transmitting on a LoRa channel, the participant's node
-will only see the "loudest" transmitter.
+LoRa radios seek out the "loudest" transmissions in the vicinity. When there
+are multiple radios transmitting on a LoRa channel in the vicinity, the
+participant's node will only observe the "loudest" transmissions.
 
-LoRa nodes that use excessive `Tx Gain` reduce the transmit access
-to other participants in the vicinity.
-
-#### Mesh LoRa Contract - Beta Reputation
+#### Mesh LoRa Contracts (Beta Reputation)
 Mesh LoRa's **objective** is to maximize the number of participants
-by ensuring ability to transmit and receive.
+by ensuring ability to transmit. As a broadcast based protocol
+participants will always be able to receive.
 
-##### Contract - Used by Beta Reputation algorithm
+The Beta Reputation System allows each participant to judge the
+use of LoRa channel(s) toward it's mesh communication needs.
+
+##### LoRa Channel Contract
 * Use of a LoRa channel must allow all local participants to transmit
   * When a node observes contention for transmit, the node must delay
       it's own transmissions to allow access to others
-* Each node in Mesh LoRa provides store-and-forward functionality -
-    supporting autonomous eventual synchronization
+
+##### Mesh LoRa node Contract
+* Each node in Mesh LoRa provides store-and-forward functionality
   * As storage is limited, nodes are free to drop packets 
      per their discretion
-     * to maximize service, packets for `local users` have storage
-          priority.
+* Stored content can be queried by participants - coalescing
+     the participant to the shard when the participant misses the original broadcast.
+  * Content queries are lowest priority as Mesh LoRa prioritizes
+     the LoRa channel usage toward upstream synchronization of the mesh.
+
+
+ 
 
 ### 4. Architecture
 Current LoRa mesh implementations (e.g. Meshtastic, MeshCore, Reticulum) provide
