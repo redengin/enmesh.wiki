@@ -222,8 +222,10 @@ it only rebroadcasts (aka forwards) the transmission if it's cache doesn't
 contain the transmission - minimizing the usage of LoRa channels.
 
 Shard participants that missed the original transmissions, can query the
-shard per `content identifier` - eliciting the re-broadcast of missed
-transmissions. 
+shard per `content identifier` - eliciting a re-broadcast of content.
+Query based re-broadcasts are lower priority, as the primary use
+of LoRa channels is to provide timely forwarding of new transmissions.
+
    
 
 Security Considerations
