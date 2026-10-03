@@ -7,7 +7,7 @@ Current LoRa mesh implementations are now struggling to provide transmit availab
 of LoRa nodes increases.
 
 Mesh LoRa provides value by
-* Ensuring participants can both send and receive toward a universal mesh
+* Ensuring participants can both send and receive toward the mesh
 * Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
 
 # Status of This Memo
@@ -111,10 +111,10 @@ needs of local peers.
 #### Mesh of Shards
 To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
 LoRa channels (seeking out LoRa channels that support their needs) - operating as
-shards of a universal mesh.
+shards of a mesh.
 
 Mesh LoRa design coordinates the participants (shards) toward
-eventual universal synchronization - by each Mesh LoRa participant node
+eventual synchronization - by each Mesh LoRa participant node
 seeking out shards (LoRa channels) that maximize the peer's communication
 needs (timeliness, bandwidth, caching, etc.).
 
