@@ -226,6 +226,20 @@ shard per `content identifier` - eliciting a re-broadcast of content.
 Query based re-broadcasts are lower priority, as the primary use
 of LoRa channels is to provide timely forwarding of new transmissions.
 
+#### Robustness by using multiple LoRa Channels
+Nodes without multiple LoRa radios will have to time-divide servicing
+LoRa channels. Under time-division servicing, it's likely that
+the node will miss LoRa transmissions on the other LoRa channels.
+
+The `Store-and-Forward` query functionality allows participants
+to recover missed transmissions. As the query elicits a LoRa
+rebroadcast of transmissions, all shard participants on the
+LoRa channel are also updated - i.e. each query not only
+satisfies the query creator, but also satisfies other nodes
+on the LoRa channel (eliminating their need to query).
+
+
+
    
 
 Security Considerations
