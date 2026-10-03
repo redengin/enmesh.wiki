@@ -213,9 +213,17 @@ expose the end-points of the sender and receiver, Mesh LoRa forwards
 distributed `content` (providing anonymity of usage).
 
 #### Store-and-Forward Paradigm
-Every node maintains a cache of Mesh LoRa packets labeled by the `content id`
-* upon storage constraints, the node should prioritize storage of packets
-    relevant to their participants
+Every Mesh LoRa node maintains a cache of Mesh LoRa packets labeled by a
+`content identifier`. To support universal mesh coordination,
+`content identifiers` should be globally unique.
+
+When a Mesh LoRa node observes transmissions for a `content identifier`
+it only rebroadcasts (aka forwards) the transmission if it's cache doesn't
+contain the transmission - minimizing the usage of LoRa channels.
+
+Shard participants that missed the original transmissions, can query the
+shard per `content identifier` - eliciting the re-broadcast of missed
+transmissions. 
    
 
 Security Considerations
