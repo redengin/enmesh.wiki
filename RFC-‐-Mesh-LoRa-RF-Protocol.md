@@ -236,7 +236,7 @@ to recover missed transmissions. As the query elicits a LoRa
 rebroadcast of transmissions, all shard participants on the
 LoRa channel are also updated - i.e. each query not only
 satisfies the query creator, but also satisfies other nodes
-on the LoRa channel (eliminating their need to query).
+on the LoRa channel (reducing their need to query).
 
 
 
