@@ -73,7 +73,11 @@ Mesh LoRa follows in the footsteps of [FidoNet](https://en.wikipedia.org/wiki/Fi
 FidoNet provided global communication when communications were confined to dial-up
 [modem](https://en.wikipedia.org/wiki/Modem).
 
-Mesh LoRa is a distributed mesh - providing communication for local participants,
+Mesh LoRa is a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network).
+
+
+
+mesh - providing communication for local participants,
 which are shards of global communication. Shards are connected toward
 global communication via `bridges`:
 * LoRa bridges - Mesh LoRa node(s) accessible to the shard with access to
@@ -98,22 +102,19 @@ LoRa transmissions - increasing the access toward `bridge nodes`.
   * spreading-factors are orthogonal on the RF spectrum  
       each spreading-factor is effectively a separate LoRa Channel
 
+#### Mesh of Shards
 Mesh LoRa nodes follow the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm to propagate LoRa communications toward the mesh. As Mesh LoRa nodes
-store data, they can support the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
-paradigm. Upon storage constraints, Mesh LoRa nodes prioritize storage toward supporting
-local peers.
+store data, they are a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network).
 
-The CDN provided by Mesh LoRa is **timely but lossy** - i.e. if no local peer needs
-the content, the Mesh LoRa node will re-use that storage space toward more immediate
-needs of local peers.
+Each LoRa channel used by Mesh LoRa nodes creates a shard of communication.
+To coordinate shards toward the mesh, content  
 
-#### Mesh of Shards
-To ensure full-duplex access to the mesh, Mesh LoRa participants use multiple
-LoRa channels (seeking out LoRa channels that support their needs) - operating as
-shards of a mesh.
+Mesh LoRa participants use multiple LoRa channels
+(seeking out LoRa channels that support needs of both the participant)
 
-Mesh LoRa design coordinates the participants (shards) toward
+
+Mesh LoRa design coordinates the participants toward
 eventual synchronization - by each Mesh LoRa participant node
 seeking out shards (LoRa channels) that maximize the peer's communication
 needs (timeliness, bandwidth, caching, etc.).
@@ -177,7 +178,7 @@ by ensuring ability to transmit. As a broadcast based protocol
 participants will always be able to receive.
 
 The Beta Reputation System allows each participant to judge the
-use of LoRa channel(s) toward it's mesh communication needs.
+use of LoRa channel(s) toward the shard's mesh communication needs.
 
 ##### LoRa Channel Contract
 * Use of a LoRa channel must allow all local participants to transmit
