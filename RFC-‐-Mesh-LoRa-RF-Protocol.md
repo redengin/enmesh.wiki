@@ -73,13 +73,10 @@ Mesh LoRa follows in the footsteps of [FidoNet](https://en.wikipedia.org/wiki/Fi
 FidoNet provided global communication when communications were confined to dial-up
 [modem](https://en.wikipedia.org/wiki/Modem).
 
-Mesh LoRa is a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network).
+Mesh LoRa is a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+using the Store-and-Forward paradigm. Mesh LoRa participants observe LoRa broadcasts and
+bucket them per content.
 
-
-
-mesh - providing communication for local participants,
-which are shards of global communication. Shards are connected toward
-global communication via `bridges`:
 * LoRa bridges - Mesh LoRa node(s) accessible to the shard with access to
    more distant shards via LoRa
 * internet bridges - Mesh LoRa nodes that provide internet connectivity to
