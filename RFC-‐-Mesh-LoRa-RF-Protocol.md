@@ -102,10 +102,13 @@ LoRa transmissions - increasing the access toward `bridge nodes`.
 #### Mesh of Shards
 Mesh LoRa nodes follow the [Store and Forward](https://en.wikipedia.org/wiki/Store_and_forward)
 paradigm to propagate LoRa communications toward the mesh. As Mesh LoRa nodes
-store data, they are a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network).
+store data, they are a distributed [CDN](https://en.wikipedia.org/wiki/)
 
-Each LoRa channel used by Mesh LoRa nodes creates a shard of communication.
-To coordinate shards toward the mesh, content  
+As not all Mesh LoRa nodes will be able to access a universal mesh CDN,
+these nodes provide local CDN content(a shard). 
+
+
+The Mesh LoRa CDN paradigm maximizes access to Mesh LoRa peer's content.
 
 Mesh LoRa participants use multiple LoRa channels
 (seeking out LoRa channels that support needs of both the participant)
