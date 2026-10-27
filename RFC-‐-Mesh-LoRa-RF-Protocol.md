@@ -7,8 +7,8 @@ Current LoRa mesh implementations are now struggling to provide transmit availab
 of LoRa nodes increases.
 
 Mesh LoRa provides value by
-* Ensuring participants can both send and receive toward the mesh
-* Providing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
+* Emphasizing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
+* Providing local content directly - avoiding the internet platform algorithms
 
 # Status of This Memo
 This is an internet Standards Track document.
@@ -104,20 +104,8 @@ Mesh LoRa nodes follow the [Store and Forward](https://en.wikipedia.org/wiki/Sto
 paradigm to propagate LoRa communications toward the mesh. As Mesh LoRa nodes
 store data, they are a distributed [CDN](https://en.wikipedia.org/wiki/)
 
-As not all Mesh LoRa nodes will be able to access a universal mesh CDN,
-these nodes provide local CDN content(a shard). 
-
-
-The Mesh LoRa CDN paradigm maximizes access to Mesh LoRa peer's content.
-
-Mesh LoRa participants use multiple LoRa channels
-(seeking out LoRa channels that support needs of both the participant)
-
-
-Mesh LoRa design coordinates the participants toward
-eventual synchronization - by each Mesh LoRa participant node
-seeking out shards (LoRa channels) that maximize the peer's communication
-needs (timeliness, bandwidth, caching, etc.).
+Not all Mesh LoRa nodes will be able to access a universal mesh,
+these nodes provide local CDN content (a shard).
 
 LoRa Node Types
 * local only - only able to communicate with nearby nodes via LoRa
