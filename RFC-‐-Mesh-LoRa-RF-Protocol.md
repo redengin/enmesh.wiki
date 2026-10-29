@@ -70,7 +70,7 @@ RFC-XXXX
 
 ### 2. Introduction
 Mesh LoRa leverages the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
-pattern. Mesh LoRa participants are able to query the CDN for updates to `content`
+pattern. Mesh LoRa participants are able to query for updates to `content`
 and push updates to `content`.
 <!--
 Mesh LoRa is a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network).
