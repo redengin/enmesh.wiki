@@ -69,19 +69,14 @@ RFC-XXXX
     observe performance of peers. 
 
 ### 2. Introduction
-Mesh LoRa follows in the footsteps of [FidoNet](https://en.wikipedia.org/wiki/FidoNet).
-FidoNet provided global communication when communications were confined to dial-up
-[modem](https://en.wikipedia.org/wiki/Modem).
-
-Mesh LoRa is a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+Mesh LoRa leverages the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
+pattern. Mesh LoRa participants are able to query the CDN for updates to 'content',
+and push updates to 'content'.
+<!--
+Mesh LoRa is a distributed [CDN](https://en.wikipedia.org/wiki/Content_delivery_network).
+LoRa broadcasts are 
 using the Store-and-Forward paradigm. Mesh LoRa participants observe LoRa broadcasts and
 bucket them per content.
-
-* LoRa bridges - Mesh LoRa node(s) accessible to the shard with access to
-   more distant shards via LoRa
-* internet bridges - Mesh LoRa nodes that provide internet connectivity to
-   distant shards via an internet gateway
-* (or any other communication channel that supports a bridge)
 
 LoRa transmissions are a geographical RF broadcast. Not all nodes within a
 geographical range will receive local transmissions as LoRa
@@ -89,6 +84,13 @@ transmissions need line-of-sight for reception. To propagate
 LoRa transmissions toward the mesh, Mesh LoRa nodes rebroadcast
 LoRa transmissions - increasing the access toward `bridge nodes`.
 
+
+* LoRa bridges - Mesh LoRa node(s) accessible to the shard with access to
+   more distant shards via LoRa
+* internet bridges - Mesh LoRa nodes that provide internet connectivity to
+   distant shards via an internet gateway
+* (or any other communication channel that supports a bridge)
+-->
 #### LoRa channel
 * frequency (F) and band width (BW) - center frequency, and bandwidth
   * [US915 Partitioning](https://www.thethingsnetwork.org/docs/lorawan/regional-parameters/us915/): 64 channels of 125 kHz bandwidth, and 8 channels of 500 kHz
