@@ -74,19 +74,19 @@ new RFCs will be created [references](#references).
   
 ### 4.1. LoRa communication properties that reduce `Anonymity Strength`
 Mesh LoRa implementations **should** only publish this information as necessary to support the network -
-  but **must** never expose users.
+  but **must** never expose users
 #### Examples of communications properties that *should* never be published
 * signal-strength - allows observers to concentrate upon a smaller
-   geographical area, decreasing the effort/cost of locating the sender.
+   geographical area, decreasing the effort/cost of locating the sender
 * path (hops across Mesh LoRa) - allows observers to concentrate upon a smaller geographical area,
-    decreasing the effort/cost of locating the sender. 
+    decreasing the effort/cost of locating the sender
 
 ### 4.2. Secrets Privacy
 To mitigate against man-in-the-middle attacks due to exposure of private keys, Mesh Lora designs **must**
 never unnecessarily expose private keys. Only the sender and receiver should have the private keys.
-  * Mesh LoRa implementations **should** never send private keys to an intermediate device
+  * Mesh LoRa implementations **should** never store private keys on an intermediate device
     * malicious actors could recover these private keys from the intermediate device either by
-        physical access or software exploit.
+        physical access or software exploit
 
 ### 4.3. Anonymizing Public Communications
 The growth of Mesh LoRa is largely due to the ability to openly communicate with others.
