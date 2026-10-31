@@ -75,6 +75,7 @@ new RFCs will be created [references](#references).
 ### 4.1. LoRa communication properties that reduce `Anonymity Strength`
 Mesh LoRa implementations **should** only publish this information as necessary to support the network -
   but **must** never expose users.
+#### Examples of communications properties that *should* never be published
 * signal-strength - allows observers to concentrate upon a smaller
    geographical area, decreasing the effort/cost of locating the sender.
 * path (hops across Mesh LoRa) - allows observers to concentrate upon a smaller geographical area,
