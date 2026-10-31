@@ -80,9 +80,6 @@ Mesh LoRa implementations **should** only publish this information as necessary 
    geographical area, decreasing the effort/cost of locating the sender.
 * path (hops across Mesh LoRa) - allows observers to concentrate upon a smaller geographical area,
     decreasing the effort/cost of locating the sender. 
-* timestamps - allows observers to deduce senders by identifying patterns of when the sender uses Mesh LoRa.
-  * while patterns of usage by a sender will always be observable at the Mesh LoRa protocol level, providing
-      public timestamps reduces the effort/cost to deduce the sender.
 
 ### 4.2. Secrets Privacy
 To mitigate against man-in-the-middle attacks due to exposure of private keys, Mesh Lora designs **must**
