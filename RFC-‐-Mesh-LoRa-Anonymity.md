@@ -12,7 +12,7 @@ the anonymity provided by use of other communication channels
 As LoRa is an RF protocol. Identifying the location of the transmission
 **should** require RF triangulation - This document provides guidance on
 ensuring that Mesh LoRa communications don't allow communications to be
-traced back to the transmission location via the routing protocols.
+traced back to the transmission location via Mesh LoRa protocols.
 
 Users can enhance anonymity by [tunneling](https://www.sciencedirect.com/science/article/abs/pii/S0167404824005303).
 Tunneling only increases anonymity if there is lots of traffic on the tunnel endpoints - for example, if you are the
