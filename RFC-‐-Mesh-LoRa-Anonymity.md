@@ -25,7 +25,7 @@ increased anonymity of Mesh LoRa anonymity. This allows anonymous protocols
 via an anonymous Mesh LoRa - increasing the timeliness of acquiring anonymous routes by
 eliminating the need to anonymize the exchange.  
 
-Mesh LoRa requires repeating LoRa transmissions which enhances the anonymity of the communication
+Mesh LoRa requires uses broadcast LoRa transmissions which enhance the anonymity of the communication
 as the repeated transmissions **should** obfuscate the original location. This guidance identifies
 specific LoRa transmission data that if openly published on a Mesh LoRa would threaten anonymity.
 
