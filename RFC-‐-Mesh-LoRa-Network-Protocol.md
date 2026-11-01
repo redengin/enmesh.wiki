@@ -47,7 +47,7 @@ Current LoRa mesh protocols have driven exponential growth of LoRa usage and
 providing a providing a high `Anonymity Strength` LoRa broadcast layer
 based on the CDN paradigm. 
 
-## Issues with current designs
+## 1.1. Issues with current designs
 * [Meshtastic](https://meshtastic.org/) - Off-Grid Communication for Everyone
 * [MeshCore](https://meshcore.io/) - Off-Grid, Open-Source Encrypted Messaging
 
