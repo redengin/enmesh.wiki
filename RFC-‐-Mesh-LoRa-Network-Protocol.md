@@ -1,11 +1,13 @@
 <!-- name of this document -->
-[RFC NAME]
+[Mesh LoRa Network Protocol]
 ==================================================================
 # Abstract
-<!-- what need is addressed? -->
+This document describes a generic network layer for LoRa for meshes
+that emphasizes anonymity and privacy - while supporting current
+LoRa mesh implementations.
 
 # Status of This Memo
-<!-- is this informational or a proposal? -->
+This is an internet Standards Track document.
 
 <!-- INFORMATIONAL
 This document is not an Internet Standards Track specification; it is
