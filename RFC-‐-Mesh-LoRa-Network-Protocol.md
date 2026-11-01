@@ -73,7 +73,13 @@ to provide mesh connectivity.
 <!-- what terminology are you introducing -->
 
 ## 3. Overview
-<!-- how does one understand this design at a high-level -->
+Mesh LoRa follows the CDN pattern. Users push content into a
+CDN bucket and also query for content of a CDN bucket. Each
+Mesh LoRa node maintains portions of the content.
+
+CDN buckets have a universally unique identifier to support
+universal mesh synchronization across any communication channel.
+
 
 ## 4. Architecture
 <!-- guidance toward designers/implementers -->
