@@ -8,7 +8,7 @@ providing distributed localized storage of content, while still
 supporting timely communication.
 
 # Status of This Memo
-This is an internet Standards Track Draft (curated locally)
+This is an internet Standards Draft (curated locally).
 <!--
 This is an internet Standards Track document.
 
@@ -54,8 +54,8 @@ based on the CDN paradigm.
 ### Low `Anonymity Strength`
 Current mesh LoRa protocols unnecessarily expose the location of the sender and
 receiver in support of a routing paradigm.
-* The use of `hop-count` by current protocols allow an observer to trace the
-hops toward geo-locating the sender and receiver.
+* The use of `hop-count` allows an observer to trace the hops toward geo-locating
+the sender and receiver.
 
 ### Only focused on real-time communication
 Real-time communication doesn't require following a routing pattern.
