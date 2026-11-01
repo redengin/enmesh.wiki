@@ -90,10 +90,7 @@ never unnecessarily expose private keys. Only the sender and receiver should hav
 
 ### 4.3. Deniable Communications
 To augment anonymity [deniable authentication](https://en.wikipedia.org/wiki/Deniable_authentication)
-*should* be used to greater obfuscate the sender.
-
-The growth of Mesh LoRa is largely due to the ability to openly communicate with others.
-`Anonymity Strength` of public communications can be enhanced by protocols that provide
+*should* be used to further increase `Anonymity Strength`.
 
 # Security Considerations
 Raising the effort/cost of de-anonymizing Mesh LoRa participants enhances security by leveraging
