@@ -3,8 +3,9 @@
 ==================================================================
 # Abstract
 This document describes a generic network layer for LoRa for meshes
-that emphasizes anonymity and privacy - while supporting current
-LoRa mesh implementations.
+that emphasizes anonymity and privacy. Rather than a routed network,
+this design envisions the LoRa meshes as 
+[CDNs](https://en.wikipedia.org/wiki/Content_delivery_network).
 
 # Status of This Memo
 This is an internet Standards Track document.
