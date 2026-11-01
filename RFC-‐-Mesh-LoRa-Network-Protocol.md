@@ -57,11 +57,17 @@ receiver in support of a routing paradigm.
 * The use of `hop-count` allows an observer to trace the hops toward geo-locating
 the sender and receiver.
 
-### Only focused on real-time communication
+### Focus on real-time communication via a routing pattern
 Real-time communication doesn't require following a routing pattern.
 LoRa nodes have ample storage to support the CDN pattern - 
 providing equivalent timeliness and the ability for users
 to query for missed communications.
+
+### Lack of design for universal mesh connectivity
+Current mesh LoRa protocols evolved toward providing access to
+real-time communication for LoRa users - ignoring the ability
+of LoRa nodes to coordinate via alternative channels (i.e. internet)
+to provide mesh connectivity.
 
 ## 2. Terminology
 <!-- what terminology are you introducing -->
