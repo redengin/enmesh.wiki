@@ -80,9 +80,13 @@ Mesh LoRa node maintains portions of the content.
 CDN buckets have a universally unique identifier to support
 universal mesh synchronization across any communication channel.
 
-
 ## 4. Architecture
-<!-- guidance toward designers/implementers -->
+
+
+### 4.1. Header
+
+### 4.2. Content
+
 
 # Security Considerations
 <!-- describe the security impact to users -->
