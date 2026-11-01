@@ -37,9 +37,21 @@ Copyright (c) 2021 IETF Trust and the persons identified as the document authors
 This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents (https://trustee.ietf.org/license-info) in effect on the date of publication of this document. Please review these documents carefully, as they describe your rights and restrictions with respect to this document. Code Components extracted from this document must include Simplified BSD License text as described in Section 4.e of the Trust Legal Provisions and are provided without warranty as described in the Simplified BSD License.
 
 # Motivation
-<!-- why is this new concept needed? -->
+The use of LoRa has expanded as [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) predicted.
+LoRa mesh implementations allow users to communicate with others beyond the reach of their LoRa radio
+generating exponential growth as communities create meshes.
+
+Current LoRa mesh implementations focus on a routing paradigm (i.e. hops) which diminish the
+anonymity of the sender. Mesh LoRa leverages the
+[CDN](https://en.wikipedia.org/wiki/Content_delivery_network) paradigm to support
+[RFC - Mesh LoRa Anonymity] - maximizing the `anonymity strength` for all users.
+
+As a CDN, Mesh LoRa users participate in a distributed storage network - providing
+Mesh LoRa communities access to persistent content as well as timely streaming
+content.
+
 ## Issues with current designs
-<!-- why aren't current designs able to meet the need? -->
+
 
 # [RFC-NAME]
 <!-- describe the design -->
