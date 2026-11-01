@@ -1,4 +1,3 @@
-<!-- name of this document -->
 [Mesh LoRa Network Protocol]
 ==================================================================
 # Abstract
@@ -50,21 +49,25 @@ As a CDN, Mesh LoRa users participate in a distributed storage network - providi
 Mesh LoRa communities access to persistent content as well as timely streaming
 content.
 
+Current LoRa mesh protocols have driven exponential growth of LoRa usage and
+*must* be sustained. The following decouples the higher-layer protocols by
+providing a providing a high `Anonymity Strength` LoRa broadcast layer
+based on the CDN paradigm. 
+
 ## Issues with current designs
+* [Meshtastic](https://meshtastic.org/) - Off-Grid Communication for Everyone
+* [MeshCore](https://meshcore.io/) - Off-Grid, Open-Source Encrypted Messaging
+
 ### Low `Anonymity Strength`
 Current mesh LoRa protocols unnecessarily expose the location of the sender and
 receiver in support of a routing paradigm.
 * The use of `hop-count` by current protocols allow an observer to trace the
 hops toward geo-locating the sender and receiver.
 
-
-
-
-
-### Current LoRa mesh protocols
-* [Meshtastic](https://meshtastic.org/) - Off-Grid Communication for Everyone
-* [MeshCore](https://meshcore.io/) - Off-Grid, Open-Source Encrypted Messaging
-
+### Only focused on real-time communication
+Real-time communication doesn't require following a routing pattern.
+The CDN pattern provides equivalent timeliness and the ability for users
+to query for missed communications.
 
 
 # [RFC-NAME]
