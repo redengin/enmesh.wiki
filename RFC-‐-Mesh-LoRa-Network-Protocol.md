@@ -51,6 +51,20 @@ Mesh LoRa communities access to persistent content as well as timely streaming
 content.
 
 ## Issues with current designs
+### Low `Anonymity Strength`
+Current mesh LoRa protocols unnecessarily expose the location of the sender and
+receiver in support of a routing paradigm.
+* The use of `hop-count` by current protocols allow an observer to trace the
+hops toward geo-locating the sender and receiver.
+
+
+
+
+
+### Current LoRa mesh protocols
+* [Meshtastic](https://meshtastic.org/) - Off-Grid Communication for Everyone
+* [MeshCore](https://meshcore.io/) - Off-Grid, Open-Source Encrypted Messaging
+
 
 
 # [RFC-NAME]
