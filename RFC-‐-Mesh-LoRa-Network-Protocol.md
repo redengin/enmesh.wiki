@@ -3,27 +3,25 @@
 ==================================================================
 # Abstract
 This document describes a generic network layer for LoRa for meshes
-that emphasizes anonymity and privacy. Rather than a routed network,
-this design envisions the LoRa meshes as 
-[CDNs](https://en.wikipedia.org/wiki/Content_delivery_network).
+that emphasizes anonymity and privacy. This design envisions LoRa
+meshes as [CDNs](https://en.wikipedia.org/wiki/Content_delivery_network)
+- providing distributed localized storage of content, while still
+supporting timely communication.
 
 # Status of This Memo
+This is an internet Standards Track draft (curated locally).
+<!--
 This is an internet Standards Track document.
 
-<!-- INFORMATIONAL
-This document is not an Internet Standards Track specification; it is
-   published for informational purposes.
+This document is a product of the Internet Engineering Task Force (IETF).
+It represents the consensus of the IETF community. It has received
+public review and has been approved for publication by the Internet
+Engineering Steering Group (IESG). Further information on Internet
+Standards is available in [Section 2 of RFC 7841](https://datatracker.ietf.org/doc/html/rfc7841#section-2).
 
-   This document is a product of the Internet Engineering Task Force
-   (IETF).  It represents the consensus of the IETF community.  It has
-   received public review and has been approved for publication by the
-   Internet Engineering Steering Group (IESG).  Not all documents
-   approved by the IESG are candidates for any level of Internet
-   Standard; see [Section 2 of RFC 7841](https://datatracker.ietf.org/doc/html/rfc7841#section-2).
-
-   Information about the current status of this document, any errata,
-   and how to provide feedback on it may be obtained at
-   https://www.rfc-editor.org/info/rfcXXXX.
+Information about the current status of this document, any errata,
+and how to provide feedback on it may be obtained at
+https://www.rfc-editor.org/info/rfcXXXX.
 -->
 <!-- PROPOSAL
 This is an Internet Standards Track document.
