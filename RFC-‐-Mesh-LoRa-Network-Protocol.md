@@ -54,6 +54,9 @@ Store and Forward
 - method to propagate data across nodes (aka a mesh) by each node storing data and
 later forwarding that data to other nodes
 
+Universally Unique Identifier (UUID)
+- a large number (128 bits or greater) to label unique data
+
 ## 1.2. Requirements Language
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT",
 "RECOMMENDED", "NOT RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
@@ -61,7 +64,7 @@ interpreted as described in BCP 14 [[RFC2119](https://www.rfc-editor.org/info/rf
 [[RFC8174](https://www.rfc-editor.org/info/rfc10080/#RFC8174)] when, and only when, they
 appear in all capitals, as shown here.
 
-## 2. Overview
+## 2. Mesh LoRa
 Mesh LoRa envisions the mesh as a distributed storage network. Data is propagated across
 the mesh via a Store-And-Forward method for LoRa broadcasts.
 
@@ -73,6 +76,8 @@ LoRa broadcasts are range limited, limiting the mesh reach to topography.
 Mesh LoRa supports universal mesh coordination by allowing nodes to proxy
 other connectivity - for example internet gateways.
 
+## 2.1. Distributed Storage
+Mesh LoRa nodes bucket storage of data per a 128-bit UUID (16 octets).
 
 
 # Security Considerations
