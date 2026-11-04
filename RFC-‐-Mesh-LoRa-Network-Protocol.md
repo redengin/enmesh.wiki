@@ -47,11 +47,11 @@ based on the CDN paradigm.
 
 ## 1.1. Terminology
 LoRa (Long Range)
-: radio frequency (RF) broadcast technique to transmit small data packets (< 255 bytes)
+- radio frequency (RF) broadcast technique to transmit small data packets (< 255 bytes)
 across 15 kilometers in rural environments and 2-5 kilometers in urban environments
 
 Store and Forward
-: data is propagated across nodes (aka a mesh) by node storing the data and later
+- data is propagated across nodes (aka a mesh) by node storing the data and later
 forwarding that data to other nodes
 
 
