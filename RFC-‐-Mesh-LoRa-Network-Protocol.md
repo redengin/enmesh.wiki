@@ -51,24 +51,28 @@ LoRa (Long Range)
 across 15 kilometers in rural environments and 2-5 kilometers in urban environments
 
 Store and Forward
-- data is propagated across nodes (aka a mesh) by node storing the data and later
-forwarding that data to other nodes
+- method to propagate data across nodes (aka a mesh) by each node storing data and
+later forwarding that data to other nodes
 
+## 1.2. Requirements Language
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT",
+"RECOMMENDED", "NOT RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
+interpreted as described in BCP 14 [[RFC2119](https://www.rfc-editor.org/info/rfc10080/#RFC2119)]
+[[RFC8174](https://www.rfc-editor.org/info/rfc10080/#RFC8174)] when, and only when, they
+appear in all capitals, as shown here.
 
-## 3. Overview
-Mesh LoRa follows the CDN pattern. Users push content into a
-CDN bucket and also query for content of a CDN bucket. Each
-Mesh LoRa node maintains portions of the content.
+## 2. Overview
+Mesh LoRa envisions the mesh as a distributed storage network. Data is propagated across
+the mesh via a Store-And-Forward method for LoRa broadcasts.
 
-CDN buckets have a universally unique identifier to support
-universal mesh synchronization across any communication channel.
+As a Store-And-Forward distributed storage network, participants can request a LoRa
+rebroadcast for missed transmissions stored by peers. Upon these rebroadcasts, all
+Mesh LoRa based peers are further synchronized toward a consensus.
 
-## 4. Architecture
+LoRa broadcasts are range limited, limiting the mesh reach to topography.
+Mesh LoRa supports universal mesh coordination by allowing nodes to proxy
+other connectivity - for example internet gateways.
 
-
-### 4.1. Header
-
-### 4.2. Content
 
 
 # Security Considerations
