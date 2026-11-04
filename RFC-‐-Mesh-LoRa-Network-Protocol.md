@@ -45,30 +45,15 @@ providing a providing a high `Anonymity Strength` LoRa broadcast layer
 based on the CDN paradigm. 
 -->
 
-## 1.1. Issues with current designs
-* [Meshtastic](https://meshtastic.org/) - Off-Grid Communication for Everyone
-* [MeshCore](https://meshcore.io/) - Off-Grid, Open-Source Encrypted Messaging
+## 1.1. Terminology
+LoRa (Long Range)
+: radio frequency (RF) broadcast technique to transmit small data packets (< 255 bytes)
+across 15 kilometers in rural environments and 2-5 kilometers in urban environments
 
-### Low `Anonymity Strength`
-Current mesh LoRa protocols unnecessarily expose the location of the sender and
-receiver in support of a routing paradigm.
-* The use of `hop-count` allows an observer to trace the hops toward geo-locating
-the sender and receiver.
+Store and Forward
+: data is propagated across nodes (aka a mesh) by node storing the data and later
+forwarding that data to other nodes
 
-### Focus on real-time communication via a routing pattern
-Real-time communication doesn't require following a routing pattern.
-LoRa nodes have ample storage to support the CDN pattern - 
-providing equivalent timeliness and the ability for users
-to query for missed communications.
-
-### Lack of design for universal mesh connectivity
-Current mesh LoRa protocols evolved toward providing access to
-real-time communication for LoRa users - ignoring the ability
-of LoRa nodes to coordinate via alternative channels (i.e. internet)
-to provide mesh connectivity.
-
-## 2. Terminology
-<!-- what terminology are you introducing -->
 
 ## 3. Overview
 Mesh LoRa follows the CDN pattern. Users push content into a
