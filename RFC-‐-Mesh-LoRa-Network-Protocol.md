@@ -31,21 +31,19 @@ This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relatin
 # 1. Introduction
 The use of LoRa has expanded as [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) predicted.
 LoRa mesh implementations allow users to communicate with others beyond the reach of their LoRa radio
-generating exponential growth as communities create meshes.
+generating exponential growth as communities create geographic meshes.
 
-Current LoRa mesh implementations focus on a routing paradigm (i.e. hops) which diminish the
-anonymity of the sender. Mesh LoRa leverages the
-[CDN](https://en.wikipedia.org/wiki/Content_delivery_network) paradigm to support
-[RFC - Mesh LoRa Anonymity] - maximizing the `anonymity strength` for all users.
-
+<!--
+Mesh LoRa leverages the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) paradigm to support
+[RFC - Mesh LoRa Anonymity](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-Anonymity).
 As a CDN, Mesh LoRa users participate in a distributed storage network - providing
 Mesh LoRa communities access to persistent content as well as timely streaming
 content.
-
 Current LoRa mesh protocols have driven exponential growth of LoRa usage and
 *must* be sustained. The following decouples the higher-layer protocols by
 providing a providing a high `Anonymity Strength` LoRa broadcast layer
 based on the CDN paradigm. 
+-->
 
 ## 1.1. Issues with current designs
 * [Meshtastic](https://meshtastic.org/) - Off-Grid Communication for Everyone
