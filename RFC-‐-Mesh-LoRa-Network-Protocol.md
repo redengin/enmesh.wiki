@@ -33,17 +33,24 @@ The use of LoRa has expanded as [RFC-8376](https://datatracker.ietf.org/doc/html
 LoRa mesh implementations allow users to communicate with others beyond the reach of their LoRa radio
 generating exponential growth as communities create geographic meshes.
 
-<!--
-Mesh LoRa leverages the [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) paradigm to support
-[RFC - Mesh LoRa Anonymity](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-Anonymity).
-As a CDN, Mesh LoRa users participate in a distributed storage network - providing
-Mesh LoRa communities access to persistent content as well as timely streaming
-content.
-Current LoRa mesh protocols have driven exponential growth of LoRa usage and
-*must* be sustained. The following decouples the higher-layer protocols by
-providing a providing a high `Anonymity Strength` LoRa broadcast layer
-based on the CDN paradigm. 
--->
+Mesh LoRa envisions the mesh as a distributed storage network. Data is propagated across the mesh via
+a Store-And-Forward method for LoRa packets. Anonymity Strength
+(see [RFC - Mesh LoRa Anonymity](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-Anonymity))
+is maximized as Mesh LoRa uses no routing meta-data - whereas current LoRa mesh protocols using a routing
+pattern allow tracing packets back toward the sender's location by analysis of the routing meta-data.
+
+Mesh LoRa supports the concept of a universally connected mesh - whereas current LoRa mesh implementations
+focus on topographical connectivity solely via LoRa. Mesh LoRa simplifies bridging traffic via internet
+gateways - increasing the reach of the mesh toward universal connectivity beyond the topographical
+connectivity via LoRa.
+
+As a distributed network storage paradigm, Mesh LoRa participants are able to re-synchronize with the
+mesh at anytime by querying for content. Current LoRa mesh implementations expect observation of
+every LoRa broadcast to stay synchronized, or use yet-another-protocol to provide re-synchronization
+for specific usages (e.g. MeshCore Rooms).
+
+Mesh LoRa nodes primarily store only the updates to content, but also allow the node to be
+configured to preserve specific content (aka files) providing persistent storage on the mesh. 
 
 ## 1.1. Terminology
 LoRa (Long Range)
