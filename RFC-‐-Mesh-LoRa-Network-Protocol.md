@@ -50,7 +50,7 @@ every LoRa broadcast to stay synchronized, or use yet-another-protocol to provid
 for specific usages (e.g. MeshCore Rooms).
 
 Mesh LoRa nodes primarily store only the updates to content, but also allow the node to be
-configured to preserve specific content (aka files) providing persistent storage on the mesh. 
+configured to reserve storage (aka files) to provide persistent storage on the mesh. 
 
 ## 1.1. Terminology
 LoRa (Long Range)
