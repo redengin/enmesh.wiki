@@ -45,8 +45,8 @@ gateways - increasing the reach of the mesh toward universal connectivity beyond
 connectivity via LoRa.
 
 As a distributed network storage paradigm, Mesh LoRa participants are able to re-synchronize with the
-mesh at any time by querying for content. Current LoRa mesh implementations expect observation of
-every LoRa broadcast to stay synchronized, or use yet-another-protocol to provide re-synchronization
+mesh at any time by querying for content - whereas current LoRa mesh implementations expect observation
+of every LoRa broadcast to stay synchronized, or use yet-another-protocol to provide re-synchronization
 for specific usages (e.g. MeshCore Rooms).
 
 Mesh LoRa nodes primarily store only the updates to content, but also allow the node to be
