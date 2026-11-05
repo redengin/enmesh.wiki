@@ -71,20 +71,16 @@ interpreted as described in BCP 14 [[RFC2119](https://www.rfc-editor.org/info/rf
 [[RFC8174](https://www.rfc-editor.org/info/rfc10080/#RFC8174)] when, and only when, they
 appear in all capitals, as shown here.
 
-## 2. Mesh LoRa
-Mesh LoRa envisions the mesh as a distributed storage network. Data is propagated across
-the mesh via a Store-And-Forward method for LoRa broadcasts.
+## 2. Store-And-Forward Primitives
+Mesh LoRa Stores-And-Forwards data per a Universally Unique Identifier(UUID) `label`.
+Creation of the UUID is left to the user, as most UUID generators use information that
+could be used to de-anonymize the user.
 
-As a Store-And-Forward distributed storage network, participants can request a LoRa
-rebroadcast for missed transmissions stored by peers. Upon these rebroadcasts, all
-Mesh LoRa based peers are further synchronized toward a consensus.
+For each `label`, Mesh LoRa nodes **MUST** store the most recent observed update.
+ 
 
-LoRa broadcasts are range limited, limiting the mesh reach to topography.
-Mesh LoRa supports universal mesh coordination by allowing nodes to proxy
-other connectivity - for example internet gateways.
 
-## 2.1. Distributed Storage
-Mesh LoRa nodes bucket storage of data per a 128-bit UUID (16 octets).
+
 
 
 # Security Considerations
