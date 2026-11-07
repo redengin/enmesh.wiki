@@ -116,9 +116,9 @@ The hashing function
 * **MUST** support reversibility to allow block updates to be
    merged back to a single chain
 
-For small data like LoRa packets, CRC-32 is sufficient and can leverage
-hardware implementations to minimize compute cost. To support hardware
-optimization the `LAST HASH` and `PAYLOAD` are sequential.
+For small data like LoRa packets, CRC-32 is sufficiently random and can
+leverage hardware implementations to minimize compute cost. To support
+hardware optimization the `LAST HASH` and `PAYLOAD` are sequential.
 
 
 # Security Considerations
