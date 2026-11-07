@@ -89,7 +89,7 @@ mesh LoRa implementations and future implementations.
 Mesh LoRa uses explicit LoRa headers to support variable length packets - maximizing
 the available airtime.
 <pre>  
-                             <             LoRa PHYPayload            >
+                             < LoRa PHYPayload (aka Mesh LoRa block)  >
 +----------+------+----------+-------+----------+-----------+---------+-----+
 | PREAMBLE | PHDR | PHDR_CRC | LABEL | NEW HASH | LAST HASH | PAYLOAD | CRC | 
 +----------+------+----------+-------+----------+-----------+---------+-----+
@@ -105,10 +105,18 @@ the available airtime.
  
 #### Mesh LoRa Fields (aka Lora PHYPayload)
 * LABEL - 16 bit UUID identifying the content bucket
-* NEW HASH - hash for the block
+* NEW HASH - 32 bit hash for the block
    * generated from the LAST HASH and PAYLOAD
-* LAST HASH - hash of the previous block (aka the observed NEW HASH)
+* LAST HASH - 32 bit hash of the previous block
 * PAYLOAD - the data associated with the `label` per the hash chain
+
+##### Hashing Function
+The hashing function only needs to support loosely organizing block updates.
+For small data like LoRa packets, CRC-32 is sufficient and can leverage
+hardware implementations to minimize compute cost. To support hardware
+optimization the `LAST HASH` and `PAYLOAD` are organized sequentially.
+
+ 
 
 
 
