@@ -46,11 +46,10 @@ connectivity via LoRa.
 
 As a distributed network storage paradigm, Mesh LoRa participants are able to re-synchronize with the
 mesh at any time by querying for content - whereas current LoRa mesh implementations expect observation
-of every LoRa broadcast to stay synchronized, or use yet-another-protocol to provide re-synchronization
-for specific usages (e.g. MeshCore Rooms).
+of every LoRa broadcast (or use additional protocols for recoverable communications - aka MeshCore Rooms).
 
-Mesh LoRa nodes primarily store only the updates to content, but also allow the node to be
-configured to reserve storage (aka files) to provide persistent storage on the mesh. 
+Mesh LoRa provides realtime communications like the current LoRa mesh implementations, while additionally
+supporting file sharing by configuring the node to reserve storage for specific content.
 
 ## 1.1. Terminology
 LoRa (Long Range)
