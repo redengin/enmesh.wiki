@@ -125,6 +125,7 @@ Creating a `label` on Mesh LoRa follows the "advertise" protocols of
 current mesh LoRa implementations.
 
 To instantiate a content bucket on Mesh LoRa
+* LABEL - 128 bit UUID
 * LAST HASH is set to all zeros
 * PAYLOAD provides the content semantics (limited to 200 bytes)
   * Mesh LoRa leaves semantics open to usage
