@@ -70,12 +70,27 @@ interpreted as described in BCP 14 [[RFC2119](https://www.rfc-editor.org/info/rf
 [[RFC8174](https://www.rfc-editor.org/info/rfc10080/#RFC8174)] when, and only when, they
 appear in all capitals, as shown here.
 
-## 2. Store-And-Forward Primitives
-Mesh LoRa Stores-And-Forwards data per a Universally Unique Identifier(UUID) `label`.
-Creation of the UUID is left to the user, as most UUID generators use information that
-could be used to de-anonymize the user.
+## 2. Mesh LoRa Design
+Mesh LoRa Stores-And-Forwards data per a `label`. The `label` **SHOULD** be a
+Universally Unique Identifier (UUID), but mitigations are provided for collisions.
+No specific algorithm is required for the generation of the `label`, but users **SHOULDN'T**
+use parameters which could be use to de-anonymize the creator (for example, MACs, serial numbers,
+etc.)
 
-For each `label`, Mesh LoRa nodes **MUST** store the most recent observed update.
+Each Mesh LoRa node maintains a set of LoRa sized packets (`blocks`) for each `label`.
+The `blocks` are loosely ordered via the Mesh LoRa protocol to allow participants to
+synchronize with the `label`.
+
+### 2.1. Mesh LoRa Packet
+Mesh LoRa packets focus on the minimal data necessary to support the distributed network
+design. The `payload` of a Mesh LoRa packet is left open - thereby supporting current
+mesh LoRa implementations and future implementations.
+<pre>
++-----------+----------+-----------+---------+
+| SYNC WORD | NEW HASH | LAST HASH | PAYLOAD | 
++-----------+----------+-----------+---------+
+</pre>
+
  
 
 
