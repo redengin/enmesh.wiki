@@ -120,6 +120,19 @@ For small data like LoRa packets, CRC-32 is sufficiently random and can
 leverage hardware implementations to minimize compute cost. To support
 hardware optimization the `LAST HASH` and `PAYLOAD` are sequential.
 
+### 2.2. Label Instantiation (aka creating a content bucket)
+Creating a `label` on Mesh LoRa follows the "advertise" protocols of
+current mesh LoRa implementations.
+
+To instantiate a content bucket on Mesh LoRa
+* LAST HASH is set to all zeros
+* PAYLOAD provides the content semantics (limited to 200 bytes)
+  * Mesh LoRa leaves semantics open to usage
+    * Commonly these would provide: public keys, decoration (name, icon, etc.)
+
+Mesh LoRa nodes **SHOULD** always maintain the instantiation block to 
+support new participants wishing to access a `label`.
+
 
 # Security Considerations
 <!-- describe the security impact to users -->
