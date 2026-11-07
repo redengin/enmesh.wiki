@@ -86,9 +86,9 @@ Mesh LoRa packets focus on the minimal data necessary to support the distributed
 design. The `payload` of a Mesh LoRa packet is left open - thereby supporting current
 mesh LoRa implementations and future implementations.
 <pre>
-+-----------+----------+-----------+---------+
-| SYNC WORD | NEW HASH | LAST HASH | PAYLOAD | 
-+-----------+----------+-----------+---------+
++-----------+-------+----------+-----------+---------+
+| SYNC WORD | LABEL | NEW HASH | LAST HASH | PAYLOAD | 
++-----------+-------+----------+-----------+---------+
 </pre>
 
  
