@@ -49,7 +49,7 @@ mesh at any time by querying for content - whereas current LoRa mesh implementat
 of every LoRa broadcast (or use additional protocols for recoverable communications - aka MeshCore Rooms).
 
 Mesh LoRa provides realtime communications like the current LoRa mesh implementations, while additionally
-supporting file sharing by configuring the node to reserve storage for specific content.
+supporting file sharing by allowing the node owner to reserve storage for persistent content labels.
 
 ## 1.1. Terminology
 LoRa (Long Range)
