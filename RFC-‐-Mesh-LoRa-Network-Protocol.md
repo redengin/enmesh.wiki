@@ -114,7 +114,7 @@ the available airtime.
 The hashing function
 * **MUST** support loosely ordered block updates
 * **MUST** support reversibility to allow block updates to be
-   merged back to a single chain.
+   merged back to a single chain
 
 For small data like LoRa packets, CRC-32 is sufficient and can leverage
 hardware implementations to minimize compute cost. To support hardware
