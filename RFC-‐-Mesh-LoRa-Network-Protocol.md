@@ -111,13 +111,14 @@ the available airtime.
 * PAYLOAD - the data associated with the `label` per the hash chain
 
 ##### Hashing Function
-The hashing function only needs to support loosely organizing block updates.
+The hashing function
+* **MUST** support loosely ordered block updates
+* **MUST** support reversibility to allow block updates to be
+   merged back to a single chain.
+
 For small data like LoRa packets, CRC-32 is sufficient and can leverage
 hardware implementations to minimize compute cost. To support hardware
-optimization the `LAST HASH` and `PAYLOAD` are organized sequentially.
-
- 
-
+optimization the `LAST HASH` and `PAYLOAD` are sequential.
 
 
 # Security Considerations
