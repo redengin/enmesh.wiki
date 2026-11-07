@@ -132,7 +132,7 @@ To instantiate a content bucket on Mesh LoRa
     * Commonly these would provide: public keys, decoration (name, icon, etc.)
 
 Mesh LoRa nodes **SHOULD** always maintain the instantiation block to 
-support new participants wishing to access a `label`.
+support new participants to access `label` content.
 
 
 # Security Considerations
