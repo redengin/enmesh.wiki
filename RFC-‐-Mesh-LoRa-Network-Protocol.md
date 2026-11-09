@@ -73,7 +73,7 @@ appear in all capitals, as shown here.
 Mesh LoRa Stores-And-Forwards data per a `label`. The `label` **SHOULD** be a
 Universally Unique Identifier (UUID), but mitigations are provided for collisions.
 No specific algorithm is required for the generation of the `label`, but users **SHOULDN'T**
-use parameters which could be use to de-anonymize the creator (for example, MACs, serial numbers,
+use parameters which could be used to de-anonymize the creator (for example, MACs, serial numbers,
 etc.)
 
 Each Mesh LoRa node maintains a set of LoRa sized packets (`blocks`) for each `label`.
