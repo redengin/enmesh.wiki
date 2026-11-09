@@ -144,23 +144,42 @@ a command id of 8 bits (1 byte) and the command data follows immediately.
 #### 2.3.1. Mesh LoRa Commands
 
 ##### Command: **LABEL QUERY** (0x00)
-The `LABEL QUERY` commands provides the participant the `label`'s instantiation block.
+For new participants to participate with a `label`, they need to have
+the semantics defined in the instantiation block. As `label`s aren't guaranteed
+to be unique, the `LABEL QUERY` may result in multiple instantiation blocks
+matching the same `label`.
 
 <pre>
-< Request Command >
+< Label Query Command  >
 +----------+-----------+
 | Command0 | SUB LABEL |
 +----------+-----------+
 </pre>
-* Command0 - byte value 0
+* Command0 - byte value 0x00
 * SUB LABEL - `label` to subscribe to
 
-##### Mesh LoRa Response
+###### Mesh LoRa Response
 1. Rebroadcast current matching instantiation blocks
-2. Increase storage priority of matching instantiation blocks - so that they will
-    be available upon the next `LABEL QUERY` command
+2. Increase storage priority of instantiation blocks matching the `label`
+    - so that they will be available upon the next `LABEL QUERY` command
 
+##### Command: **CHAIN SUBSCRIBE** (0x01)
+The `CHAIN SUBSCRIBE` command instructs Mesh LoRa to forward `label` blocks
+anchored to the chain identified by the `LAST HASH`.
 
+<pre>
+< Chain Subscribe Command >
++----------+-----------+-----------+
+| Command1 | SUB LABEL | LAST HASH |
++----------+-----------+-----------+
+</pre>
+* Command1 - byte value 0x01
+* SUB LABEL - `label` to subscribe to
+* LAST HASH - last observed hash observed of the chain
+
+###### Mesh LoRa Response
+* Increase storage priority for blocks anchored to the chain
+* blocks anchored to the `LAST HASH` will be forwarded
  
 
 # Security Considerations
