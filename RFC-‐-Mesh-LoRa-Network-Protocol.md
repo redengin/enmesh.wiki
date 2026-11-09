@@ -87,7 +87,7 @@ mesh LoRa implementations and future implementations.
 
 Mesh LoRa uses explicit LoRa headers to support variable length packets - maximizing
 the available airtime.
-<pre>  
+<pre>
                              < LoRa PHYPayload (aka Mesh LoRa block)  >
 +----------+------+----------+-------+----------+-----------+---------+-----+
 | PREAMBLE | PHDR | PHDR_CRC | LABEL | NEW HASH | LAST HASH | PAYLOAD | CRC | 
@@ -116,10 +116,9 @@ The hashing function
    merged back to a single chain
 
 For small data like LoRa packets, CRC-32 is sufficiently random and can
-leverage hardware implementations to minimize compute cost. To support
-hardware optimization the `LAST HASH` and `PAYLOAD` are sequential.
+leverage hardware implementations to minimize compute cost.
 
-### 2.2. Label Instantiation (aka creating a content bucket)
+### 2.2. Label Instantiation Block (aka creating a content bucket)
 Creating a `label` on Mesh LoRa follows the "advertise" protocols of
 current mesh LoRa implementations.
 
@@ -131,8 +130,38 @@ To instantiate a content bucket on Mesh LoRa
     * Commonly these would provide: public keys, decoration (name, icon, etc.)
 
 Mesh LoRa nodes **SHOULD** always maintain the instantiation block to 
-support new participants semantics per the `label`.
+support new `label` participants.
 
+### 2.3. Label 0 - Mesh LoRa Command Protocol
+Label 0 (all zeros) is a reserved `label` used for the Mesh LoRa command protocol and
+uses the standard Mesh LoRa block structure. For now, `LAST HASH` is always zeros -
+but future implementations may use the hashes to track sequences of commands and
+responses.
+
+The `PAYLOAD` field contains one or more commands, where each command begins with
+a command id of 8 bits (1 byte) and the command data follows immediately.
+
+#### 2.3.1. Mesh LoRa Commands
+
+##### Command: **LABEL QUERY** (0x00)
+The `LABEL QUERY` commands provides the participant the `label`'s instantiation block.
+
+<pre>
+< Request Command >
++----------+-----------+
+| Command0 | SUB LABEL |
++----------+-----------+
+</pre>
+* Command0 - byte value 0
+* SUB LABEL - `label` to subscribe to
+
+##### Mesh LoRa Response
+1. Rebroadcast current matching instantiation blocks
+2. Increase storage priority of matching instantiation blocks - so that they will
+    be available upon the next `LABEL QUERY` command
+
+
+ 
 
 # Security Considerations
 <!-- describe the security impact to users -->
