@@ -223,14 +223,14 @@ between `LAST HASH` and `NEXT HASH` (forks of the `block` chain).
 Participants **MUST** be able to handle `block` forks as a primitive
 of the distributed network nature of Mesh Lora.
 
-Mesh LoRa nodes can mitigate `block` forking by coalescing local
+Mesh LoRa nodes **SHOULD** mitigate `block` forking by coalescing local
 `blocks` to a chain before forwarding.
 
 ### Algorithm for Coalescing Blocks
 While the node awaits the ability to transmit, it coalesces
 `blocks` for the `label` having a common `LAST HASH`.
-1. A single `block` is chosen to chain to the `LAST HASH`
-   and establishes the first `NEXT HASH`
+1. A `block` is chosen to chain to the `LAST HASH` and establishes
+   the first `NEXT HASH`
 2. All subsequent `blocks` are updated to use the previous
    `NEXT HASH` as their `LAST HASH`
 
