@@ -195,7 +195,18 @@ As usage of LoRa isn't regulated, specialized LoRa packet semantics
 are at best "socially enforced" by local communities. Mesh LoRa
 proposes a design that leverages the distributed storage pattern
 allowing nodes to use multiple LoRa channels to mitigate congestion
-([RFC - Mesh LoRa RF Protocol](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-RF-Protocol)).
+([RFC - Mesh LoRa RF Protocol](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-RF-Protocol))
+thereby robust to congestion (including attempts to jam LoRa networks).
+
+## 3.1. Mesh LoRa Flood Semantics
+The Mesh LoRa `label` and `block` chain semantics **MUST** be
+leveraged to minimize LoRa congestion.
+
+Mesh LoRa nodes **MUST** only rebroadcast `blocks` if there is a
+immediate node subscriber. This semantic reduces the congestion of
+`block` broadcasts for community based `labels` only - universally
+used `labels` would still propagate via flooding.
+
 
 # References
 <!-- identify the references -->
