@@ -184,14 +184,18 @@ anchored to the chain identified by the `LAST HASH`.
 * Increase storage priority for blocks anchored to the chain
 * blocks anchored to the `LAST HASH` will be forwarded
 
-## 3.0 Mesh LoRa `block` Propagation
+# 3. LoRa Congestion Concerns
+LoRa is a broadcast based paradigm leading to congestion in dense
+environments (i.e. lots of LoRa nodes all broadcasting on the same
+LoRa channel). Current mesh LoRa implementations use a single
+LoRa channel and have therefore focused on mitigating congestion
+by creating specialized LoRa packet semantics.
 
-
-# Security Considerations
-<!-- describe the security impact to users -->
-
-# IANA Considerations
-<!-- identify impacts to to IANA -->
+As usage of LoRa isn't regulated, specialized LoRa packet semantics
+are at best "socially enforced" by local communities. Mesh LoRa
+proposes a design that leverages the distributed storage pattern
+allowing nodes to use multiple LoRa channels to mitigate congestion
+([RFC - Mesh LoRa RF Protocol](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-RF-Protocol)).
 
 # References
 <!-- identify the references -->
