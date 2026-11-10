@@ -223,8 +223,10 @@ between `LAST HASH` and `NEXT HASH` (forks of the `block` chain).
 Participants **MUST** be able to handle `block` forks as a primitive
 of the distributed network nature of Mesh Lora.
 
-Mesh LoRa nodes **SHOULD** mitigate `block` forking by coalescing local
-`blocks` to a chain before forwarding.
+Mesh LoRa nodes are **REQUIRED** to mitigate `block` forking by
+coalescing local `blocks` to a chain before forwarding. As an automata
+mechanism, the mesh eventually evolves toward singular `block` chain
+via these semantics by the propagation of `blocks`. 
 
 ### Algorithm for Coalescing Blocks
 While the node awaits the ability to transmit, it coalesces
@@ -233,9 +235,6 @@ While the node awaits the ability to transmit, it coalesces
    the first `NEXT HASH`
 2. All subsequent `blocks` are updated to use the previous
    `NEXT HASH` as their `LAST HASH`
-
-As an automata mechanism, the mesh eventually evolves toward
-singular `block` chain via propagation.
 
 # 3. LoRa Congestion Concerns
 LoRa is a broadcast based paradigm leading to congestion in dense
