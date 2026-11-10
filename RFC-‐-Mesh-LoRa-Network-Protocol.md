@@ -184,6 +184,35 @@ anchored to the chain identified by the `LAST HASH`.
 * Increase storage priority for blocks anchored to the chain
 * blocks anchored to the `LAST HASH` will be forwarded
 
+##### Command: **SHARD ADVERTISEMENT** (0x30)
+The `SHARD ADVERTISEMENT` command instructs nearby Mesh LoRa peers
+that an alternative LoRa channel is available.
+
+<pre>
+< Shard Advertisement Command >
++-----------+--------------+-------------+----------+
+| Command48 | LoRa Channel | LABEL COUNT | <LABELS> |
++-----------+--------------+-------------+----------+
+|  1 byte   |   8 bytes    |   1 byte    |
+            /              \
+            +-----------+-----------+------------------+-------------+
+            | FREQUENCY | BANDWIDTH | SPREADING FACTOR | CODING RATE |
+            +-----------+-----------+------------------+-------------+
+            |  4 bytes  |  2 bytes  |     1 byte       |   1 byte    |
+</pre>
+* Command48 - value 0x30
+* Lora Channel - alternative LoRa channel following the specified `labels`
+* LABEL COUNT - number of labels tracked by this shard
+   * for LABEL COUNT of 0, the shard is expected to forward all labels
+   * else <LABELS> identify the primary `labels` this shard tracks
+      - `CHAIN SUBSCRIBE` commands **MAY** be supported by the shard
+          per the owner's prerogative.
+
+###### Mesh LoRa Response
+* This LoRa packet is never forwarded
+* Participants that observe this command **MAY** choose to use the
+    advertised LoRa channel per their needs.
+
 # 3. LoRa Congestion Concerns
 LoRa is a broadcast based paradigm leading to congestion in dense
 environments (i.e. lots of LoRa nodes all broadcasting on the same
