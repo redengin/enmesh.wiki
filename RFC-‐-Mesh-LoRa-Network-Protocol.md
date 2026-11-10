@@ -72,8 +72,8 @@ appear in all capitals, as shown here.
 ## 2. Mesh LoRa Design
 Mesh LoRa Stores-And-Forwards data per a `label`. The `label` **SHOULD** be a
 Universally Unique Identifier (UUID), but mitigations are provided for collisions.
-No specific algorithm is required for the generation of the `label`, but users
-**SHOULDN'T** use parameters which could be used to de-anonymize the creator
+No specific algorithm is required for the generation of the `label`, but it's
+**NOT RECOMMENDED** to use parameters which could be used to de-anonymize the user
 (for example, MACs, serial numbers, etc.)
 
 Each Mesh LoRa node maintains a set of LoRa sized packets (`blocks`) for each `label`.
@@ -133,9 +133,9 @@ To instantiate a `label` on Mesh LoRa
 Mesh LoRa nodes **SHOULD** always retain instantiation blocks to support new
 `label` participants.
 
-### 2.3. Label 0 - Mesh LoRa Command Protocol
-Label 0 (all zeros) is a reserved `label` used for the Mesh LoRa command protocol and
-uses the standard Mesh LoRa block structure. For now, `LAST HASH` is always zeros -
+### 2.3. `Label 0` - Mesh LoRa Command Protocol
+Label 0 (all zeros) is a reserved `label` used for the Mesh LoRa command protocol
+per the standard Mesh LoRa block protocol. For now, `LAST HASH` is always zeros -
 but future implementations may use the hashes to track sequences of commands and
 responses.
 
@@ -183,6 +183,9 @@ anchored to the chain identified by the `LAST HASH`.
 ###### Mesh LoRa Response
 * Increase storage priority for blocks anchored to the chain
 * blocks anchored to the `LAST HASH` will be forwarded
+  * upon observing multiple `blocks` chained to the same `LAST HASH`,
+    the node **SHOULD** consolidate the `blocks` onto a single chain
+    (see `block` consolidation) before forwarding.
 
 ##### Command: **SHARD ADVERTISEMENT** (0x30)
 The `SHARD ADVERTISEMENT` command instructs nearby Mesh LoRa peers
