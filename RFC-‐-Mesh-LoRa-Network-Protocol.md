@@ -234,6 +234,8 @@ While the node awaits the ability to transmit, it coalesces
 2. All subsequent `blocks` are updated to use the previous
    `NEXT HASH` as their `LAST HASH`
 
+As an automata mechanism, the mesh eventually evolves toward
+singular `block` chain via propagation.
 
 # 3. LoRa Congestion Concerns
 LoRa is a broadcast based paradigm leading to congestion in dense
