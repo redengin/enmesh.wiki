@@ -1,17 +1,12 @@
 Mesh LoRa RF Protocol
 ==============================================================
 # Abstract
-The use of LoRa has expanded as [RFC-8376](https://datatracker.ietf.org/doc/html/rfc8376) predicted.
-LoRa mesh implementations allow users to communicate with others beyond the reach of their LoRa radio.
-Current LoRa mesh implementations are now struggling to provide transmit availability as the density
-of LoRa nodes increases.
-
-Mesh LoRa provides value by
-* Emphasizing anonymity - [Mesh LoRa Anonymity](RFC-%E2%80%90-Mesh-LoRa-Anonymity)
-* Providing local content directly - avoiding the internet platform algorithms
+This document describes how to leverage LoRa to maximize both
+receive and transmit access by leveraging the distributed storage
+pattern.
 
 # Status of This Memo
-This is an internet Standards Track document.
+This is an internet Standards Track Draft (curated locally).
 
 # Copyright Notice
 Copyright (c) 2021 IETF Trust and the persons identified as the document authors. All rights reserved.
