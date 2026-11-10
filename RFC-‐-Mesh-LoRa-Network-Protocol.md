@@ -184,8 +184,8 @@ anchored to the chain identified by the `LAST HASH`.
 * Increase storage priority for blocks anchored to the chain
 * blocks anchored to the `LAST HASH` will be forwarded
   * upon observing multiple `blocks` chained to the same `LAST HASH`,
-    the node **SHOULD** consolidate the `blocks` onto a single chain
-    (see `block` consolidation) before forwarding.
+    the node **SHOULD** coalesce the `blocks` onto a single chain
+    (see `Block Chain Coalesce`) before forwarding.
 
 ##### Command: **SHARD ADVERTISEMENT** (0x30)
 The `SHARD ADVERTISEMENT` command instructs nearby Mesh LoRa peers
@@ -215,6 +215,25 @@ that an alternative LoRa channel is available.
 * This LoRa packet is never forwarded
 * Participants that observe this command **MAY** choose to use the
     advertised LoRa channel per their needs.
+
+## 2.4. `Block` Chain Coalesce
+Upon the transmission of a `block` multiple participants may respond 
+with their own `block` - creating a one-to-many association
+between `LAST HASH` and `NEXT HASH` (forks of the `block` chain).
+Participants **MUST** be able to handle `block` forks as a primitive
+of the distributed network nature of Mesh Lora.
+
+Mesh LoRa nodes can mitigate `block` forking by coalescing local
+`blocks` to a chain before forwarding.
+
+### Algorithm for Coalescing Blocks
+While the node awaits the ability to transmit, it coalesces
+`blocks` for the `label` having a common `LAST HASH`.
+1. A single `block` is chosen to chain to the `LAST HASH`
+   and establishes the first `NEXT HASH`
+2. All subsequent `blocks` are updated to use the previous
+   `NEXT HASH` as their `LAST HASH`
+
 
 # 3. LoRa Congestion Concerns
 LoRa is a broadcast based paradigm leading to congestion in dense
