@@ -1,9 +1,8 @@
 Mesh LoRa RF Protocol
 ==============================================================
 # Abstract
-This document describes how to leverage LoRa to maximize both
-receive and transmit access by leveraging the distributed storage
-design of Mesh LoRa.
+This document describes how to leverage the Mesh LoRa Network
+protocol to maximize transmit access to the mesh.
 
 # Status of This Memo
 This is an internet Standards Track Draft (curated locally).
