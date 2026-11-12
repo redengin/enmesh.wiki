@@ -76,9 +76,19 @@ No specific algorithm is required for the generation of the `label`, but it's
 **NOT RECOMMENDED** to use parameters which could be used to de-anonymize the user
 (for example, MACs, serial numbers, etc.)
 
-Each Mesh LoRa node maintains a set of LoRa sized packets (`blocks`) for each `label`.
-The `blocks` are loosely ordered via the Mesh LoRa protocol to allow participants to
-synchronize with the `label` upon missed `blocks`.
+Each Mesh LoRa node stores-and-forwards LoRa sized packets (`blocks`) per `label`
+- allowing participants to synchronize with the `label` via a query. `Blocks`
+are simply records of observed broadcasts - Mesh LoRa nodes don't perform any
+validation of the `block` per `label` semantics. 
+
+`Blocks` are **loosely ordered** to maximize timeliness and minimize
+LoRa congestion. Participant applications **MUST** be able to handle
+**loosely ordered** blocks by applying the semantics of the `label`.
+
+#### Why not use **strongly ordered** `blocks`?
+**Strong Ordering** of `blocks` would require additional broadcasts
+to coalesce to a `block` chain - decreasing timeliness, increasing
+LoRa congestion, and increasing the complexity of firmware.
 
 ### 2.1. Mesh LoRa Packet
 Mesh LoRa packets focus on the minimal data necessary to support the distributed network
@@ -196,37 +206,63 @@ that an alternative LoRa channel is available.
 +-----------+--------------+-------------+----------+
 | Command48 | LoRa Channel | LABEL COUNT | <LABELS> |
 +-----------+--------------+-------------+----------+
-|  1 byte   |   8 bytes    |   1 byte    |
+|  1 byte   |   5 bytes    |   1 byte    |
             /              \
             +-----------+-----------+------------------+-------------+
             | FREQUENCY | BANDWIDTH | SPREADING FACTOR | CODING RATE |
             +-----------+-----------+------------------+-------------+
-            |  4 bytes  |  2 bytes  |     1 byte       |   1 byte    |
+            |  4 bytes  |  3 bits   |     3 bits       |   2 bits    |
 </pre>
 * Command48 - value 0x30
 * Lora Channel - alternative LoRa channel following the specified `labels`
-* LABEL COUNT - number of labels tracked by this shard
-   * for LABEL COUNT of 0, the shard is expected to forward all labels
+   * FREQUENCY (Float32 BigEndian) - center frequency in Hz
+   * BANDWIDTH - width of RF band
+      * 0 - 15 KHz
+      * 1 - 20 KHz
+      * 2 - 31 KHz
+      * 3 - 41 KHz
+      * 4 - 62 KHz
+      * 5 - 125 KHz
+      * 6 - 250 KHz
+      * 7 - 500 KHz
+   * SPEADING FACTOR - chirps per symbol
+      * 0 - SF5
+      * 1 - SF6
+      * 2 - SF7
+      * 3 - SF8
+      * 4 - SF9
+      * 5 - SF10
+      * 6 - SF11
+      * 7 - SF12
+   * CODING RATE - Forward Error Correction (FEC)
+      * 0 - 4/5 (4 data bits, 1 redundant bit)
+      * 1 - 4/6 (4 data bits, 2 redundant bits)
+      * 2 - 4/7 (4 data bits, 3 redundant bits)
+      * 3 - 4/8 (4 data bits, 4 redundant bits)
+
+* LABEL COUNT - number of `labels` tracked by this shard
+   * for LABEL COUNT of 0, the shard is expected to track all `labels`
    * else <LABELS> identify the primary `labels` this shard tracks
-      - `CHAIN SUBSCRIBE` commands **MAY** be supported by the shard
-          per the owner's prerogative.
+      - `CHAIN SUBSCRIBE` commands **MAY** support additional `labels`
+          per the node owners' prerogative.
 
 ###### Mesh LoRa Response
-* This LoRa packet is never forwarded
+* This LoRa packet is never forwarded - as this command is used by
+    **directly connected nodes** to alleviate congestion in dense
+    environments 
 * Participants that observe this command **MAY** choose to use the
-    advertised LoRa channel per their needs.
+    advertised shard per their needs.
 
 ## 2.4. `Block` Chain Coalesce
-Upon the transmission of a `block` multiple participants may respond 
-with their own `block` - creating a one-to-many association
-between `LAST HASH` and `NEXT HASH` (forks of the `block` chain).
-Participants **MUST** be able to handle `block` forks as a primitive
-of the distributed network nature of Mesh Lora.
+Upon the observance of a `block`, multiple participants may broadcast 
+their own `block` attached to the same `LAST HASH` - creating a
+one-to-many association between `LAST HASH` and `NEXT HASH`
+(forks of the `block` chain).
 
 Mesh LoRa nodes are **REQUIRED** to mitigate `block` forking by
 coalescing local `blocks` to a chain before forwarding. As an automata
 mechanism, the mesh eventually evolves toward singular `block` chain
-via these semantics by the propagation of `blocks`. 
+via these semantics by the propagation of `blocks`.
 
 ### Algorithm for Coalescing Blocks
 While the node awaits the ability to transmit, it coalesces
@@ -235,6 +271,9 @@ While the node awaits the ability to transmit, it coalesces
    the first `NEXT HASH`
 2. All subsequent `blocks` are updated to use the previous
    `NEXT HASH` as their `LAST HASH`
+
+
+
 
 # 3. LoRa Congestion Concerns
 LoRa is a broadcast based paradigm leading to congestion in dense
