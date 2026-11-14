@@ -7,6 +7,9 @@ protocol to maximize transmit access to the mesh.
 # Status of This Memo
 This is an internet Standards Track Draft (curated locally).
 
+## IN-WORK
+this document is incomplete, but being actively worked.
+
 # Copyright Notice
 Copyright (c) 2021 IETF Trust and the persons identified as the document authors. All rights reserved.
 
@@ -65,9 +68,6 @@ The common *need* of a participant can be describe by the following:
 * participant is able to transmit `label` blocks in a timely fashion
   (aka minimal LoRa congestion)
   
-
-
-
 
 
 
