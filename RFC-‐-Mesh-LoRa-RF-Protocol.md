@@ -7,7 +7,7 @@ protocol to maximize transmit access to the mesh.
 # Status of This Memo
 This is an internet Standards Track Draft (curated locally).
 
-## IN-WORK
+#### IN-WORK
 this document is incomplete, but being actively worked.
 
 # Copyright Notice
