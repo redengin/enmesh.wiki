@@ -53,14 +53,14 @@ with the mesh by:
    * for N channels, mesh throughput: 1/N - (`CHAIN SUBSCRIBE` rebroadcast delay)
 
 ### 2.2.1. Autonomous Decision to Shard
-By observing the performance of LoRa channel via a Beta Reputation Algorithm,
-each node can make it's own autonomous decision based on performance of
-the LoRa channel toward the mesh.
+By observing the performance of a LoRa channel via a Beta Reputation Algorithm,
+each node makes it's own autonomous decision to shard, based on observed
+performance of the LoRa channel toward the mesh.
 
 When a LoRa channel fails to perform per the needs of the participant, the
 participant can try the advertised `shards`. If all known `shards` fail to
-meet the participant's needs, it can advertise yet-another-shard to gather
-other participants toward it's mesh needs.
+meet the participant's needs, the node can advertise yet-another-shard to
+gather other participants toward it's mesh needs.
 
 #### Mesh LoRa Reputation Primitives
 The common *need* of a participant can be describe by the following:
