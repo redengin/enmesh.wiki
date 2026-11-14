@@ -344,14 +344,16 @@ allowing nodes to use multiple LoRa channels to mitigate congestion
 thereby robust to congestion (including attempts to jam LoRa networks).
 
 ## 3.1. Mesh LoRa Flood Semantics
-The Mesh LoRa `label` and `block` chain semantics **MUST** be
-leveraged to minimize LoRa congestion.
-
-Mesh LoRa nodes **MUST** only rebroadcast `blocks` if there is a
-immediate node subscriber. This semantic reduces the congestion of
-`block` broadcasts for community based `labels` only - universally
-used `labels` would still propagate via flooding.
-
+The Mesh LoRa `label` and `block` chain semantics **SHOULD** be
+leveraged to minimize LoRa congestion. Guidance on flood semantics
+is provided by [RFC - Mesh LoRa RF Protocol](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-RF-Protocol)
+which prescribes:
+> To reduce congestion, Mesh LoRa nodes **MUST** only rebroadcast `blocks`
+> on the Mesh LoRa channel if there is a immediate `label` subscriber.
+>
+> Mesh LoRa nodes monitor for congestion and leverage the
+> `SHARD ADVERTISEMENT` semantics to create additional Mesh LoRa
+> channels to mitigate congestion on primary Mesh LoRa channel(s).
 
 # References
 <!-- identify the references -->
