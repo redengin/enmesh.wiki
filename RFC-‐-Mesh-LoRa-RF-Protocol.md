@@ -66,7 +66,6 @@ other participants toward it's mesh needs.
 The common *need* of a participant can be describe by the following:
 * `label` blocks required by the participant are received in a timely fashion 
 * participant is able to transmit `label` blocks in a timely fashion
-  (aka minimal LoRa congestion)
   
 
 
