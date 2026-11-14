@@ -247,11 +247,65 @@ that an alternative LoRa channel is available.
           per the node owners' prerogative.
 
 ###### Mesh LoRa Response
-* This LoRa packet is never forwarded - as this command is used by
+* `CHAIN SUBSCRIBE` **MUST NOT** be forwarded - this command is used by
     **directly connected nodes** to alleviate congestion in dense
     environments 
 * Participants that observe this command **MAY** choose to use the
     advertised shard per their needs.
+
+##### Command: **PING REQUEST** (0x40)
+The `PING REQUEST` command allows nodes to determine if there
+are nearby nodes on a Mesh LoRa channel. Additionally, nodes can
+leverage the provided signal strength metadata to coarsely adjust
+their transmit power (see [RFC - Mesh LoRa RF Protocol](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-RF-Protocol)
+for guidance).
+
+<pre>
+< Ping Request Command >
++-----------+--------+----------+
+| Command40 | NONCE  | TX POWER |
++-----------+--------+----------+
+|  1 byte   | 5 bits |  3 bits  |
+</pre>
+* Command40 - value 0x40
+* NONCE - unique identifier (used to match `PING RESPONSES`)
+* TX POWER - transmit power settings used to send the `PING REQUEST`
+   * 0 - Low Power (less than 10 dBm)
+   * 1 - Medium Power (10 dBm upto 15 dBm)
+   * 2 - High Power (15 dBm upto 24 dBm)
+   * 3 - Very High Power (greater than 24 dBm)
+
+###### Mesh LoRa Response
+* `PING REQUEST` **MUST NOT** be forwarded - this command is used by
+    **directly connected nodes** to tune transmit power
+* Nodes observing the `PING REQUEST` **SHOULD** respond with a `PING RESPONSE`
+
+##### Command: **PING RESPONSE** (0x41)
+Multiple `PING RESPONSE`s can be transmitted in a single command `block`.
+
+<pre>
+< Ping Request Command >
++-----------+--------+----------+-------------+
+| Command41 | NONCE  | TX POWER | RX STRENGTH |
++-----------+--------+----------+-------------+
+|  1 byte   | 5 bits |  3 bits  |   1 byte    |
+</pre>
+* Command41 - value 0x41
+* NONCE - unique identifier (matching `PING REQUEST`)
+* TX POWER - transmit power settings used to send the `PING RESPONSE`
+   * 0 - Low Power (less than 10 dBm)
+   * 1 - Medium Power (10 dBm upto 15 dBm)
+   * 2 - High Power (15 dBm upto 24 dBm)
+   * 3 - Very High Power (greater than 24 dBm)
+* RX STRENGTH - received signal power of the `PING REQUEST`
+   * scaled to [0 - 255], where 255 represents the **maximum**
+     signal strength
+
+###### Mesh LoRa Response
+* `PING RESPONSE` **MUST NOT** be forwarded - this command is used by
+    **directly connected nodes** to tune transmit power
+* Nodes observing the `PING RESPONSE` **MAY** use the information to
+    tune their own transmit power (both original requestor and observers)
 
 ## 2.4. `Block` Chain Coalesce
 Upon the observance of a `block`, multiple participants may broadcast 
