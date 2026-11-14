@@ -24,6 +24,50 @@ communicate with the mesh. Shard participants also reduce LoRa congestion
 by minimizing their transmit power to meet the minimal topographical range
 necessary to support shard participants. 
 
+# 1.1. Terminology
+* [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
+    Where most `Reputation Systems` require additional traffic to
+    coordinate the reputation of nodes, `Beta Reputation Systems`
+    eliminate the need for additional traffic as nodes can directly
+    observe performance of peers.
+
+# 2. Usage of LoRa Channels
+LoRa usage follows the pattern of increasing in density before expansion of
+topographical range. For low-density environments, using a single LoRa
+channel is sufficient to provide transmit access.
+
+## 2.1. Defining a Primary LoRa Channel
+While Mesh LoRa doesn't require a primary LoRa channel, defining a primary
+LoRa channel minimizes the barrier to entry for new participants -
+alleviating the need to explore the large RF space of LoRa channels to find
+peers.
+
+## 2.2. Autonomous Shards (usage of additional LoRa channels)
+Mesh LoRa nodes are able to leverage multiple LoRa channels and maintain communication
+with the mesh by:
+* Having multiple radios - maximizes mesh throughput
+* Time-Dividing a radio - reduces mesh throughput
+   * for N channels, mesh throughput: 1/N - (`CHAIN SUBSCRIBE` rebroadcast delay)
+
+### 2.2.1. Autonomous Decision to Shard
+By observing the performance of LoRa channel via a Beta Reputation Algorithm,
+each node can make it's own autonomous decision based on performance of
+the LoRa channel toward the mesh.
+
+When a LoRa channel fails to perform per the needs of the participant, the
+participant can try the advertised `shards`. If all known `shards` fail to
+meet the participant's needs, it can advertise yet-another-shard to gather
+other participants toward it's mesh needs.
+
+#### Mesh LoRa Reputation Primitives
+The common *need* of a participant can be describe by the following:
+* `label` blocks required by the participant are received in a timely fashion 
+* participant is able to transmit `label` blocks in a timely fashion
+  (aka minimal LoRa congestion)
+  
+
+
+
 
 
 
