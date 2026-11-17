@@ -22,10 +22,11 @@ only support a single LoRa channel - creating topographical congestion of the
 LoRa channel.
 
 Mesh LoRa leverages the [Mesh LoRa Network Protocol](https://github.com/redengin/enmesh/wiki/RFC-%E2%80%90-Mesh-LoRa-Network-Protocol)
-to allow nodes to autonomously organize additional LoRa channels (shards) to
-communicate with the mesh. Shard participants also reduce LoRa congestion
-by minimizing their transmit power to meet the minimal topographical range
-necessary to support shard participants. 
+to allow nodes to autonomously organize additional LoRa channels (`shards`) to
+communicate with the mesh. `Shard` participants reduce LoRa congestion by minimizing
+their transmit power to meet the minimal topographical range necessary to support
+`shard` participants. As the `shard` range increases, `shards` are able to provide
+timely communication of local content even when the universal mesh isn't reachable.  
 
 # 1.1. Terminology
 * [Beta Reputation System](https://www.mn.uio.no/ifi/english/people/aca/josang/publications/ji2002-bled.pdf) -
@@ -35,38 +36,55 @@ necessary to support shard participants.
     observe performance of peers.
 
 # 2. Usage of LoRa Channels
-LoRa usage follows the pattern of increasing in density before expansion of
-topographical range. For low-density environments, using a single LoRa
-channel is sufficient to provide transmit access.
+As broadcast based RF, nearby participants must share the LoRa channel -
+only one participant can be active on the channel at a time. In dense
+environments, competition for the LoRa channel can greatly reduce or even
+lead to complete denial of service to the mesh.
 
-## 2.1. Defining a Primary LoRa Channel
+LoRa was created to be unjammable and Mesh LoRa upholds that design objective.
+Mesh LoRa doesn't define any LoRa channels - mitigating the congestion due to
+dense participants, as well as malicious interference (aka local LoRa nodes
+jamming a LoRa channel).
+
+Instead, Mesh LoRa provides the guidance to node firmware to autonomously
+organize on LoRa channels in support of the mesh.
+
+## 2.1. Defining a Regional Primary LoRa Channel
 While Mesh LoRa doesn't require a primary LoRa channel, defining a primary
-LoRa channel minimizes the barrier to entry for new participants -
-alleviating the need to explore the large RF space of LoRa channels to find
-peers.
+LoRa channel allows new participants to easily join the mesh - where the
+alternative would require new participants to spend 10's of hours exploring
+the LoRa channel space to search out an established channel before they could
+begin.
 
-## 2.2. Autonomous Shards (usage of additional LoRa channels)
+## 2.2. Supporting Shards (usage of additional LoRa channels)
 Mesh LoRa nodes are able to leverage multiple LoRa channels and maintain communication
 with the mesh by:
 * Having multiple radios - maximizes mesh throughput
 * Time-Dividing a radio - reduces mesh throughput
    * for N channels, mesh throughput: 1/N - (`CHAIN SUBSCRIBE` rebroadcast delay)
 
+These secondary LoRa channels of Mesh LoRa are `shards` of the universal mesh.
+`Shards` are local (since LoRa is range based), allowing `shards` to provide
+timely communication of local `label` content even when the universal mesh is
+unreachable.
+
 ### 2.2.1. Autonomous Decision to Shard
 By observing the performance of a LoRa channel via a Beta Reputation Algorithm,
 each node makes it's own autonomous decision to shard, based on observed
-performance of the LoRa channel toward the mesh.
+performance of the LoRa channel.
 
-When a LoRa channel fails to perform per the needs of the participant, the
-participant can try the advertised `shards`. If all known `shards` fail to
-meet the participant's needs, the node can advertise yet-another-shard to
-gather other participants toward it's mesh needs.
+When a LoRa channel fails to perform per the needs of the participant:
+  1. node **SHOULD** try the observed `SHARD ADVERTISEMENTS`
+  2. node **CAN** advertise yet-another-shard to gather nearby nodes
+     toward common mesh needs.
 
 #### Mesh LoRa Reputation Primitives
-The common *need* of a participant can be describe by the following:
-* `label` blocks required by the participant are received in a timely fashion 
-* participant is able to transmit `label` blocks in a timely fashion
+The common *needs* of a node can be describe by the following:
+* `label` blocks required by the node are received in a timely fashion 
+* node is able to transmit `label` blocks in a timely fashion
   
+### 2.2.2. Range Limiting a `Shard`
+`Shards` are meant to provide nearby participants timely access to the
 
 
 
