@@ -84,7 +84,26 @@ The common *needs* of a node can be describe by the following:
 * node is able to transmit `label` blocks in a timely fashion
   
 ### 2.2.2. Range Limiting a `Shard`
-`Shards` are meant to provide nearby participants timely access to the
+To maximize the access to LoRa, `shard` participants **SHOULD** minimize
+their transmit power to reduce the range of their LoRa broadcasts.
+
+#### `Shard` Transmit Power Algorithm
+  1. Upon joining the `shard`, the node **SHOULD** send a `PING REQUEST`
+  2. Nodes observing the `PING REQUEST` **SHOULD** respond with a
+     `PING RESPONSE`
+  3. Handling the `PING RESPONSE`s
+    * if there are no `PING RESPONSE`s, the node can send a new
+      `PING REQUEST` using higher transmit power
+    * if there are more `PING RESPONSE`s than the last time,
+      the node **SHOULD** send a `PING REQUEST` at a lower transmit
+      power
+    * if the `PING RESPONSE` count remains the same, the node
+      **SHOULD** send a `PING REQUEST` at a lower transmit power
+    * if there are fewer `PING RESPONSE`s than the last time,
+      the node **SHOULD** use it's previous `PING REQUEST` transmit power
+
+This algorithm **SHOULD** be run periodically
+(**AT LEAST** once every day) while participating on the shard.
 
 
 
