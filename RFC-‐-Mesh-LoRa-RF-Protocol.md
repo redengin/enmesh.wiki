@@ -92,14 +92,14 @@ their transmit power to reduce the range of their LoRa broadcasts.
   2. Nodes observing the `PING REQUEST` **SHOULD** respond with a
      `PING RESPONSE`
   3. Handling the `PING RESPONSE`s
-    * if there are no `PING RESPONSE`s, the node can send a new
+  * if there are no `PING RESPONSE`s, the node can send a new
       `PING REQUEST` using higher transmit power
-    * if there are more `PING RESPONSE`s than the last time,
+  * if there are more `PING RESPONSE`s than the last time,
       the node **SHOULD** send a `PING REQUEST` at a lower transmit
       power
-    * if the `PING RESPONSE` count remains the same, the node
+  * if the `PING RESPONSE` count remains the same, the node
       **SHOULD** send a `PING REQUEST` at a lower transmit power
-    * if there are fewer `PING RESPONSE`s than the last time,
+  * if there are fewer `PING RESPONSE`s than the last time,
       the node **SHOULD** use it's previous `PING REQUEST` transmit power
 
 This algorithm **SHOULD** be run periodically
